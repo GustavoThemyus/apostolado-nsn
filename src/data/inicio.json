@@ -13,6 +13,28 @@
         }
       ],
       "ate": "2026-10-14"
+    },
+    {
+      "id": "aviso-mx0qzzoc",
+      "titulo": "Boas vindas ao site do nosso apostolado!",
+      "blocos": [
+        {
+          "id": "paragrafo-mx0r2fel-1",
+          "tipo": "paragrafo",
+          "texto": "[b]É com grande alegria que lançamos esta plataforma para o bom proveito de todos os fiéis do Apostolado Nossa Senhora das Neves![/b]"
+        },
+        {
+          "id": "paragrafo-mx0rhy7c-2",
+          "tipo": "paragrafo",
+          "texto": "Aqui se encontram dispostos o calendário litúrgico tradicional, com os detalhes de cada Missa do ano, um material para conhecer melhor a Missa Tridentina, um calendário contendo todas as Indulgências do ano, com tudo o que precisa fazer para lucrá-las, os textos próprios das Missas, bem como uma plataforma para ajudar a acompanhar as Missas. "
+        },
+        {
+          "id": "paragrafo-mx0rsu64-3",
+          "tipo": "paragrafo",
+          "texto": "Publicaremos mais conteúdos periodicamente como vidas de santos, documentos pontificios, um desenvolvimento histórico e espiritual de cada parte da Santa Missa, entre outros. \n\nEsperamos que o conteúdo do presente site os ajude a crescer no conhecimento e no amor à Santa Missa Tradicional e que Nossa Senhora das Neves nos dispense abundantes graças e nos conduza ao seguro caminho da salvação!"
+        }
+      ],
+      "ate": "2026-12-08"
     }
   ],
   "blocos": [],
