@@ -1118,12 +1118,11 @@ button {
   color: var(--tinta);
 }
 .ordo__nota::before {
-  content: "";
   position: absolute;
   left: 0.1rem;
-  top: 0.52em;
-  border-block: 0.32rem solid transparent;
-  border-left: 0.5rem solid var(--ouro);
+  top: 0;
+  content: "→";
+  color: var(--ouro);
 }
 .ordo__nota--corrida {
   padding-left: 0;

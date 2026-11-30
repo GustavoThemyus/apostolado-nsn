@@ -28,9 +28,10 @@ largura é o teto para o que vier maior.
 
 ## Folhetos de indulgência transcritos
 
-A visita de igrejas e as renovações do Cordão e do Escapulário saem direto do
+A visita de igrejas e as cinco renovações (Cordão, Escapulário, Apostolado da
+Oração e as duas Ordens Terceiras) saem direto do
 PDF, com a contagem de palavras conferida. Rodar a estampa antes.
 
 ```
-python3 tools/folhetos/indulgencias.py <pasta com visitas.pdf, cordao.pdf e escapulario.pdf>
+python3 tools/folhetos/indulgencias.py <pasta com visitas.pdf, cordao.pdf, escapulario.pdf, ao.pdf, otf.pdf e otp.pdf>
 ```

@@ -964,7 +964,7 @@
    "altura": 524,
    "obra": "Concede-se Indulgência Plenária ao associado que, nos dias determinados, fizer ou renovar, mesmo em particular, a promessa de guardar fielmente os Estatutos da Confraria.",
    "condicoes": true,
-   "arquivo": "https://drive.google.com/file/d/1wR63a9wWFJ7VFe7VkFQ-rS7FHMbmuFN8/view",
+   "arquivo": "https://drive.google.com/file/d/1Tr4IwmRdhIBf6kEp4rg1qBjRNVb5zDzC/view",
    "blocos": [
     {
      "tipo": "paragrafo",
@@ -1001,6 +1001,163 @@
       "Todos os anos, na festa de São João da Cruz, Confessor e Doutor da Igreja em 24 de Novembro"
      ],
      "id": "renovacao-do-escapulario-lista"
+    }
+   ]
+  },
+  {
+   "id": "renovacao-do-apostolado-da-oracao",
+   "chapeu": "Obra indulgenciada",
+   "titulo": "Renovação no Apostolado da Oração",
+   "resumo": "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
+   "categoria": "indulgencia",
+   "imagem": "/folhetos/renovacao-do-apostolado-da-oracao-335279be.webp",
+   "largura": 840,
+   "altura": 515,
+   "obra": "Concede-se Indulgência Plenária ao associado que, nos dias determinados, fizer ou renovar, mesmo em particular, a promessa de guardar fielmente os Estatutos do Apostolado. Concessão particular mediante Decreto da Sagrada Penitenciaria, datado de 19 de Fevereiro de 1968.",
+   "condicoes": true,
+   "arquivo": "https://drive.google.com/file/d/1bOcJIewLrqNiAgguf5dgadE_yKYlzBrB/view",
+   "blocos": [
+    {
+     "tipo": "paragrafo",
+     "texto": "Não existe qualquer fórmula determinada para a renovação destas promessas, podendo-se lucrar a Indulgência com qualquer fórmula espontânea ou de algum manual, contudo para os que acharem dificuldade, deixamos esta de sugestão:",
+     "id": "renovacao-do-apostolado-da-oracao-instrucao"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Senhor, Deus de infinita bondade, rendo-Vos graças por haverdes voltado Vosso olhar de misericórdia para este(a) indigno(a) servo(a) e por me terdes conduzido para o grêmio da santa associação do Apostolado da Oração. Que eu faça, Senhor, por merecer esta graça insondável e que sempre me ache apto(a) a cumprir com todas as obrigações deste apostolado, do qual tanto me alegra fazer parte. Sobretudo o dever do Oferecimento diário, para que, todos os dias ao despertar, possa eu me unir e crescer em devoção ao Sacratíssimo Coração de Jesus, ajuntando meus pequenos sofrimentos em desagravo às ofensas cometidas pela insensatez de tantos homens.",
+     "id": "renovacao-do-apostolado-da-oracao-oracao-1"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Quero, Senhor Jesus, neste dia de festa para o Apostolado da Oração, renovar o meu desejo e o meu compromisso de observar os Estatutos de nosso Apostolado. Que eu me mantenha firme nesta observância até quando o Senhor me chamar ao Seu encontro, e que, nesse dia glorioso, eu me ache sem qualquer apego ao mundo e ao pecado, permanecendo na Vossa graça, para que assim eu possa louvar e cantar as Vossas misericórdias por todos os séculos dos séculos. Amém.",
+     "id": "renovacao-do-apostolado-da-oracao-oracao-2"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Os dias determinados para lucrar as indulgências",
+     "menor": true,
+     "id": "renovacao-do-apostolado-da-oracao-dias"
+    },
+    {
+     "tipo": "lista",
+     "ordenada": true,
+     "itens": [
+      "No dia da inscrição no Apostolado da Oração;",
+      "No dia da consagração ao Sagrado Coração de Jesus;",
+      "Todos os anos, na festa de São Francisco Xavier, Confessor, Patrono principal do Apostolado da Oração em 3 de Dezembro;",
+      "Todos os anos, na festa do Sacratíssimo Coração de Jesus;",
+      "Todos os anos, na festa de Nosso Senhor Jesus Cristo Rei;",
+      "Todos os anos, na festa da Imaculada Conceição da Bem-aventurada Virgem Maria em 8 de Dezembro;",
+      "Todos os anos, na festa dos Apóstolos São Pedro e São Paulo em 29 de Junho;",
+      "Todos os anos, no dia da renovação anual da consagração ao Sagrado Coração de Jesus"
+     ],
+     "id": "renovacao-do-apostolado-da-oracao-lista"
+    }
+   ]
+  },
+  {
+   "id": "renovacao-da-ordem-terceira-franciscana",
+   "chapeu": "Obra indulgenciada",
+   "titulo": "Renovação na Ordem Terceira Franciscana",
+   "resumo": "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
+   "categoria": "indulgencia",
+   "imagem": "/folhetos/renovacao-da-ordem-terceira-franciscana-17627030.webp",
+   "largura": 755,
+   "altura": 944,
+   "obra": "Concede-se Indulgência Plenária ao associado que, nos dias determinados, fizer ou renovar, mesmo em particular, a promessa de guardar fielmente as Constituições da Ordem Terceira. Concessão particular mediante Decreto da Sagrada Penitenciaria, datado de 22 de Janeiro de 1972.",
+   "condicoes": true,
+   "arquivo": "https://drive.google.com/file/d/1XfZeE4xKV36B2uxN7OUZu8i91HjHpiXR/view",
+   "blocos": [
+    {
+     "tipo": "paragrafo",
+     "texto": "Não existe qualquer fórmula determinada para a renovação destas promessas, podendo-se lucrar a Indulgência com qualquer fórmula espontânea ou de algum manual, contudo para os que acharem dificuldade, deixamos esta de sugestão:",
+     "id": "renovacao-da-ordem-terceira-franciscana-instrucao"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Venerável Pai São Francisco, alegria e honra da corte celeste, rendo-vos graças por terdes obtido de Deus tantas e tão grandes bênçãos para este(a) indigno(a) filho(a) vosso(a) e por terdes tomado especial cuidado da minha alma, a ponto de me haverdes conduzido para o ditoso grêmio da Ordem Terceira, que, por inspiração divina, constituístes no mundo para suscitar em tantas almas o desejo de, no século, atingir a própria santificação e, assim, restaurar a Fé e a devoção de toda uma sociedade. Que eu me esforce todos os dias por merecer esta graça singular e consiga, por vossa valorosa intercessão, não só a perseverança e o crescente amor a esta Santa Ordem, como também a obtenção de seu fim último, a perfeição da vida cristã. Que eu sempre me ache disposto(a) a cumprir com todas as obrigações que me impõem a Santa Regra e as Constituições da Ordem, da qual tanto me alegra ter tomado o santo hábito, sobretudo o dever do ofício cotidiano, a observância dos jejuns, a atenção na boa recepção dos sacramentos, o bom exemplo em casa e a renúncia a todo luxo no vestir e no modo de agir. Que estas práticas me aproximem cada vez mais de vós, e que eu possa imitar sempre mais fielmente as vossas virtudes.",
+     "id": "renovacao-da-ordem-terceira-franciscana-oracao-1"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Quero ainda, Pai santíssimo, neste dia de grande júbilo para a Ordem Franciscana, renovar o meu desejo e o meu compromisso de observar fielmente as Constituições desta valorosa Ordem Terceira. Que eu me mantenha firme nesta observância até ser chamado(a) por Deus, quando poderei desfrutar sem limites das alegrias de vossa companhia e da presença do Deus Altíssimo, para louvar e cantar as Suas misericórdias por todos os séculos dos séculos. Amém.",
+     "id": "renovacao-da-ordem-terceira-franciscana-oracao-2"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Os dias determinados para lucrar as indulgências",
+     "menor": true,
+     "id": "renovacao-da-ordem-terceira-franciscana-dias"
+    },
+    {
+     "tipo": "lista",
+     "ordenada": true,
+     "itens": [
+      "No dia da Tomada de Hábito;",
+      "No dia da Profissão;",
+      "Na conclusão da oficial Visitação anual;",
+      "Todos os anos, na festa de Santa Margarida de Cortona, Penitente, em 22 de Fevereiro;",
+      "Todos os anos, na festa do Bem-aventurado Luquésio, Confessor, em 28 de Abril;",
+      "Todos os anos, na festa de Santa Clara de Assis, Virgem, em 12 de Agosto;",
+      "Todos os anos, na festa de São Luís IX, Rei da França, Confessor, Patrono principal da Ordem Terceira, em 25 de Agosto;",
+      "Todos os anos, na festa de N. P. São Francisco, Confessor, Fundador das três Ordens Seráficas, em 4 de Outubro;",
+      "Todos os anos, na festa de Santa Isabel da Hungria, Viúva, Patrona principal da Ordem Terceira, em 19 de Novembro;",
+      "Todos os anos, na festa de Todos os Santos das três Ordens Seráficas, em 29 de Novembro;",
+      "Todos os anos, na festa da Imaculada Conceição da Bem-aventurada Virgem Maria, Patrona da Ordem Seráfica em 8 de Dezembro."
+     ],
+     "id": "renovacao-da-ordem-terceira-franciscana-lista"
+    }
+   ]
+  },
+  {
+   "id": "renovacao-da-ordem-terceira-dominicana",
+   "chapeu": "Obra indulgenciada",
+   "titulo": "Renovação na Ordem Terceira Dominicana",
+   "resumo": "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
+   "categoria": "indulgencia",
+   "imagem": "/folhetos/renovacao-da-ordem-terceira-dominicana-f9f8480e.webp",
+   "largura": 840,
+   "altura": 560,
+   "obra": "Concede-se Indulgência Plenária ao associado que, nos dias determinados, fizer ou renovar, mesmo em particular, a promessa de guardar fielmente os Estatutos da Ordem. Concessão particular mediante Decreto da Sagrada Penitenciaria, datado de 25 de Outubro de 1967.",
+   "condicoes": true,
+   "arquivo": "https://drive.google.com/file/d/1mnVsf0NdznoMwDY0S-7hM1_eRg-qNr97/view",
+   "blocos": [
+    {
+     "tipo": "paragrafo",
+     "texto": "Não existe qualquer fórmula determinada para a renovação destas promessas, podendo-se lucrar a Indulgência com qualquer fórmula espontânea ou de algum manual, contudo para os que acharem dificuldade, deixamos esta de sugestão:",
+     "id": "renovacao-da-ordem-terceira-dominicana-instrucao"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Venerável Pai São Domingos, alegria e honra da corte celeste, rendo-vos graças por terdes obtido de Deus tantas e tão grandes bênçãos para este(a) indigno(a) filho(a) vosso(a) e por terdes tomado especial cuidado da minha alma, a ponto de me haverdes conduzido para o ditoso grêmio da Ordem Terceira. Que eu me esforce todos os dias por merecer esta graça singular e consiga, por vossa valorosa intercessão, não só a perseverança e o crescente amor a esta Santa Ordem, como também a obtenção de seu fim último, a perfeição da vida cristã. Que eu sempre me ache disposto(a) a cumprir com todas as obrigações que me impõe a Santa Regra da Ordem, da qual tanto me alegra ter tomado o santo hábito, sobretudo o dever do ofício cotidiano, a observância dos jejuns e a atenção na boa recepção dos sacramentos. Que estas práticas me aproximem cada vez mais de vós, e que eu possa imitar sempre mais fielmente as vossas virtudes.",
+     "id": "renovacao-da-ordem-terceira-dominicana-oracao-1"
+    },
+    {
+     "tipo": "paragrafo",
+     "texto": "Quero ainda, Apostólico Pai, neste dia de grande júbilo para a Ordem Dominicana, renovar o meu desejo e o meu compromisso de observar fielmente as Constituições desta valorosa Ordem Terceira. Que eu me mantenha firme nesta observância até ser chamado(a) por Deus, quando poderei desfrutar sem limites das alegrias de vossa companhia e da presença do Altíssimo, para louvar e cantar as Suas misericórdias por todos os séculos dos séculos. Amém.",
+     "id": "renovacao-da-ordem-terceira-dominicana-oracao-2"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Os dias determinados para lucrar as indulgências",
+     "menor": true,
+     "id": "renovacao-da-ordem-terceira-dominicana-dias"
+    },
+    {
+     "tipo": "lista",
+     "ordenada": true,
+     "itens": [
+      "No dia da Tomada de Hábito;",
+      "No dia da Profissão;",
+      "Todos os anos, no Domingo da Ressurreição do Senhor;",
+      "Todos os anos, na festa da Anunciação da Bem-aventurada Virgem Maria, em 25 de Março;",
+      "Todos os anos, na festa de Santa Catarina de Sena, Virgem, em 30 de Abril;",
+      "Todos os anos, na festa de N. P. São Domingos, Confessor, Fundador da Ordem Dominicana, em 4 de Agosto;",
+      "Todos os anos, na festa da Assunção da Bem-aventurada Virgem Maria, em 15 de Agosto;",
+      "Todos os anos, na festa do Sacratíssimo Rosário da Bem-aventurada Virgem Maria, em 7 de Outubro;",
+      "Todos os anos, na festa da Natividade do Senhor, em 25 de Dezembro;"
+     ],
+     "id": "renovacao-da-ordem-terceira-dominicana-lista"
     }
    ]
   },

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-    python3 tools/folhetos/indulgencias.py <pasta com visitas.pdf, cordao.pdf e escapulario.pdf>
+    python3 tools/folhetos/indulgencias.py <pasta com visitas.pdf, cordao.pdf, escapulario.pdf, ao.pdf, otf.pdf e otp.pdf>
 """
 
 import collections
@@ -11,21 +11,33 @@ import re
 import subprocess
 import sys
 
+from PIL import Image
+
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 SAIDA = RAIZ / "src/data/folhetos.json"
 DRIVE = "https://drive.google.com/file/d/%s/view"
 
-CORRECOES = {
-    "visitas-de-igrejas": [("no céu. santificado", "no céu, santificado")],
-    "renovacao-do-cordao": [
-        ("fazer ou renovar", "fizer ou renovar"),
-        ("destas promessa,", "destas promessas,"),
-        ("lucrar.a", "lucrar a"),
-    ],
-}
-CORRECOES["renovacao-do-escapulario"] = CORRECOES["renovacao-do-cordao"] + [
-    ("Pai da Ordem Carmelita;", "Pai da Ordem Carmelita em 20 de Julho;"),
+DA_RENOVACAO = [
+    ("fazer ou renovar", "fizer ou renovar"),
+    ("destas promessa,", "destas promessas,"),
+    ("lucrar.a", "lucrar a"),
 ]
+CORRECOES = {"visitas-de-igrejas": [("no céu. santificado", "no céu, santificado")]}
+
+# id, arquivo, título, id no Drive, dias esperados, começo do segundo parágrafo da oração
+RENOVACOES = [
+    ("renovacao-do-cordao", "cordao", "Renovação na Arquiconfraria do Cordão de São Francisco",
+     "1nxU0HJ5nX4gAe9G1fuw62mlUDls1vlGu", 8, "Quero ainda"),
+    ("renovacao-do-escapulario", "escapulario", "Renovação na Confraria do Escapulário do Carmo",
+     "1Tr4IwmRdhIBf6kEp4rg1qBjRNVb5zDzC", 8, "Quero ainda"),
+    ("renovacao-do-apostolado-da-oracao", "ao", "Renovação no Apostolado da Oração",
+     "1bOcJIewLrqNiAgguf5dgadE_yKYlzBrB", 8, "Quero, Senhor"),
+    ("renovacao-da-ordem-terceira-franciscana", "otf", "Renovação na Ordem Terceira Franciscana",
+     "1XfZeE4xKV36B2uxN7OUZu8i91HjHpiXR", 11, "Quero ainda"),
+    ("renovacao-da-ordem-terceira-dominicana", "otp", "Renovação na Ordem Terceira Dominicana",
+     "1mnVsf0NdznoMwDY0S-7hM1_eRg-qNr97", 9, "Quero ainda"),
+]
+CORRECOES.update({r[0]: DA_RENOVACAO for r in RENOVACOES})
 
 
 def linhas(pdf):
@@ -33,7 +45,7 @@ def linhas(pdf):
                          capture_output=True, check=True).stdout.decode("utf-8")
     for pagina, miolo in enumerate(re.findall(r"<page .*?</page>", xml, re.S), 1):
         for m in re.finditer(r'<text top="(\d+)" left="(\d+)" width="(\d+)"[^>]*>(.*?)</text>', miolo):
-            texto = html.unescape(re.sub(r"<[^>]+>", "", m.group(4)))
+            texto = html.unescape(re.sub(r"<[^>]+>", "", m.group(4))).replace("\u200b", "")
             if texto.strip():
                 yield pagina, int(m.group(1)), int(m.group(2)), int(m.group(3)), texto
 
@@ -159,18 +171,18 @@ def visitas(pdf):
     return folheto, f"{topo} {esperado}", ["As igrejas e os dias"]
 
 
-def renovacao(pdf, ident, titulo, resumo, drive):
+def renovacao(pdf, ident, titulo, drive, quantos, segundo):
     corridas = list(fundir(linhas(pdf)))
     obra = juntar([t for _, _, t in trecho(corridas, "Concede-se", "Não existe")])
     primeira = next(t for _, _, t in trecho(corridas, "Não existe")
                     if not t.startswith(("Não existe", "podendo-se", "manual")))
     instrucao = juntar([t for _, _, t in trecho(corridas, "Não existe", primeira)])
-    oracao = juntar([t for _, _, t in trecho(corridas, primeira, "Quero ainda")])
-    fecho = juntar([t for _, _, t in trecho(corridas, "Quero ainda", "OS DIAS")])
+    oracao = juntar([t for _, _, t in trecho(corridas, primeira, segundo)])
+    fecho = juntar([t for _, _, t in trecho(corridas, segundo, "OS DIAS")])
     lista = [t for _, _, t in trecho(corridas, "1.")]
-    itens = [re.sub(r"^\d\.\s*", "", juntar(i)) for i in numerados(lista, r"\d\.")]
-    if len(itens) != 8:
-        raise SystemExit(f"{ident}: esperava 8 dias, achei {len(itens)}")
+    itens = [re.sub(r"^\d{1,2}\.\s*", "", juntar(i)) for i in numerados(lista, r"\d{1,2}\.")]
+    if len(itens) != quantos:
+        raise SystemExit(f"{ident}: esperava {quantos} dias, achei {len(itens)}")
     dias = juntar([t for _, _, t in trecho(corridas, "OS DIAS", "1.")])
     if dias != "OS DIAS DETERMINADOS PARA LUCRAR AS INDULGÊNCIAS SÃO:":
         raise SystemExit(f"{ident}: o título dos dias mudou: {dias!r}")
@@ -179,7 +191,7 @@ def renovacao(pdf, ident, titulo, resumo, drive):
         "id": ident,
         "chapeu": "Obra indulgenciada",
         "titulo": titulo,
-        "resumo": resumo,
+        "resumo": "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
         "categoria": "indulgencia",
         "obra": obra,
         "condicoes": True,
@@ -193,7 +205,7 @@ def renovacao(pdf, ident, titulo, resumo, drive):
         ],
     }
     esperado = juntar([t for _, _, t in trecho(corridas, "Concede-se")])
-    esperado = re.sub(r"(^|\s)[1-8]\.(?=\s)", " ", esperado).replace(dias, subtitulo)
+    esperado = re.sub(r"(^|\s)\d{1,2}\.(?!\d)", " ", esperado).replace(dias, subtitulo)
     return folheto, esperado, []
 
 
@@ -231,24 +243,21 @@ def corrigir(folheto):
         caixa[chave] = caixa[chave].replace(errado, certo)
 
 
+def medidas_do_webp(caminho):
+    with Image.open(caminho) as figura:
+        return figura.size
+
+
 def main(pasta):
     pasta = pathlib.Path(pasta)
     feitos = [
         visitas(pasta / "visitas.pdf"),
-        renovacao(pasta / "cordao.pdf", "renovacao-do-cordao",
-                  "Renovação na Arquiconfraria do Cordão de São Francisco",
-                  "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
-                  "1nxU0HJ5nX4gAe9G1fuw62mlUDls1vlGu"),
-        renovacao(pasta / "escapulario.pdf", "renovacao-do-escapulario",
-                  "Renovação na Confraria do Escapulário do Carmo",
-                  "A promessa de guardar os Estatutos, com uma fórmula sugerida, e os dias em que o associado lucra a indulgência.",
-                  "1wR63a9wWFJ7VFe7VkFQ-rS7FHMbmuFN8"),
+        *(renovacao(pasta / f"{arquivo}.pdf", ident, titulo, drive, quantos, segundo)
+          for ident, arquivo, titulo, drive, quantos, segundo in RENOVACOES),
     ]
     with open(SAIDA, encoding="utf-8") as f:
         colecao = json.load(f)
     figuras = {p.name.rsplit("-", 1)[0]: p.name for p in (RAIZ / "public/folhetos").glob("*.webp")}
-    medidas = {"visitas-de-igrejas": (800, 450), "renovacao-do-cordao": (720, 1280),
-               "renovacao-do-escapulario": (480, 524)}
 
     for folheto, esperado, a_mais in feitos:
         visto = palavras(" ".join(textos(folheto)))
@@ -261,7 +270,7 @@ def main(pasta):
             raise SystemExit("%s: a conta não bate. faltando %s | sobrando %s"
                              % (folheto["id"], dict(faltando), dict(sobrando)))
         corrigir(folheto)
-        largura, altura = medidas[folheto["id"]]
+        largura, altura = medidas_do_webp(RAIZ / "public/folhetos" / figuras[folheto["id"]])
         completo = {}
         for chave, valor in folheto.items():
             completo[chave] = valor
