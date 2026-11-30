@@ -10,7 +10,7 @@
         {
           "id": "ap-001",
           "tipo": "paragrafo",
-          "texto": "Este texto ainda será escrito."
+          "texto": "Fiéis católicos submissos ao Soberano Pontífice Leão XIV e ao nosso Arcebispo metropolitano Dom Frei Manoel Delson Pedreira da Cruz. Buscamos viver a liturgia tradicional dentro do que nos oferta a Santa Sé Romana."
         }
       ]
     },
@@ -21,9 +21,10 @@
         {
           "id": "ap-003",
           "tipo": "paragrafo",
-          "texto": "Este texto ainda será escrito."
+          "texto": "O nosso apostolado se iniciou em 05 de março de 2017, com o objetivo de reunir aqueles que, assim como nós, buscam lutar e rezar pela difusão da Missa Tridentina, sobretudo no Estado da Paraíba. Oficialmente foi batizado de \"Apostolado Nossa Senhora das Neves\" em 05 de agosto de 2023, sob as bênçãos de Nossa Excelsa Padroeira."
         }
       ]
     }
-  ]
+  ],
+  "rascunho": true
 }

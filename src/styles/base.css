@@ -2540,6 +2540,12 @@ button {
   font-size: 0.92rem;
   color: var(--tinta-suave);
 }
+.vazia:has(+ .vazia) .vazia__saida {
+  display: none;
+}
+.vazia:has(+ .vazia) .vazia__texto {
+  margin-bottom: 0;
+}
 
 .cartoes {
   display: grid;

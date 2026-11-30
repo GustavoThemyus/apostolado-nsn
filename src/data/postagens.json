@@ -39,12 +39,90 @@
    "data": "2026-08-05",
    "categoria": "santo",
    "imagem": "/padroeiros/neves-d5e531fa.webp",
-   "rascunho": true,
    "blocos": [
     {
-     "id": "p-neves-1",
+     "id": "p-neves-01",
+     "tipo": "subtitulo",
+     "texto": "O milagre da neve",
+     "ancora": "neves-milagre"
+    },
+    {
+     "id": "p-neves-02",
      "tipo": "paragrafo",
-     "texto": "Este texto ainda será escrito. A festa é em 5 de agosto, dedicação da basílica de Santa Maria Maior, e é a titular do Apostolado."
+     "texto": "Segundo uma antiga tradição, durante o pontificado do Papa Libério (352-366), comumente situado no ano de 358, um nobre patrício romano chamado Giovanni e sua esposa, não tendo filhos, decidiram instituir a Virgem Maria como herdeira de seus bens e rezaram ardentemente, pedindo um sinal que lhes revelasse em que obra deveriam empregar sua fortuna."
+    },
+    {
+     "id": "p-neves-03",
+     "tipo": "paragrafo",
+     "texto": "Na noite de 4 para 5 de agosto, a Virgem apareceu em sonho ao casal e também ao próprio Papa Libério, indicando-lhes que, ao amanhecer, o local onde deveria ser erguida a igreja em sua honra apareceria coberto de neve. Na manhã de 5 de agosto, em pleno verão romano escaldante, parte do Monte Esquilino amanheceu revestido por um manto branco. Iniciou-se, assim, a construção do santuário inicialmente conhecido como Basílica de Libério."
+    },
+    {
+     "id": "p-neves-04",
+     "tipo": "paragrafo",
+     "texto": "Diante do milagre, atribuiu-se a ela o título de Nossa Senhora das Neves, e até hoje o milagre é celebrado todos os anos, nesta data, com uma solene chuva de pétalas de rosas brancas no interior da Basílica."
+    },
+    {
+     "id": "p-neves-05",
+     "tipo": "subtitulo",
+     "texto": "Edificação da Basílica atual",
+     "ancora": "neves-basilica"
+    },
+    {
+     "id": "p-neves-06",
+     "tipo": "paragrafo",
+     "texto": "No século seguinte, logo após o Concílio de Éfeso proclamar a maternidade divina de Nossa Senhora, o Papa Sisto III (432–440), inspirado com tremendo zelo e devoção, reconstruiu e ampliou grandemente a igreja. Ao final da construção, o próprio Sisto III dedicou a Basílica à Mãe de Deus, consagrando-a como o primeiro grande santuário mariano do Ocidente e uma das quatro Basílicas Patriarcais de Roma, recebendo o título de Basílica de Santa Maria Maior."
+    },
+    {
+     "id": "p-neves-07",
+     "tipo": "paragrafo",
+     "texto": "Em virtude dessa Dedicação, toda a Igreja se alegra, sendo esta uma das mais importantes igrejas da cristandade, e da mesma forma que, jubilosos, celebramos as festas das Dedicações de São João de Latrão e das Basílicas de São Pedro e de São Paulo, hoje nos congratulamos em celebrar o dia da Dedicação de Santa Maria das Neves, ou, Santa Maria Maior."
+    },
+    {
+     "id": "p-neves-08",
+     "tipo": "subtitulo",
+     "texto": "Ícone da Salus Populi Romani",
+     "ancora": "neves-icone"
+    },
+    {
+     "id": "p-neves-09",
+     "tipo": "paragrafo",
+     "texto": "No interior da Basílica, entronizado desde 1613 na Capela Paulina, encontra-se o célebre ícone bizantino pintado em madeira de cedro conhecido como Salus Populi Romani. A piedosa tradição associa sua autoria a São Lucas Evangelista, e sua devoção em Roma remonta aos primeiros séculos cristãos."
+    },
+    {
+     "id": "p-neves-10",
+     "tipo": "paragrafo",
+     "texto": "Em 590 (e novamente em 593), durante devastadores surtos de peste que assolavam a Cidade, o Papa São Gregório Magno conduziu o ícone em procissão penitencial pelas ruas de Roma suplicando o fim do flagelo, ocasião em que a epidemia cessou. Ao longo dos séculos, o ícone tornou-se símbolo da proteção maternal de Nossa Senhora sobre a Cidade Eterna, popularizando-se, sobretudo a partir do século XIX, sob o título de Salus Populi Romani (Salvação do Povo Romano), sendo solenemente coroado pelos Papas Gregório XVI em 1838 e Pio XII em 1954."
+    },
+    {
+     "id": "p-neves-11",
+     "tipo": "subtitulo",
+     "texto": "Origem da devoção na Paraíba",
+     "ancora": "neves-paraiba"
+    },
+    {
+     "id": "p-neves-12",
+     "tipo": "paragrafo",
+     "texto": "A Virgem das Neves é aclamada Rainha e Padroeira da Paraíba porque nossa capital nasceu sob o seu patrocínio no dia 5 de agosto de 1585, festa da Dedicação da Basílica de Santa Maria das Neves. Naquela data, a aliança de paz firmada entre os portugueses e o cacique Piragibe, chefe dos indígenas Tabajaras, selou a fundação da Cidade Real de Nossa Senhora das Neves (hoje, João Pessoa). Em ação de graças, a cidade foi consagrada à proteção da Virgem das Neves e, já em 1586, edificou-se em sua honra uma singela capela de taipa que, ao passar dos séculos, foi reconstruída e transformou-se em nossa Catedral Metropolitana."
+    },
+    {
+     "id": "p-neves-13",
+     "tipo": "paragrafo",
+     "texto": "Proclamada Padroeira da capital, do Estado da Paraíba, Titular da Catedral Basílica e Padroeira de nossa Arquidiocese, Nossa Senhora das Neves exerce sobre nossa terra um patrocínio singular e indiviso. Dessa proteção única nos ufanamos e, assim, consagramos este Apostolado a ela, para que disponha de nós conforme a sua vontade, perfeitamente unida à vontade de seu Filho."
+    },
+    {
+     "id": "p-neves-14",
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "ancora": "neves-oracao"
+    },
+    {
+     "id": "p-neves-15",
+     "tipo": "oracao",
+     "versos": [
+      {
+       "portugues": "Oh! Maria, potente Rainha do céu e da terra, porque tu tens dispensado uma particular proteção sobre aqueles que te honram sob o título de Senhora das Neves, acolhe sob o teu potente patrocínio também nós, que sob o mesmo Nome te invocamos. Defendei-nos de todos os males, de todos os perigos, de todas as desgraças desta terra e de todas as atrações do mundo enganador. Mas sobretudo defendei-nos da corrupção do coração e dos assaltos do demônio na hora da nossa morte, para que possamos ser salvos. Virgem amabilíssima e potente, em ti estão todas as nossas esperanças. Não deixeis jamais de nos defender, até que nos vejais todos salvos no Céu onde esperamos amar-te e cantar as tuas misericórdias por todos os séculos dos séculos. Amém."
+      }
+     ]
     }
    ],
    "festa": {
@@ -61,12 +139,231 @@
    "data": "2026-06-13",
    "categoria": "santo",
    "imagem": "/padroeiros/antonio-d85b4b58.webp",
-   "rascunho": true,
    "blocos": [
     {
-     "id": "p-antonio-1",
+     "id": "p-antonio-01",
+     "tipo": "subtitulo",
+     "texto": "Nascimento e infância",
+     "ancora": "antonio-infancia"
+    },
+    {
+     "id": "p-antonio-02",
      "tipo": "paragrafo",
-     "texto": "Este texto ainda será escrito. A festa é em 13 de junho."
+     "texto": "Santo Antônio de Pádua, também conhecido como Santo Antônio de Lisboa, nasceu em Lisboa, Portugal, com o nome de Fernando Martins de Bulhões. Embora não se conheça com absoluta certeza o ano de seu nascimento, a data tradicionalmente atribuída é 15 de agosto de 1195, solenidade da Assunção da Santíssima Virgem Maria. Veio ao mundo nas proximidades da Catedral de Lisboa, no local onde se encontrava a residência de sua família e onde hoje se ergue a Igreja de Santo António, construída em sua memória."
+    },
+    {
+     "id": "p-antonio-03",
+     "tipo": "paragrafo",
+     "texto": "Era filho de Martinho (ou Martim) de Bulhões e Teresa Taveira, pertencentes a uma família abastada e de influência na sociedade lisboeta. Seus pais, além de lhe proporcionarem uma educação esmerada, prezavam profundamente a formação cristã. Durante os primeiros anos, Fernando foi educado sobretudo por sua mãe, que o instruiu nos princípios da fé e nos costumes religiosos. Desde pequeno, demonstrou inclinação para as coisas sagradas e uma inteligência notável, características que seriam posteriormente desenvolvidas por meio de seus estudos e de sua vida religiosa."
+    },
+    {
+     "id": "p-antonio-04",
+     "tipo": "paragrafo",
+     "texto": "Ainda novo, ingressou na escola anexa à Catedral de Lisboa, conhecida como escola catedralícia, onde recebeu sua primeira formação intelectual e religiosa. Ali aprendeu as primeiras letras e teve contato com a cultura eclesiástica, tomando parte nos ofícios litúrgicos, participando do canto e das celebrações litúrgicas da catedral."
+    },
+    {
+     "id": "p-antonio-05",
+     "tipo": "subtitulo",
+     "texto": "Formação religiosa e estudos em Coimbra",
+     "ancora": "antonio-coimbra"
+    },
+    {
+     "id": "p-antonio-06",
+     "tipo": "paragrafo",
+     "texto": "Concluídos os primeiros estudos junto à Catedral de Lisboa, Fernando Martins ingressou no Mosteiro de São Vicente de Fora, em Lisboa, pertencente à Ordem dos Cônegos Regrantes de Santo Agostinho. Ali, dedicou-se à vida religiosa, à oração e ao estudo. Entretanto, as frequentes visitas de familiares e conhecidos dificultavam a tranquilidade e o recolhimento que desejava para sua formação. Por esse motivo, transferiu-se para o Mosteiro de Santa Cruz, em Coimbra, também pertencente à mesma Ordem, onde encontrou condições mais favoráveis para aprofundar seus estudos e sua vida espiritual. Lá recebeu a ordenação sacerdotal e continuou dedicado aos estudos e à vida religiosa no Mosteiro de Santa Cruz. Entre as funções que passou a exercer estava a de hospedeiro, incumbido de acolher os visitantes que chegavam ao mosteiro."
+    },
+    {
+     "id": "p-antonio-07",
+     "tipo": "paragrafo",
+     "texto": "Naquele período, cinco frades franciscanos, vindos da Itália e enviados por São Francisco de Assis para anunciar o Evangelho no norte da África, passaram por Coimbra durante sua viagem missionária. Os religiosos chamavam-se Berardo, Pedro, Otão, Acúrsio e Adjuto. Durante sua permanência na cidade, ficaram hospedados por algum tempo, antes de prosseguirem viagem em direção ao Marrocos."
+    },
+    {
+     "id": "p-antonio-08",
+     "tipo": "paragrafo",
+     "texto": "Em 1220, os cinco frades chegaram ao Marrocos, com o propósito de anunciar o Evangelho aos muçulmanos. Sua missão, porém, terminou em martírio: foram mortos em Marraquexe, em 16 de janeiro daquele ano. Seus restos mortais foram posteriormente trasladados para Coimbra e depositados no Mosteiro de Santa Cruz."
+    },
+    {
+     "id": "p-antonio-09",
+     "tipo": "paragrafo",
+     "texto": "O jovem coração do santo comoveu-se profundamente ao ouvir daqueles Mártires, que movidos por ardente caridade e inflamados no amor divino, entregaram suas vidas pela confissão da Fé em Nosso Senhor Jesus Cristo. O zelo da glória de Deus e o desejo de sofrer tormentos por Jesus Cristo aumentaram em seu peito. E quando, mais tarde, as relíquias daqueles missionários chegaram ao mosteiro, ele não se pôde conter: ouviu a voz do céu que o chamava para outro caminho, e decidiu aproveitar a ocasião de formular seu pedido. Obtendo a anuência de ambos os superiores, de que dependia, logo substituiu a branca túnica de cônego regular de santo Agostinho pelo áspero hábito de são Francisco de Assis. Em abril de 1220, entrou para o convento de Olivares, dedicado a Santo Antão, abade, em honra do qual recebeu o nome."
+    },
+    {
+     "id": "p-antonio-10",
+     "tipo": "subtitulo",
+     "texto": "Santo Antônio missionário",
+     "ancora": "antonio-missionario"
+    },
+    {
+     "id": "p-antonio-11",
+     "tipo": "paragrafo",
+     "texto": "Ao ingressar na Ordem Franciscana, Santo Antônio manifestou o desejo de ser enviado, assim que houvesse oportunidade, a uma terra de infiéis, onde pudesse anunciar o Evangelho e, se assim fosse da vontade de Deus, alcançar a palma do martírio. Concluídos seus estudos e transcorrido o período de noviciado, recebeu autorização para realizar sua missão. Assim, partiu para o Marrocos, acompanhado de outro religioso, irmão leigo."
+    },
+    {
+     "id": "p-antonio-12",
+     "tipo": "paragrafo",
+     "texto": "Entretanto, os desígnios divinos eram outros. Pouco depois de chegar, Antônio foi acometido por uma grave enfermidade, agravada pelo desgaste da viagem e pelas condições do clima. Passou o inverno doente, suportando os sofrimentos com paciência. Percebendo que não poderia continuar sua missão e reconhecendo que talvez não fosse aquela a vontade de Deus, decidiu regressar a Portugal. Sua viagem de retorno, contudo, foi marcada por uma forte tempestade, que desviou a embarcação de sua rota e a levou às costas da Sicília, na Itália. Desse modo, Antônio chegou inesperadamente à Itália, onde começaria uma nova etapa de sua vida religiosa."
+    },
+    {
+     "id": "p-antonio-13",
+     "tipo": "subtitulo",
+     "texto": "De Assis a Monte Paolo",
+     "ancora": "antonio-monte-paolo"
+    },
+    {
+     "id": "p-antonio-14",
+     "tipo": "paragrafo",
+     "texto": "Depois de recuperar a saúde na Sicília, Antônio soube que seria realizado em Assis um grande Capítulo Geral da Ordem Franciscana, para o qual São Francisco havia convocado os religiosos de diversas regiões. Movido pelo desejo de conhecer pessoalmente o fundador da Ordem e colocar-se à disposição de seus superiores, dirigiu-se à cidade, onde participou da assembleia de Pentecostes de 1221, tradicionalmente conhecida como Capítulo das Esteiras, que reuniu milhares de franciscanos."
+    },
+    {
+     "id": "p-antonio-15",
+     "tipo": "paragrafo",
+     "texto": "Na ocasião, Antônio teve a oportunidade de conhecer São Francisco e contemplar de perto a vida dos numerosos religiosos reunidos. Ao término da assembleia, os frades foram enviados às diferentes comunidades da Ordem. Antônio, que ainda era pouco conhecido pelos demais religiosos e não havia revelado sua sólida formação intelectual, colocou-se à disposição de seus superiores. Foi então acolhido por Frei Graciano, ministro provincial da Romanha, que o encaminhou ao pequeno eremitério de Monte Paolo, próximo a Forlì, para servir como sacerdote à comunidade de frades que ali vivia."
+    },
+    {
+     "id": "p-antonio-16",
+     "tipo": "paragrafo",
+     "texto": "Em Monte Paolo, Antônio levou uma vida recolhida e simples, dedicando-se à oração, à penitência e à celebração da Santa Missa. Além dos exercícios espirituais, realizava humildemente os trabalhos domésticos, como cozinhar e limpar, sem procurar distinguir-se por seus conhecimentos ou por sua formação anterior. Permaneceu nesse retiro durante aproximadamente quinze meses."
+    },
+    {
+     "id": "p-antonio-17",
+     "tipo": "paragrafo",
+     "texto": "Entretanto, em setembro de 1222, um acontecimento revelou aos demais religiosos os extraordinários dons que até então permaneciam ocultos. Antônio foi convidado a participar de uma cerimônia de ordenação sacerdotal em Forlì. Como o pregador que deveria fazer o discurso não pôde comparecer, os superiores pediram que Antônio falasse, embora ele não tivesse preparado nenhuma exposição. Obedecendo à ordem recebida, começou a falar e, pouco a pouco, demonstrou profundo conhecimento das Sagradas Escrituras, grande eloquência e admirável clareza na exposição da doutrina cristã. Os presentes ficaram profundamente impressionados com suas palavras."
+    },
+    {
+     "id": "p-antonio-18",
+     "tipo": "paragrafo",
+     "texto": "A notícia de sua sabedoria e capacidade de pregação rapidamente se espalhou entre os franciscanos. A partir daquele momento, Antônio deixou a vida de recolhimento em Monte Paolo e começou a ser chamado para exercer o ministério da pregação."
+    },
+    {
+     "id": "p-antonio-19",
+     "tipo": "subtitulo",
+     "texto": "A pregação e o combate às heresias (1222–1227)",
+     "ancora": "antonio-pregacao"
+    },
+    {
+     "id": "p-antonio-20",
+     "tipo": "paragrafo",
+     "texto": "Reconhecendo seus extraordinários conhecimentos teológicos, São Francisco confiou a Antônio uma nova missão: ensinar teologia aos religiosos da Ordem. Em uma carta dirigida ao frade português, Francisco escreveu: \"A Frei Antônio, meu bispo\", expressão de estima por sua sabedoria e competência no ensino das ciências sagradas. Na mesma carta, autorizou-o a ensinar teologia aos irmãos, recomendando, contudo, que os estudos não apagassem neles o espírito de oração e devoção."
+    },
+    {
+     "id": "p-antonio-21",
+     "tipo": "paragrafo",
+     "texto": "Antônio tornou-se, assim, um dos primeiros grandes mestres de teologia da Ordem Franciscana, exercendo inicialmente seu magistério em Bolonha e, posteriormente, em outras localidades. Ao mesmo tempo, desenvolveu intensa atividade apostólica, percorrendo diversas regiões do norte da Itália e do sul da França para anunciar o Evangelho e combater as doutrinas consideradas heréticas pela Igreja. Sua pregação atraía numerosas multidões, que se reuniam para ouvi-lo. Sua profunda familiaridade com as Sagradas Escrituras, unida à clareza de sua linguagem e à santidade de sua vida, tornou-o conhecido como um dos mais importantes pregadores de seu tempo."
+    },
+    {
+     "id": "p-antonio-22",
+     "tipo": "subtitulo",
+     "texto": "Santo Antônio, o Taumaturgo",
+     "ancora": "antonio-taumaturgo"
+    },
+    {
+     "id": "p-antonio-23",
+     "tipo": "paragrafo",
+     "texto": "Entre os numerosos milagres atribuídos a Santo Antônio, destacam-se a pregação aos peixes, em Rimini, e o milagre da mula. Segundo a tradição, estando em Rimini, na Itália, Antônio procurava converter uma multidão de hereges que se recusava a ouvir sua pregação. Diante da obstinação daqueles homens, por inspiração divina, dirigiu-se à foz de um rio e começou a chamar os peixes, convidando-os a ouvir a palavra de Deus, já que os homens não lhe davam atenção. Imediatamente, uma multidão de peixes de diferentes espécies e tamanhos aproximou-se da margem, colocando a cabeça para fora da água e dispondo-se ordenadamente diante do Santo, como se assistisse a um sermão. Antônio então os exortou a louvar e agradecer ao Criador pelos benefícios recebidos, recordando-lhes as maravilhas que Deus havia realizado por meio deles, desde a criação até os episódios bíblicos. Durante a pregação, os peixes permaneciam reunidos diante do Santo, e sua quantidade aumentava à medida que ele prosseguia com o sermão. O prodígio atraiu os habitantes da cidade e os próprios hereges, que, impressionados com o acontecimento, se aproximaram do Santo e, após ouvirem sua pregação, muitos se converteram à fé católica."
+    },
+    {
+     "id": "p-antonio-24",
+     "tipo": "paragrafo",
+     "texto": "Outro milagre célebre ocorreu em Toulouse, na França, quando Antônio procurava demonstrar a presença real de Cristo na Santíssima Eucaristia a um homem que dela duvidava. O herege propôs que a verdade da fé fosse demonstrada por um sinal extraordinário: seu animal, uma mula, deveria ajoelhar-se diante do Santíssimo Sacramento, mesmo tendo alimento à sua disposição. Antônio aceitou o desafio e, no dia combinado, apresentou-se com o Santíssimo Sacramento, enquanto o homem oferecia alimento ao animal, que havia permanecido três dias sem comer. Apesar da fome, a mula deixou de lado a comida e, atendendo à ordem do Santo, ajoelhou-se diante da Hóstia consagrada, prestando-lhe reverência. O acontecimento impressionou profundamente os presentes e levou o homem a reconhecer a presença de Cristo na Eucaristia. Esses episódios, juntamente com os numerosos outros milagres tradicionalmente associados à sua vida, explicam o título de \"Taumaturgo\" atribuído a Santo Antônio. Deus o cumulou de graças extraordinárias, concedendo-lhe dons pelos quais se manifestavam Sua onipotência e Sua misericórdia, servindo-se de seu humilde servo para confirmar a Fé, combater os erros e conduzir as almas à Verdade do Evangelho."
+    },
+    {
+     "id": "p-antonio-25",
+     "tipo": "subtitulo",
+     "texto": "Superior provincial e encontro com o Papa Gregório IX (1227–1230)",
+     "ancora": "antonio-provincial"
+    },
+    {
+     "id": "p-antonio-26",
+     "tipo": "paragrafo",
+     "texto": "Após a morte de São Francisco, em outubro de 1226, Antônio retornou à Itália. Em 1227, foi escolhido para exercer o cargo de ministro provincial da Romanha, região que, naquela época, abrangia uma extensa área do norte da Itália. Nessa função, tornou-se responsável pela orientação e pelo governo das comunidades franciscanas de sua província, visitando os conventos e acompanhando a vida dos religiosos."
+    },
+    {
+     "id": "p-antonio-27",
+     "tipo": "paragrafo",
+     "texto": "Apesar das obrigações administrativas, não abandonou o ministério da pregação. Continuou percorrendo diferentes localidades, anunciando o Evangelho e atendendo aos fiéis que procuravam sua orientação espiritual. Entre as cidades pelas quais passou, Pádua ocupou um lugar especial em sua vida. Ali esteve em diferentes ocasiões e desenvolveu uma relação particularmente próxima com a comunidade franciscana de Santa Maria Mater Domini."
+    },
+    {
+     "id": "p-antonio-28",
+     "tipo": "paragrafo",
+     "texto": "Em 1230, participou do Capítulo Geral da Ordem, realizado em Assis, e deixou o cargo de ministro provincial. Naquele mesmo ano, foi enviado a Roma como integrante de uma comissão encarregada de tratar com o Papa Gregório IX de questões relativas à interpretação da Regra Franciscana."
+    },
+    {
+     "id": "p-antonio-29",
+     "tipo": "paragrafo",
+     "texto": "Durante sua permanência em Roma, Antônio teve a oportunidade de pregar diante do pontífice. Impressionado com seu extraordinário conhecimento das Sagradas Escrituras, Gregório IX teria lhe atribuído o célebre título de «Arca do Testamento», em referência à riqueza de sua formação bíblica. Esse reconhecimento manifestava a grande estima que o frade português havia conquistado também entre as mais altas autoridades da Igreja."
+    },
+    {
+     "id": "p-antonio-30",
+     "tipo": "paragrafo",
+     "texto": "Concluída essa missão, Antônio pôde dedicar-se mais intensamente à pregação e ao atendimento dos fiéis, preparando-se para a última etapa de sua vida apostólica, que teria como principal cenário a cidade de Pádua."
+    },
+    {
+     "id": "p-antonio-31",
+     "tipo": "subtitulo",
+     "texto": "Últimos anos em Pádua e morte (1230-1231)",
+     "ancora": "antonio-morte"
+    },
+    {
+     "id": "p-antonio-32",
+     "tipo": "paragrafo",
+     "texto": "Depois de concluir sua missão em Roma, Antônio estabeleceu-se em Pádua, onde se dedicou intensamente à pregação, à confissão e à orientação espiritual dos fiéis. Durante a Quaresma de 1231, pregou diariamente, atraindo grandes multidões que vinham ouvi-lo."
+    },
+    {
+     "id": "p-antonio-33",
+     "tipo": "paragrafo",
+     "texto": "Já bastante debilitado pela intensa atividade apostólica, retirou-se por algum tempo para Camposampiero, nas proximidades de Pádua, a fim de descansar e continuar sua vida de oração. Segundo a tradição, hospedou-se junto ao conde Tiso e passou parte desse período em recolhimento, numa pequena cela construída entre os ramos de uma nogueira."
+    },
+    {
+     "id": "p-antonio-34",
+     "tipo": "paragrafo",
+     "texto": "Em junho de 1231, sentindo que suas forças diminuíam, decidiu retornar a Pádua. Durante o caminho, porém, seu estado de saúde se agravou, e foi levado ao convento de Santa Maria de Arcella, nos arredores da cidade. Ali, em 13 de junho de 1231, faleceu, pronunciando, segundo a tradição, as palavras: \"Vejo o meu Senhor\"."
+    },
+    {
+     "id": "p-antonio-35",
+     "tipo": "paragrafo",
+     "texto": "Sua morte provocou grande comoção entre os habitantes de Pádua, e logo se espalhou a fama de sua santidade, acompanhada de numerosos relatos de graças e milagres. Menos de um ano depois, em 30 de maio de 1232, o Papa Gregório IX canonizou Antônio em Spoleto, na Itália."
+    },
+    {
+     "id": "p-antonio-36",
+     "tipo": "paragrafo",
+     "texto": "Em 1263, seus restos mortais foram trasladados para a basílica construída em sua honra, em Pádua. Séculos mais tarde, em 16 de janeiro de 1946, o Papa Pio XII declarou Santo Antônio Doutor da Igreja, conferindo-lhe o título de \"Doutor Evangélico\", em reconhecimento à profundidade de sua doutrina e à importância de sua pregação."
+    },
+    {
+     "id": "p-antonio-37",
+     "tipo": "subtitulo",
+     "texto": "A devoção a Santo Antônio no Brasil",
+     "ancora": "antonio-brasil"
+    },
+    {
+     "id": "p-antonio-38",
+     "tipo": "paragrafo",
+     "texto": "A devoção a Santo Antônio chegou ao Brasil com os colonizadores portugueses, sendo difundida principalmente pelos frades franciscanos, que tiveram papel fundamental na implantação do catolicismo em terras brasileiras. Durante o período colonial, seu culto ganhou grande popularidade, levando numerosas igrejas, capelas, conventos, freguesias e até cidades a serem colocados sob sua proteção. A própria presença franciscana contribuiu para essa expansão: diversos conventos fundados na América Portuguesa receberam seu nome, e a primeira Custódia franciscana estabelecida no Brasil, em Olinda, em 1585, foi dedicada a Santo Antônio. Assim, sua devoção espalhou-se pelas diferentes regiões do país, tornando-o uma das figuras mais queridas da religiosidade popular brasileira, justificando a sua inclusão no calendário próprio do Brasil, sendo celebrado com rito de 2ª classe em todo território brasileiro."
+    },
+    {
+     "id": "p-antonio-39",
+     "tipo": "subtitulo",
+     "texto": "A devoção do nosso apostolado a Santo Antônio",
+     "ancora": "antonio-apostolado"
+    },
+    {
+     "id": "p-antonio-40",
+     "tipo": "paragrafo",
+     "texto": "Grande é o nosso carinho e a nossa gratidão a Santo Antônio, que continua demonstrando nos dias de hoje, mais claramente do que nunca, a sua valorosa intercessão diante de Deus, e essa tão poderosa súplica nos tem conseguido incontáveis benefícios, fazendo por valer os tantos títulos que constam em sua ladainha que rezamos semanalmente, seja dos favores mais simples como da restituição das coisas perdidas como das graças maiores e mais importantes como o auxílio no caminho da graça e na prática das virtudes, mostrando-se de forma particular, um grande intercessor pela causa da Missa Tridentina."
+    },
+    {
+     "id": "p-antonio-41",
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "ancora": "antonio-oracao"
+    },
+    {
+     "id": "p-antonio-42",
+     "tipo": "oracao",
+     "versos": [
+      {
+       "portugues": "Glorioso Santo Antônio, se todos os que a vós recorrem experimentam vosso valioso patrocínio, e todos os vossos devotos paduanos atestam vossa grande caridade, fazei que me encontre neste número afortunado. Intercedei por mim, intercedei pelas almas do purgatório, pelo Sumo Pontífice e por todos os membros do Corpo Místico de Jesus Cristo, a Santa Igreja Católica, Apostólica, Romana. Assim seja."
+      }
+     ]
     }
    ],
    "festa": {
@@ -85,7 +382,17 @@
     {
      "id": "p-filomena-1",
      "tipo": "paragrafo",
-     "texto": "Este texto ainda será escrito. A festa é em 11 de agosto."
+     "texto": "Santa Filomena viveu por volta do século III, era filha de um rei grego convertido ao cristianismo. Aos 13 anos, fez voto de castidade. Durante uma viagem a Roma para um tratado de paz, o imperador Diocleciano apaixonou-se por ela; após rejeitá-lo, ela sofreu diversos tormentos antes de ser decapitada. Os símbolos do seu martírio — duas âncoras, três flechas, uma palma e uma flor — foram encontrados gravados nas lajes de seu túmulo no século XIX, no cemitério de Priscila."
+    },
+    {
+     "id": "p-filomena-2",
+     "tipo": "paragrafo",
+     "texto": "Após permanecer oculta por cerca de 16 séculos, sua devoção foi amplamente propagada por São João Maria Vianney (o Santo Cura D'Ars), que a chamava de \"agente com Deus\", construiu um santuário em sua homenagem e alcançou a cura de uma grave doença após prometer missas em seu nome."
+    },
+    {
+     "id": "p-filomena-3",
+     "tipo": "paragrafo",
+     "texto": "Todos os detalhes do martírio se deram em revelação privada."
     }
    ],
    "festa": {
