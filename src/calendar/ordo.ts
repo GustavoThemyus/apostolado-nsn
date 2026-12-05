@@ -242,6 +242,37 @@ function celebracoesSeparadas(dia: DiaDoOrdo): Celebracao[] {
   ];
 }
 
+/** O que anuncia uma celebração no alto da página: nome, cor, grau e rito. */
+export interface Anuncio {
+  nome: string;
+  subtitulo?: string;
+  cor: Cor;
+  cores?: string;
+  grau?: string;
+  rito: string;
+}
+
+const COR_DO_POSTO: Record<string, Cor> = {
+  branc: "branco", vermelh: "vermelho", verde: "verde", rox: "roxo", pret: "preto", ros: "rosa", rós: "rosa",
+};
+
+/**
+ * Em 2027 a celebração traz a própria ficha; em 2026 tudo vem numa linha,
+ * "nome, rito – cor branca". Sem uma coisa nem outra, não se inventa.
+ */
+export function anuncioDe(c: Celebracao): Anuncio | undefined {
+  if (c.ficha) return c.ficha;
+  const posto = /^(.*),\s*([^,]+?)\s*[–-]\s*cor\s+(\p{L}+)\s*$/u.exec(c.posto?.trim() ?? "");
+  if (!posto) return undefined;
+  const [, nome, rito, escrita] = posto;
+  const cor = Object.entries(COR_DO_POSTO).find(([raiz]) => escrita.toLowerCase().startsWith(raiz))?.[1];
+  return cor && { nome, cor, rito: rito[0].toUpperCase() + rito.slice(1) };
+}
+
+/** Como se chama o lado de cá no painel que passa para a Igreja universal. */
+export const ladoDeCa = (proprio?: string): string =>
+  /Arquidiocese da Para/.test(proprio ?? "") ? "Na Arquidiocese da Paraíba" : "No Brasil";
+
 export interface NaMissa {
   gloria: boolean;
   credo: boolean;

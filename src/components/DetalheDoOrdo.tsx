@@ -3,7 +3,10 @@ import { Fragment, type ReactNode } from "react";
 import {
   analisarMissa,
   celebracoesDoOrdo,
+  anuncioDe,
+  ladoDeCa,
   ladosDoDia,
+  type Anuncio,
   patrocinioDoGrau,
   soAsPermitidas,
   naQuaresma,
@@ -97,11 +100,17 @@ function BlocoDaCelebracao({
   primeira,
   quaresma,
   soONome,
+  anunciada,
+  semProprio,
 }: {
   celebracao: Celebracao;
   primeira: boolean;
   quaresma: boolean;
   soONome: boolean;
+  /** O nome e a ficha já estão no alto do painel. */
+  anunciada?: boolean;
+  /** O próprio já está dito na aba do painel. */
+  semProprio?: string;
 }) {
   const naMissa = analisarMissa(celebracao.missa);
   const permitidas = celebracao.permitidas.map(soAsPermitidas);
@@ -109,17 +118,17 @@ function BlocoDaCelebracao({
 
   const corpo = (
     <>
-      {celebracao.posto && (primeira || !!rotulo) && (
+      {!anunciada && celebracao.posto && (primeira || !!rotulo) && (
         <p className="ordo__celebracao-posto">{celebracao.posto}</p>
       )}
 
-      {celebracao.proprio && (
+      {celebracao.proprio && celebracao.proprio !== semProprio && (
         <p className="ordo__celebracao-proprio">{celebracao.proprio}</p>
       )}
 
       {celebracao.titulo && <p className="ordo__celebracao-rotulo">{celebracao.titulo}</p>}
 
-      {celebracao.ficha && (
+      {!anunciada && celebracao.ficha && (
         <>
           {primeira && !celebracao.junta && (
             <p className="ordo__celebracao-posto">{celebracao.ficha.nome}</p>
@@ -137,7 +146,7 @@ function BlocoDaCelebracao({
           naMissa={naMissa}
           quaresma={quaresma}
           soONome={soONome}
-          titulo={primeira && !celebracao.ficha ? "Na Missa deste dia" : "Na Missa"}
+          titulo={anunciada || (primeira && !celebracao.ficha) ? "Na Missa deste dia" : "Na Missa"}
         />
       )}
 
@@ -177,7 +186,7 @@ export function DetalheDoOrdo({ dia }: { dia: DiaDoOrdo }) {
   };
   const postagem = postagemDoDia(publicadas(), paraVinculo);
 
-  const emLista = (missas: Celebracao[]) =>
+  const emLista = (missas: Celebracao[], jaDito: { anunciada?: boolean; proprio?: string } = {}) =>
     missas.map((c, i) => (
       <Fragment key={i}>
         {c.alternativa && !missas[i - 1]?.alternativa && (
@@ -190,9 +199,39 @@ export function DetalheDoOrdo({ dia }: { dia: DiaDoOrdo }) {
           primeira={i === 0 || !!c.junta}
           quaresma={naQuaresma(dia.tempo)}
           soONome={soONomeDaMissa(dia.data)}
+          anunciada={i === 0 && jaDito.anunciada}
+          semProprio={i === 0 ? jaDito.proprio : undefined}
         />
       </Fragment>
     ));
+
+  /*
+   * O anúncio da festa: o nome, o tempo, a cor, o grau e o rito. Quando há
+   * Missa da Igreja universal, cada lado tem o seu, e passar para o lado troca
+   * tudo junto.
+   */
+  const anunciar = (quem: Anuncio & { patrocinio?: string }, vinculo: typeof paraVinculo) => (
+    <>
+      <NomeDaFesta dia={vinculo} />
+      {quem.patrocinio && <p className="ordo__patrocinio">{quem.patrocinio}</p>}
+      {quem.subtitulo && !celebracoes.some((c) => c.junta) && (
+        <p className="ordo__patrocinio">{quem.subtitulo}</p>
+      )}
+      <Ficha tempo={dia.tempo} cor={quem.cor} grau={quem.grau} rito={quem.rito} />
+
+      {quem.cores && <p className="ordo__cores">{quem.cores[0].toUpperCase() + quem.cores.slice(1)}.</p>}
+      {dia.guarda && <p className="ordo__guarda">Dia santo de guarda.</p>}
+      {dia.penitencia && (
+        <p className="dia__penitencia">
+          <strong>{NOME_DA_PENITENCIA[dia.penitencia]}.</strong> Como o Ordo o marca.
+        </p>
+      )}
+    </>
+  );
+
+  const daqueleDia = anunciar({ ...dia, rito, patrocinio }, paraVinculo);
+  const deFora = universal.length > 0 ? anuncioDe(universal[0]) : undefined;
+  const aqui = ladoDeCa(dia.proprio ?? daqui[0]?.proprio);
 
   return (
     <div className="calendario__detalhe">
@@ -200,34 +239,41 @@ export function DetalheDoOrdo({ dia }: { dia: DiaDoOrdo }) {
         {dia.data.getUTCDate()} de {MESES[dia.data.getUTCMonth()]} de{" "}
         {dia.data.getUTCFullYear()}
       </p>
-      <NomeDaFesta dia={paraVinculo} />
-      {patrocinio && <p className="ordo__patrocinio">{patrocinio}</p>}
-      {dia.subtitulo && !celebracoes.some((c) => c.junta) && (
-        <p className="ordo__patrocinio">{dia.subtitulo}</p>
-      )}
-      <Ficha tempo={dia.tempo} cor={dia.cor} grau={dia.grau} rito={rito} />
-
-      {dia.cores && <p className="ordo__cores">{dia.cores[0].toUpperCase() + dia.cores.slice(1)}.</p>}
-      {dia.guarda && <p className="ordo__guarda">Dia santo de guarda.</p>}
-      {dia.penitencia && (
-        <p className="dia__penitencia">
-          <strong>{NOME_DA_PENITENCIA[dia.penitencia]}.</strong> Como o Ordo o marca.
-        </p>
-      )}
 
       {universal.length > 0 ? (
         <Deslize
           key={comoIso(dia.data)}
           paineis={[
-            { rotulo: "No Brasil", corpo: emLista(daqui) },
+            {
+              rotulo: aqui,
+              corpo: (
+                <>
+                  {daqueleDia}
+                  {emLista(daqui, { proprio: aqui })}
+                </>
+              ),
+            },
             {
               rotulo: universal[0].rotulo!.replace(/\s*:\s*$/, "").trim(),
-              corpo: emLista(universal),
+              corpo: (
+                <>
+                  {deFora &&
+                    anunciar(deFora, {
+                      nome: deFora.nome,
+                      data: dia.data,
+                      comemoracoes: analisarMissa(universal[0].missa)?.comemoracoes,
+                    })}
+                  {emLista(universal, { anunciada: !!deFora })}
+                </>
+              ),
             },
           ]}
         />
       ) : (
-        emLista(daqui)
+        <>
+          {daqueleDia}
+          {emLista(daqui)}
+        </>
       )}
 
       {dia.anexos && dia.anexos.length > 0 && (

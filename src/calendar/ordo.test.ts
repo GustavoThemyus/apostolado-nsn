@@ -7,6 +7,8 @@ import {
   carregarOrdo,
   celebracoesDoOrdo,
   ladosDoDia,
+  anuncioDe,
+  ladoDeCa,
   type DiaDoOrdo,
   ehFestaMaiorDoOrdo,
   mesDoOrdo,
@@ -43,6 +45,22 @@ async function rodar() {
     conferir("as daqui ficam no primeiro painel", daqui.map((x) => x.missa), ["a", "b"]);
     conferir("as da Igreja universal ficam no segundo",
       universal.map((x) => x.missa), ["c", "d"]);
+  }
+
+  {
+    /* passar para a Igreja universal troca o anúncio inteiro: tem de haver um */
+    for (const ano of ANOS_COM_ORDO) {
+      const arquivo = await carregarOrdo(ano);
+      const meses = Array.from({ length: 12 }, (_, i) => mesDoOrdo(arquivo!, ano, i + 1)).flat();
+      const sem = meses.filter((d) => {
+        const { universal } = ladosDoDia(celebracoesDoOrdo(d));
+        return universal.length > 0 && !anuncioDe(universal[0]);
+      }).map((d) => d.data.toISOString().slice(0, 10));
+      conferir(`${ano}: todo lado da Igreja universal tem o que anunciar`, sem, []);
+    }
+    conferir("o lado de cá toma o nome da Arquidiocese quando é dela",
+      [ladoDeCa("Na Arquidiocese da Paraíba"), ladoDeCa("Próprio do Brasil"), ladoDeCa()],
+      ["Na Arquidiocese da Paraíba", "No Brasil", "No Brasil"]);
   }
 
   for (const ano of ANOS_COM_ORDO) {
