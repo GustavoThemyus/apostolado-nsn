@@ -90,6 +90,21 @@ CAMPOS = {"Subtítulo": "subtitulo", "Grau": "grau", "Rito": "rito", "Cor": "cor
 SO_PENITENCIA = re.compile(r"^(Dia de (jejum e )?abstinência|Hoje é dispensada a Abstinência de carne)$", re.I)
 
 
+NAO_TEM = re.compile(r"não tem\.?", re.I)
+POSTO_NO_TITULO = re.compile(r"(.+?), (\w[\w ]*?) [–-] cor (\w+)")
+SUBTITULO = re.compile(r"^(?=[ \t]*Subtítulo:)", re.M)
+
+
+def missas_juntas(trecho):
+    """
+    As três Missas do Natal vêm num bloco só, cada uma aberta pelo seu
+    "Subtítulo:", sem a frase que separa as outras Missas do dia.
+    """
+    aberturas = [m.start() for m in SUBTITULO.finditer(trecho)]
+    cortes = [i for i in aberturas if "Missas permitidas" in trecho[:i]]
+    return [trecho[a:b] for a, b in zip([0, *cortes], [*cortes, len(trecho)])]
+
+
 def eh_formato_novo(corpo):
     return re.search(r"^Cor: ", corpo, re.M) is not None
 
@@ -107,23 +122,28 @@ def paragrafos(linhas):
 
 
 def ler_missa(linhas, onde, problemas):
-    missa, i = {}, 0
+    missa, i, ditos = {}, 0, set()
     while i < len(linhas):
         linha = linhas[i].strip()
         if not linha:
             if "cor" in missa:
                 break
         elif (m := re.match(r"(Subtítulo|Grau|Rito|Cor):\s*(.+)$", linha)):
-            missa[CAMPOS[m.group(1)]] = m.group(2).strip()
+            ditos.add(CAMPOS[m.group(1)])
+            if not NAO_TEM.fullmatch(m.group(2).strip()):
+                missa[CAMPOS[m.group(1)]] = m.group(2).strip()
         elif linha.lower() == "dia santo de guarda":
             missa["guarda"] = True
-        elif linha.endswith(":"):
-            missa["proprio"] = linha.rstrip(":").strip()
+        elif linha.endswith((":", ";")):
+            missa["proprio"] = linha.rstrip(":;").strip()
+        elif linha.startswith("Missa ") and "cor" not in missa:
+            # o nome da Missa que se diz, quando não é a do dia: "Missa quotidiana de Defuntos"
+            missa["subtitulo"] = linha
         else:
             problemas.append(f"{onde}: linha desconhecida na cabeça: {linha!r}")
         i += 1
 
-    if "rito" not in missa or "cor" not in missa:
+    if "rito" not in ditos or "cor" not in missa:
         problemas.append(f"{onde}: falta Rito ou Cor")
         return None
     escrita = missa["cor"]
@@ -136,22 +156,36 @@ def ler_missa(linhas, onde, problemas):
     if not re.fullmatch(r"\w+", escrita):
         missa["cores"] = escrita
 
+    missa.setdefault("rito", "")
     missa["partes"] = [p for p in paragrafos(linhas[i:]) if not SO_PENITENCIA.match(p)]
     return missa
 
 
 def ler_dia_novo(nome, corpo, data, problemas):
     pedacos = SEPARADOR.split(corpo)
-    dia = ler_missa(pedacos[0].split("\n"), data, problemas)
+    primeiras = missas_juntas(pedacos[0])
+    dia = ler_missa(primeiras[0].split("\n"), data, problemas)
     if dia is None:
         return None
     dia = {"nome": nome, **dia}
     outras = []
+    for texto in primeiras[1:]:
+        missa = ler_missa(texto.split("\n"), data, problemas)
+        if missa is None:
+            continue
+        missa.pop("guarda", None)
+        outras.append({"junta": True, "nome": nome, **missa})
     for abertura, texto in zip(pedacos[1::2], pedacos[2::2]):
         linhas = texto.strip("\n").split("\n")
         while linhas and not linhas[0].strip():
             linhas.pop(0)
-        titulo = linhas.pop(0).strip() if linhas else ""
+        titulo = nome
+        if linhas and (posto := POSTO_NO_TITULO.fullmatch(linhas[0].strip())):
+            # a Missa anunciada numa linha só: "nome, rito – cor"
+            titulo, rito, cor = posto.groups()
+            linhas = [f"Rito: {rito[0].upper()}{rito[1:]}", f"Cor: {cor.capitalize()}", *linhas[1:]]
+        elif linhas and not re.match(r"[ \t]*(Subtítulo|Grau|Rito|Cor):", linhas[0]):
+            titulo = linhas.pop(0).strip()
         missa = ler_missa(linhas, f"{data} ({titulo})", problemas)
         if missa is None:
             continue
@@ -254,6 +288,9 @@ def principal():
             dados = f.read()
 
     dias, problemas = ler(dados)
+    # a agenda de um ano começa no Advento anterior, que já tem a sua
+    if (ano := re.search(r"-(\d{4})$", AGENDA)):
+        dias = {d: v for d, v in dias.items() if d.startswith(ano.group(1))}
     for p in problemas[:20]:
         print("  !", p)
     if problemas:

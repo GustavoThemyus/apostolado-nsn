@@ -2,7 +2,7 @@ import json, os, re, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from importar import (ICS, PASTA, CORES, ESCRITA, SEPARADOR, cabeca_e_resto, desdobrar,
-                      campo, eh_formato_novo, eh_lembrete)
+                      campo, eh_formato_novo, eh_lembrete, AGENDA, POSTO_NO_TITULO)
 
 with open(ICS, encoding="utf-8") as f:
     bruto = desdobrar(f.read())
@@ -17,6 +17,9 @@ for evento in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", bruto, re.S):
                     "descricao": campo(evento, "DESCRIPTION")}
 
 publicado = {}
+if (ano := re.search(r"-(\d{4})$", AGENDA)):
+    origem = {d: v for d, v in origem.items() if d.startswith(ano.group(1))}
+
 anos = sorted(a for a in os.listdir(PASTA) if a.endswith(".json"))
 anos = [a for a in anos if any(d.startswith(a[:4]) for d in origem)]
 for arquivo in anos:
@@ -41,19 +44,30 @@ def conferir_formato_novo(data, dia, titulo, corpo):
         problemas.append(f"{data}: nome difere do título do Ordo")
     missas = [dia, *dia.get("outras", [])]
     abertas = len(SEPARADOR.findall(corpo))
-    if abertas != len(missas) - 1:
+    separadas = [m for m in missas[1:] if not m.get("junta")]
+    if abertas != len(separadas):
         problemas.append(f"{data}: o Ordo abre {abertas} Missas extras, "
-                         f"publicadas {len(missas) - 1}")
-    sobra = juntar(SEPARADOR.sub("", corpo))
+                         f"publicadas {len(separadas)}")
+    limpo = SEPARADOR.sub("", corpo)
+    # a linha "nome, rito – cor" diz três campos de uma vez
+    for linha in limpo.split("\n"):
+        if (posto := POSTO_NO_TITULO.fullmatch(linha.strip())):
+            nome, rito, cor = posto.groups()
+            chave = next((c for c, raiz in ESCRITA.items() if cor.lower().startswith(raiz)), cor)
+            limpo = limpo.replace(linha, f"{nome}\nRito: {rito}\nCor: {chave}")
+    sobra = juntar(limpo)
     publicadas = []
     for i, m in enumerate(missas):
         publicadas += m.get("partes", [])
-        publicadas += [f"{r}: {m[c]}" for r, c in (("Subtítulo", "subtitulo"),
-                       ("Grau", "grau"), ("Rito", "rito")) if c in m]
+        publicadas += [f"{r}: {m[c]}" for r, c in (("Grau", "grau"), ("Rito", "rito"))
+                       if m.get(c)]
+        if (sub := m.get("subtitulo")):
+            # ou vem rotulado, ou é a linha do nome da Missa que lá se diz
+            publicadas.append(f"Subtítulo: {sub}" if f"Subtítulo: {sub}" in corpo else sub)
         publicadas.append(f"Cor: {m.get('cores', m['cor'])}")
         if "proprio" in m:
-            publicadas.append(f"{m['proprio']}:")
-        if i:
+            publicadas.append(m["proprio"])
+        if i and m["nome"] != dia["nome"]:
             publicadas.append(m["nome"])
     for trecho in sorted(map(juntar, publicadas), key=len, reverse=True):
         achado = re.search(re.escape(trecho), sobra, re.I)
@@ -63,6 +77,10 @@ def conferir_formato_novo(data, dia, titulo, corpo):
         sobra = sobra[:achado.start()] + " " + sobra[achado.end():]
     sobra = re.sub(r"Dia santo de guarda|Dia de (jejum e )?abstinência|"
                    r"Hoje é dispensada a Abstinência de carne", "", sobra, flags=re.I)
+    sobra = re.sub(r"(Rito|Grau): não tem\.?", "", sobra, flags=re.I)
+    # o que sobra do nome repetido e da pontuação dos cabeçalhos
+    sobra = re.sub(re.escape(juntar(dia["nome"])), "", sobra)
+    sobra = re.sub(r"(?<!\w)[:;](?!\w)", "", sobra)
     if sobra.strip():
         problemas.append(f"{data}: ficou de fora: {juntar(sobra)[:80]!r}")
 

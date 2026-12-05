@@ -64,7 +64,8 @@ async function rodar() {
     const foraDoAno: string[] = [];
     for (const [data, dia] of Object.entries(arquivo.dias)) {
       if (!dia.nome?.trim()) semNome.push(data);
-      if (!(dia.rito ?? dia.grau)?.trim()) semGrau.push(data);
+      /* vazio é o "não tem" do Ordo; faltar o campo é outra coisa */
+      if ((dia.rito ?? dia.grau) === undefined) semGrau.push(data);
       if (!CORES.includes(dia.cor)) corEstranha.push(`${data}=${dia.cor}`);
       if (!data.startsWith(`${ano}-`)) foraDoAno.push(data);
     }
@@ -85,12 +86,23 @@ async function rodar() {
 
       const missas = todos.flatMap((d) => celebracoesDoOrdo(d)
         .map((c) => [d.data.toISOString().slice(0, 10), c] as const));
-      conferir(`${ano}: só a Sexta-feira e o Sábado Santo ficam sem tabela`,
+      conferir(`${ano}: só o Tríduo e a Vigília de Pentecostes ficam sem tabela`,
         missas.filter(([, c]) => !analisarMissa(c.missa))
-          .map(([d]) => d.slice(5)).filter((d) => !["03-26", "03-27"].includes(d)), []);
-      conferir(`${ano}: toda tabela reconhece a despedida e o Prefácio`,
+          .map(([d]) => d.slice(5)).filter((d) => !["03-26", "03-27", "05-15"].includes(d)), []);
+      conferir(`${ano}: toda tabela reconhece o Prefácio`,
         missas.map(([, c]) => analisarMissa(c.missa))
-          .filter((n) => n && (!n.fecho || !n.prefacio)).length, 0);
+          .filter((n) => n && !n.prefacio).length, 0);
+      /* em 3 de outubro o Ordo não escreve a despedida */
+      conferir(`${ano}: só um dia vem sem despedida`,
+        missas.filter(([, c]) => analisarMissa(c.missa)?.fecho === undefined && analisarMissa(c.missa))
+          .map(([d]) => d.slice(5)), ["10-03"]);
+      conferir(`${ano}: o quadro não deixa um "e" solto`,
+        missas.filter(([, c]) => analisarMissa(c.missa)?.resto.some((r) => /^(e\b|Communicantes)/.test(r)))
+          .map(([d]) => d.slice(5)), []);
+      const natal = todos.find((d) => d.data.getUTCMonth() === 11 && d.data.getUTCDate() === 25);
+      conferir(`${ano}: as três Missas do Natal ficam abertas`,
+        natal && celebracoesDoOrdo(natal).map((c) => c.titulo),
+        ["Missa da Noite", "Missa da Aurora", "Missa do Dia"]);
       conferir(`${ano}: a Oração sobre o povo não entra nas orações do tempo`,
         missas.map(([, c]) => analisarMissa(c.missa))
           .filter((n) => n?.oracoes.some((o) => /sobre o povo/i.test(o))).length, 0);
@@ -99,7 +111,7 @@ async function rodar() {
         quartaDeCinzas && naMissaDoOrdo(quartaDeCinzas)?.oracaoSobreOPovo, true);
       conferir(`${ano}: toda Missa extra tem nome, rito e cor`,
         todos.flatMap((d) => d.outras ?? [])
-          .filter((o) => !o.nome || !o.rito || !CORES.includes(o.cor)).length, 0);
+          .filter((o) => !o.nome || o.rito === undefined || !CORES.includes(o.cor)).length, 0);
     }
 
     const janeiro = mesDoOrdo(arquivo, ano, 1);

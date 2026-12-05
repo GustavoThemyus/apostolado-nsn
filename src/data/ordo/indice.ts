@@ -4,7 +4,7 @@ export const ANOS: number[] = [2026, 2027];
 
 export const ATE: Record<number, string> = {
   2026: "2026-12-31",
-  2027: "2027-03-31",
+  2027: "2027-12-31",
 };
 
 export const ARQUIVOS: Record<number, () => Promise<{ default: unknown }>> = {

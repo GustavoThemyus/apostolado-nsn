@@ -23,6 +23,8 @@ export interface DiaDoOrdo {
 export interface OutraMissa {
   rotulo?: string;
   alternativa?: boolean;
+  /** Uma das Missas do próprio dia, como as três do Natal: fica aberta. */
+  junta?: boolean;
   nome: string;
   subtitulo?: string;
   proprio?: string;
@@ -103,7 +105,10 @@ export const ehFestaMaiorDoOrdo = (dia: DiaDoOrdo): boolean =>
 
 export interface Celebracao {
   rotulo?: string;
-  ficha?: Omit<OutraMissa, "rotulo" | "alternativa" | "proprio" | "partes">;
+  ficha?: Omit<OutraMissa, "rotulo" | "alternativa" | "junta" | "proprio" | "partes">;
+  junta?: boolean;
+  /** "Missa da Aurora": o que distingue as Missas que ficam abertas. */
+  titulo?: string;
   posto?: string;
   missa?: string;
   proprio?: string;
@@ -222,14 +227,17 @@ function celebracoesSeparadas(dia: DiaDoOrdo): Celebracao[] {
     }
     return c;
   };
+  const juntas = (dia.outras ?? []).some((o) => o.junta);
   return [
-    { ...ler(dia.partes), proprio: dia.proprio },
-    ...(dia.outras ?? []).map(({ rotulo, alternativa, proprio, partes, ...ficha }) => ({
+    { ...ler(dia.partes), proprio: dia.proprio, titulo: juntas ? dia.subtitulo : undefined },
+    ...(dia.outras ?? []).map(({ rotulo, alternativa, junta, proprio, partes, ...ficha }) => ({
       ...ler(partes),
       rotulo,
       alternativa,
+      junta,
       proprio,
-      ficha,
+      titulo: junta ? ficha.subtitulo : undefined,
+      ficha: junta ? { ...ficha, subtitulo: undefined } : ficha,
     })),
   ];
 }
@@ -264,8 +272,13 @@ const ORACAO_SEM_NOME = /(^|\s)(própri[oa]s?|única)\b/i;
 
 const CORTE_DA_ORACAO = /\s+e\s+(?=[Oo]ração\b)/;
 
-export function analisarMissa(linha: string | undefined): NaMissa | null {
-  if (!linha?.startsWith("Missa")) return null;
+export function analisarMissa(crua: string | undefined): NaMissa | null {
+  if (!crua?.startsWith("Missa")) return null;
+  /* itens que o Ordo às vezes cola: "Credo e Prefácio", e a vírgula no lugar do ponto e vírgula */
+  const linha = crua
+    .replace(/(Credo(\s*\([^)]*\))?)\s+e\s+(?=Pref)/g, "$1; ")
+    .replace(/\bPref\.\s/g, "Prefácio ")
+    .replace(/,\s*(?=Communicantes|Ite,? Missa est)/g, "; ");
 
   const gloria = achar(linha, "Glória");
   const credo = achar(linha, "Credo");
@@ -292,6 +305,8 @@ export function analisarMissa(linha: string | undefined): NaMissa | null {
   for (const cru of segmentos) {
     const p = cru.trim();
     if (/^(sem\s+)?Oração sobre o povo/.test(p)) continue;
+    /* o Communicantes dito à parte já vai junto do Prefácio */
+    if (p.startsWith("Communicantes")) continue;
     if (/^(sem\s+)?(Trato|Gradual)\b/.test(p) || /^Sequência/.test(p) || /Aleluia/.test(p)) {
       entreAsLeituras.push(p);
     } else if (/comemoração/i.test(p)) {
@@ -321,7 +336,10 @@ export function analisarMissa(linha: string | undefined): NaMissa | null {
     gloriaPorque: gloria.porque,
     credo: credo.tem,
     credoPorque: credo.porque,
-    prefacio: prefacio?.replace(/^Prefácio( e Communicantes)?\s*/, ""),
+    prefacio: [
+      prefacio?.replace(/^Prefácio( e Communicantes)?\s*/, ""),
+      primeiro(linha, /(?<=; )Communicantes[^;]*/),
+    ].filter(Boolean).join(" e ") || undefined,
     communicantes: composto || undefined,
     oracaoSobreOPovo: sobreOPovo.tem,
     fecho,

@@ -82,10 +82,12 @@ function Ficha({ grau, rito, cor, tempo }: Pick<DiaDoOrdo, "grau" | "rito" | "co
           <dd>{grau}</dd>
         </div>
       )}
-      <div>
-        <dt>Rito</dt>
-        <dd>{rito}</dd>
-      </div>
+      {rito && (
+        <div>
+          <dt>Rito</dt>
+          <dd>{rito}</dd>
+        </div>
+      )}
     </dl>
   );
 }
@@ -115,9 +117,13 @@ function BlocoDaCelebracao({
         <p className="ordo__celebracao-proprio">{celebracao.proprio}</p>
       )}
 
+      {celebracao.titulo && <p className="ordo__celebracao-rotulo">{celebracao.titulo}</p>}
+
       {celebracao.ficha && (
         <>
-          {primeira && <p className="ordo__celebracao-posto">{celebracao.ficha.nome}</p>}
+          {primeira && !celebracao.junta && (
+            <p className="ordo__celebracao-posto">{celebracao.ficha.nome}</p>
+          )}
           {celebracao.ficha.subtitulo && (
             <p className="ordo__patrocinio">{celebracao.ficha.subtitulo}</p>
           )}
@@ -181,7 +187,7 @@ export function DetalheDoOrdo({ dia }: { dia: DiaDoOrdo }) {
         )}
         <BlocoDaCelebracao
           celebracao={c}
-          primeira={i === 0}
+          primeira={i === 0 || !!c.junta}
           quaresma={naQuaresma(dia.tempo)}
           soONome={soONomeDaMissa(dia.data)}
         />
@@ -196,7 +202,9 @@ export function DetalheDoOrdo({ dia }: { dia: DiaDoOrdo }) {
       </p>
       <NomeDaFesta dia={paraVinculo} />
       {patrocinio && <p className="ordo__patrocinio">{patrocinio}</p>}
-      {dia.subtitulo && <p className="ordo__patrocinio">{dia.subtitulo}</p>}
+      {dia.subtitulo && !celebracoes.some((c) => c.junta) && (
+        <p className="ordo__patrocinio">{dia.subtitulo}</p>
+      )}
       <Ficha tempo={dia.tempo} cor={dia.cor} grau={dia.grau} rito={rito} />
 
       {dia.cores && <p className="ordo__cores">{dia.cores[0].toUpperCase() + dia.cores.slice(1)}.</p>}

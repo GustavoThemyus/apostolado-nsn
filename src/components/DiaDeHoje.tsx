@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { Fragment, useMemo } from "react";
 import { Elo } from "../routes/Elo";
 import { diaLiturgico } from "../calendar/precedencia";
 import { analisarMissa, celebracoesDoOrdo, patrocinioDoGrau, naQuaresma, soONomeDaMissa, temOrdo, type DiaDoOrdo } from "../calendar/ordo";
@@ -128,10 +128,12 @@ function DoOrdo({ dia }: { dia: DiaDoOrdo }) {
             <dd>{dia.grau}</dd>
           </div>
         )}
-        <div>
-          <dt>Rito</dt>
-          <dd>{rito}</dd>
-        </div>
+        {rito && (
+          <div>
+            <dt>Rito</dt>
+            <dd>{rito}</dd>
+          </div>
+        )}
       </dl>
       {dia.guarda && <p className="ordo__guarda">Dia santo de guarda.</p>}
       {dia.penitencia && (
@@ -145,13 +147,26 @@ function DoOrdo({ dia }: { dia: DiaDoOrdo }) {
           {naMissa.comemoracoes.map(semOChapeu).join("; ")}
         </p>
       )}
-      {naMissa && <TabelaDaMissa
-          naMissa={naMissa}
-          titulo="Na Missa deste dia"
-          quaresma={naQuaresma(dia.tempo)}
-          soONome={soONomeDaMissa(dia.data)}
-        />}
-      <NotasDoOrdo notas={celebracao?.notas ?? []} />
+      {/* as Missas do próprio dia, como as três do Natal, aparecem todas */}
+      {celebracoesDoOrdo(dia)
+        .filter((c, i) => i === 0 || c.junta)
+        .map((c, i) => {
+          const dela = analisarMissa(c.missa);
+          return (
+            <Fragment key={i}>
+              {c.titulo && <p className="ordo__celebracao-rotulo">{c.titulo}</p>}
+              {dela && (
+                <TabelaDaMissa
+                  naMissa={dela}
+                  titulo={c.titulo ? "Na Missa" : "Na Missa deste dia"}
+                  quaresma={naQuaresma(dia.tempo)}
+                  soONome={soONomeDaMissa(dia.data)}
+                />
+              )}
+              <NotasDoOrdo notas={c.notas} />
+            </Fragment>
+          );
+        })}
     </>
   );
 }
