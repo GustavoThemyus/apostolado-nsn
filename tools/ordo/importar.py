@@ -336,11 +336,14 @@ def publicados(ano):
 
 
 def manter_emprestados(dias):
-    """A agenda do ano não desfaz o mês que a do ano seguinte já deu."""
+    """
+    A agenda do ano não desfaz o mês que a do ano seguinte já deu. Anexo já
+    publicado fica; o dela só entra no dia que não tem nenhum.
+    """
     for prefixo in EMPRESTADOS.values():
         for data in [d for d in dias if d.startswith(prefixo)]:
-            novo = {k: v for k, v in publicados(data[:4])["dias"][data].items() if k != "anexos"}
-            if "anexos" in dias[data]:
+            novo = dict(publicados(data[:4])["dias"][data])
+            if "anexos" not in novo and "anexos" in dias[data]:
                 novo["anexos"] = dias[data]["anexos"]
             dias[data] = novo
 
@@ -349,8 +352,9 @@ def emprestar(emprestado):
     ano = min(emprestado)[:4]
     doc = publicados(ano)
     for data, dia in emprestado.items():
-        anexos = doc["dias"].get(data, {}).get("anexos")
-        doc["dias"][data] = {**dia, "anexos": anexos} if anexos else dia
+        # o anexo posto na agenda base vale; sem ele, fica o que já estava
+        antigos = doc["dias"].get(data, {}).get("anexos")
+        doc["dias"][data] = {**dia, "anexos": antigos} if antigos and "anexos" not in dia else dia
     with open(os.path.join(PASTA, f"{ano}.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
         f.write("\n")

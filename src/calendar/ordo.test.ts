@@ -264,7 +264,8 @@ async function rodar() {
 
   if (de2026) {
     const comAnexo = Object.values(de2026.dias).filter((d) => d.anexos?.length);
-    conferir("87 dias trazem o próprio da Missa", comAnexo.length, 87);
+    /* piso, e não conta exata: o Perez vai anexando na agenda base */
+    conferir("ao menos 87 dias trazem o próprio da Missa", comAnexo.length >= 87, true);
     conferir("todo anexo tem nome e endereço",
       comAnexo.flatMap((d) => d.anexos!).filter((a) => !a.nome || !a.url).length, 0);
     conferir("todo anexo aponta para o Drive",

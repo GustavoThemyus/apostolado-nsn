@@ -37,11 +37,7 @@ for arquivo in anos:
 if AGENDA == "ordo":
     alheios = tuple(EMPRESTADOS.values())
     origem = {d: v for d, v in origem.items() if not d.startswith(alheios)}
-    anexos_alheios = sum(len(v.get("anexos") or []) for d, v in publicado.items()
-                         if d.startswith(alheios))
     publicado = {d: v for d, v in publicado.items() if not d.startswith(alheios)}
-else:
-    anexos_alheios = 0
 
 problemas = []
 
@@ -129,7 +125,12 @@ for data, dia in sorted(publicado.items()):
                          f"{len(dia.get('partes', []))} publicadas)")
 
 noIcs = sum(len(d.get("anexos") or []) for d in publicado.values())
-naOrigem = len(re.findall(r"\r?\nATTACH", bruto)) - anexos_alheios
+# na agenda antiga, os anexos do mês emprestado não entram na conta de nenhum lado
+naOrigem = sum(
+    len(re.findall(r"\r?\nATTACH", evento))
+    for evento in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", bruto, re.S)
+    if not (AGENDA == "ordo" and (d := re.search(r"DTSTART[^:]*:(\d{4})(\d{2})", evento))
+            and f"{d.group(1)}-{d.group(2)}" in EMPRESTADOS.values()))
 # o mês emprestado guarda os anexos da outra agenda
 if emprestado:
     noIcs -= sum(len(v.get("anexos") or []) for d, v in publicado.items()
