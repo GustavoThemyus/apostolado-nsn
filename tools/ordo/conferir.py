@@ -2,7 +2,8 @@ import json, os, re, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from importar import (ICS, PASTA, CORES, ESCRITA, SEPARADOR, cabeca_e_resto, desdobrar,
-                      campo, eh_formato_novo, eh_lembrete, AGENDA, POSTO_NO_TITULO)
+                      campo, eh_formato_novo, eh_lembrete, AGENDA, POSTO_NO_TITULO,
+                      EMPRESTADOS)
 
 with open(ICS, encoding="utf-8") as f:
     bruto = desdobrar(f.read())
@@ -17,14 +18,30 @@ for evento in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", bruto, re.S):
                     "descricao": campo(evento, "DESCRIPTION")}
 
 publicado = {}
+emprestado = EMPRESTADOS.get(AGENDA)
 if (ano := re.search(r"-(\d{4})$", AGENDA)):
-    origem = {d: v for d, v in origem.items() if d.startswith(ano.group(1))}
+    origem = {d: v for d, v in origem.items()
+              if d.startswith(ano.group(1)) or (emprestado and d.startswith(emprestado))}
 
 anos = sorted(a for a in os.listdir(PASTA) if a.endswith(".json"))
 anos = [a for a in anos if any(d.startswith(a[:4]) for d in origem)]
 for arquivo in anos:
     with open(os.path.join(PASTA, arquivo), encoding="utf-8") as f:
-        publicado.update(json.load(f)["dias"])
+        dele = json.load(f)["dias"]
+    # do ano que só empresta um mês, é esse mês que se confere
+    if ano and not arquivo.startswith(ano.group(1)):
+        dele = {d: v for d, v in dele.items() if d.startswith(emprestado)}
+    publicado.update(dele)
+
+# o mês que veio de outra agenda se confere com ela, e não com esta
+if AGENDA == "ordo":
+    alheios = tuple(EMPRESTADOS.values())
+    origem = {d: v for d, v in origem.items() if not d.startswith(alheios)}
+    anexos_alheios = sum(len(v.get("anexos") or []) for d, v in publicado.items()
+                         if d.startswith(alheios))
+    publicado = {d: v for d, v in publicado.items() if not d.startswith(alheios)}
+else:
+    anexos_alheios = 0
 
 problemas = []
 
@@ -66,7 +83,7 @@ def conferir_formato_novo(data, dia, titulo, corpo):
             publicadas.append(f"Subtítulo: {sub}" if f"Subtítulo: {sub}" in corpo else sub)
         publicadas.append(f"Cor: {m.get('cores', m['cor'])}")
         if "proprio" in m:
-            publicadas.append(m["proprio"])
+            publicadas.extend(m["proprio"].split(" · "))
         if i and m["nome"] != dia["nome"]:
             publicadas.append(m["nome"])
     for trecho in sorted(map(juntar, publicadas), key=len, reverse=True):
@@ -112,17 +129,24 @@ for data, dia in sorted(publicado.items()):
                          f"{len(dia.get('partes', []))} publicadas)")
 
 noIcs = sum(len(d.get("anexos") or []) for d in publicado.values())
-naOrigem = len(re.findall(r"\r?\nATTACH", bruto))
+naOrigem = len(re.findall(r"\r?\nATTACH", bruto)) - anexos_alheios
+# o mês emprestado guarda os anexos da outra agenda
+if emprestado:
+    noIcs -= sum(len(v.get("anexos") or []) for d, v in publicado.items()
+                 if d.startswith(emprestado))
 if naOrigem < noIcs:
     problemas.append(
         f"o Ordo publicado tem {noIcs} anexos e o .ics traz {naOrigem}: "
         "reanexar os PDF no calendário novo, ou manter o JSON como está")
 
 for arquivo in anos:
+    if emprestado and arquivo.startswith(emprestado[:4]):
+        continue
     ano = int(arquivo.removesuffix(".json"))
     dia = datetime.date(ano, 1, 1)
     while dia.year == ano and dia.isoformat() <= max(origem):
-        if dia.isoformat() not in publicado:
+        if dia.isoformat() not in publicado and not (
+                AGENDA == "ordo" and dia.isoformat().startswith(tuple(EMPRESTADOS.values()))):
             problemas.append(f"{dia.isoformat()}: dia sem celebração no Ordo")
         dia += datetime.timedelta(days=1)
 

@@ -385,7 +385,7 @@ export function analisarMissa(crua: string | undefined): NaMissa | null {
 export const naQuaresma = (tempo: Tempo): boolean =>
   tempo === "quaresma" || tempo === "paixao";
 
-export const soONomeDaMissa = (data: Date): boolean => data.getUTCFullYear() >= 2027;
+export const soONomeDaMissa = (data: Date): boolean => data.getTime() >= Date.UTC(2026, 11, 1);
 
 export const naMissaDoOrdo = (dia: DiaDoOrdo): NaMissa | null =>
   analisarMissa(separarOProprio(dia.partes[0] ?? "").linha);

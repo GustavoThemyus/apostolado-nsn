@@ -3612,7 +3612,7 @@
    "cor": "branco",
    "partes": [
     "Missa Os justi; Glória; comemoração da Oitava de Santa Rosa de Lima; Gradual e Aleluia; Credo (por causa da Oitava); Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
-    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e de aniversário, votiva solene e nupcial"
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, votiva solene e nupcial"
    ],
    "outras": [
     {
@@ -3622,7 +3622,7 @@
      "cor": "branco",
      "partes": [
       "Missa Os justi; Glória; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
-      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e de aniversário, votiva solene e nupcial"
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, votiva solene e nupcial"
      ]
     }
    ]
@@ -4323,7 +4323,7 @@
      "cor": "branco",
      "rito": "",
      "partes": [
-      "Missa Gaudeamus omnes; Glória; comemoração do XX Domingo depois de Pentecostes e de Santa Teresa do Menino Jesus Virgem; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Último Evangelho do Domingo"
+      "Missa Gaudeamus omnes; Glória; comemoração do XX Domingo depois de Pentecostes e de Santa Teresa do Menino Jesus Virgem; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite Missa est; Último Evangelho do Domingo"
      ]
     }
    ]
@@ -5547,7 +5547,8 @@
    "rito": "Semiduples",
    "cor": "vermelho",
    "partes": [
-    "Missa Sacerdotes Dei; Glória; comemoração da Oitava da Bem-aventurada Virgem Maria de Guadalupe e da Féria; Gradual e Aleluia; Credo e Prefácio de Nossa Senhora (Et te in Festivitate), por causa da Oitava; Ite Missa est; Último Evangelho do Prólogo de São João"
+    "Missa Sacerdotes Dei; Glória; comemoração da Oitava da Bem-aventurada Virgem Maria de Guadalupe e da Féria; Gradual e Aleluia; Credo e Prefácio de Nossa Senhora (Et te in Festivitate), por causa da Oitava; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ],
    "outras": [
     {
@@ -5556,7 +5557,8 @@
      "rito": "Semiduples",
      "cor": "branco",
      "partes": [
-      "Missa Salve sancta parens; Glória; comemoração de Santo Eusébio Bispo e Mártir e da Féria; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite Missa est; Último Evangelho do Prólogo de São João"
+      "Missa Salve sancta parens; Glória; comemoração de Santo Eusébio Bispo e Mártir e da Féria; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
      ]
     },
     {
@@ -5653,7 +5655,7 @@
    "cor": "roxo",
    "partes": [
     "Missa Hodie scietis; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
-    "➢ É permitido usar o órgão e ornar o altar com flores e ornamentos semelhantes",
+    "➢ É permitido usar o órgão e ornar o altar com flores e relicários",
     "➢ Missas permitidas: Exequial, apenas"
    ],
    "penitencia": "abstinencia"

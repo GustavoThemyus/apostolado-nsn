@@ -6,6 +6,10 @@ AGENDA = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--agenda=")
 
 ICS = os.path.join(AQUI, f"{AGENDA}.ics")
 
+# O mês de um ano que passou a vir da agenda do ano seguinte, já no formato
+# novo. Os próprios anexados continuam vindo da agenda do próprio ano.
+EMPRESTADOS = {"ordo-2027": "2026-12"}
+
 BASE = {
     "ordo-2027": "69b23a6c838c00407047267174ead1681f293ee619475fb22f3ee5736862b7ec"
                  "@group.calendar.google.com",
@@ -135,7 +139,8 @@ def ler_missa(linhas, onde, problemas):
         elif linha.lower() == "dia santo de guarda":
             missa["guarda"] = True
         elif linha.endswith((":", ";")):
-            missa["proprio"] = linha.rstrip(":;").strip()
+            # há dia com dois: "Quatro Têmporas do Advento:" e "Próprio do Brasil:"
+            missa["proprio"] = " · ".join(filter(None, [missa.get("proprio"), linha.rstrip(":;").strip()]))
         elif linha.startswith("Missa ") and "cor" not in missa:
             # o nome da Missa que se diz, quando não é a do dia: "Missa quotidiana de Defuntos"
             missa["subtitulo"] = linha
@@ -288,6 +293,8 @@ def principal():
             dados = f.read()
 
     dias, problemas = ler(dados)
+    emprestado = {d: v for d, v in dias.items()
+                  if AGENDA in EMPRESTADOS and d.startswith(EMPRESTADOS[AGENDA])}
     # a agenda de um ano começa no Advento anterior, que já tem a sua
     if (ano := re.search(r"-(\d{4})$", AGENDA)):
         dias = {d: v for d, v in dias.items() if d.startswith(ano.group(1))}
@@ -295,6 +302,9 @@ def principal():
         print("  !", p)
     if problemas:
         raise SystemExit(f"{len(problemas)} problema(s) na leitura do Ordo")
+
+    if AGENDA == "ordo":
+        manter_emprestados(dias)
 
     anos = sorted({d[:4] for d in dias})
     os.makedirs(PASTA, exist_ok=True)
@@ -314,7 +324,37 @@ def principal():
             f.write("\n")
         print(f"  {ano}: {len(doAno)} dias, de {min(doAno)} a {max(doAno)}")
 
+    if emprestado:
+        emprestar(emprestado)
+
     escrever_indice()
+
+
+def publicados(ano):
+    with open(os.path.join(PASTA, f"{ano}.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def manter_emprestados(dias):
+    """A agenda do ano não desfaz o mês que a do ano seguinte já deu."""
+    for prefixo in EMPRESTADOS.values():
+        for data in [d for d in dias if d.startswith(prefixo)]:
+            novo = {k: v for k, v in publicados(data[:4])["dias"][data].items() if k != "anexos"}
+            if "anexos" in dias[data]:
+                novo["anexos"] = dias[data]["anexos"]
+            dias[data] = novo
+
+
+def emprestar(emprestado):
+    ano = min(emprestado)[:4]
+    doc = publicados(ano)
+    for data, dia in emprestado.items():
+        anexos = doc["dias"].get(data, {}).get("anexos")
+        doc["dias"][data] = {**dia, "anexos": anexos} if anexos else dia
+    with open(os.path.join(PASTA, f"{ano}.json"), "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"  {ano}: {len(emprestado)} dias emprestados, de {min(emprestado)} a {max(emprestado)}")
 
 
 def escrever_indice():

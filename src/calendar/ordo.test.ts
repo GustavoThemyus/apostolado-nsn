@@ -92,9 +92,11 @@ async function rodar() {
     conferir(`${ano}: as cores são as seis litúrgicas`, corEstranha, []);
     conferir(`${ano}: nenhum dia de outro ano no arquivo`, foraDoAno, []);
 
-    if (ano >= 2027) {
+    /* o formato novo: de dezembro de 2026 em diante */
+    if (ano >= 2026) {
       const todos = Array.from({ length: Number(ate.slice(5, 7)) }, (_, i) =>
-        mesDoOrdo(arquivo, ano, i + 1)).flat();
+        mesDoOrdo(arquivo, ano, i + 1)).flat()
+        .filter((d) => d.data.getTime() >= Date.UTC(2026, 11, 1));
       const linhas = (l: string[]) => [...l].sort();
       const perdeu = todos.filter((d) =>
         JSON.stringify(linhas(celebracoesDoOrdo(d).flatMap((c) =>
@@ -110,10 +112,9 @@ async function rodar() {
       conferir(`${ano}: toda tabela reconhece o Prefácio`,
         missas.map(([, c]) => analisarMissa(c.missa))
           .filter((n) => n && !n.prefacio).length, 0);
-      /* em 3 de outubro o Ordo não escreve a despedida */
-      conferir(`${ano}: só um dia vem sem despedida`,
+      conferir(`${ano}: toda tabela reconhece a despedida`,
         missas.filter(([, c]) => analisarMissa(c.missa)?.fecho === undefined && analisarMissa(c.missa))
-          .map(([d]) => d.slice(5)), ["10-03"]);
+          .map(([d]) => d.slice(5)), []);
       conferir(`${ano}: o quadro não deixa um "e" solto`,
         missas.filter(([, c]) => analisarMissa(c.missa)?.resto.some((r) => /^(e\b|Communicantes)/.test(r)))
           .map(([d]) => d.slice(5)), []);
@@ -125,8 +126,10 @@ async function rodar() {
         missas.map(([, c]) => analisarMissa(c.missa))
           .filter((n) => n?.oracoes.some((o) => /sobre o povo/i.test(o))).length, 0);
       const quartaDeCinzas = todos.find((d) => d.nome === "Quarta-feira de Cinzas");
-      conferir(`${ano}: nas Cinzas há Oração sobre o povo`,
-        quartaDeCinzas && naMissaDoOrdo(quartaDeCinzas)?.oracaoSobreOPovo, true);
+      if (ano >= 2027) {
+        conferir(`${ano}: nas Cinzas há Oração sobre o povo`,
+          quartaDeCinzas && naMissaDoOrdo(quartaDeCinzas)?.oracaoSobreOPovo, true);
+      }
       conferir(`${ano}: toda Missa extra tem nome, rito e cor`,
         todos.flatMap((d) => d.outras ?? [])
           .filter((o) => !o.nome || o.rito === undefined || !CORES.includes(o.cor)).length, 0);
@@ -161,8 +164,14 @@ async function rodar() {
     falhas.push("2026: o Ordo não abriu");
   }
 
+  /* janeiro a novembro de 2026 continuam no formato antigo, e é dele que falam
+     as contagens daqui para baixo; dezembro já vem da agenda de 2027 */
+  const antigo = {
+    ...de2026!,
+    dias: Object.fromEntries(Object.entries(de2026!.dias).filter(([d]) => d < "2026-12")),
+  };
   const dias2026 = de2026
-    ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].flatMap((m) => mesDoOrdo(de2026, 2026, m))
+    ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].flatMap((m) => mesDoOrdo(antigo, 2026, m))
     : [];
   const em = (data: string) => {
     const dia = dias2026.find((d) => d.data.toISOString().startsWith(data));
@@ -187,8 +196,6 @@ async function rodar() {
 
   conferir("o nome da Missa sobrevive à Glória colada com dois pontos",
     em("2026-04-15")?.resto, ["Missa Quasi modo do domingo precedente"]);
-  conferir("e à comemoração colada com dois pontos",
-    em("2026-12-05")?.resto, ["Missa Ad te levavi do domingo precedente"]);
   conferir("a linha não repete o que a tabela diz",
     em("2026-01-06")?.resto, ["Missa Ecce advenit"]);
 
@@ -226,9 +233,9 @@ async function rodar() {
     em("2026-04-02")?.resto.some((r) => r.endsWith("Santíssimo Sacramento)")), true);
   conferir("o Último Evangelho condicional dos Ramos também fica na rubrica",
     em("2026-03-29")?.ultimoEvangelho, undefined);
-  conferir("39 celebrações dizem qual é o Último Evangelho",
+  conferir("36 celebrações dizem qual é o Último Evangelho",
     dias2026.flatMap((d) => celebracoesDoOrdo(d))
-      .filter((c) => analisarMissa(c.missa)?.ultimoEvangelho).length, 39);
+      .filter((c) => analisarMissa(c.missa)?.ultimoEvangelho).length, 36);
 
   conferir("as comemorações continuam sendo reconhecidas",
     dias2026.filter((d) => (naMissaDoOrdo(d)?.comemoracoes.length ?? 0) > 0).length > 120, true);
@@ -236,11 +243,11 @@ async function rodar() {
   const comTabela = dias2026.map(naMissaDoOrdo).filter((n) => n !== null);
   const conta = (f: (n: NonNullable<typeof comTabela[number]>) => boolean) =>
     comTabela.filter((n) => f(n!)).length;
-  conferir("362 dos 365 dias têm linha de Missa", comTabela.length, 362);
-  conferir("todo dia com linha de Missa tem Prefácio", conta((n) => !!n.prefacio), 362);
-  conferir("todo dia com linha de Missa tem fecho", conta((n) => !!n.fecho), 362);
-  conferir("Glória em 298 dias", conta((n) => n.gloria), 298);
-  conferir("Credo em 196 dias", conta((n) => n.credo), 196);
+  conferir("331 dos 334 dias têm linha de Missa", comTabela.length, 331);
+  conferir("todo dia com linha de Missa tem Prefácio", conta((n) => !!n.prefacio), 331);
+  conferir("todo dia com linha de Missa tem fecho", conta((n) => !!n.fecho), 331);
+  conferir("Glória em 279 dias", conta((n) => n.gloria), 279);
+  conferir("Credo em 176 dias", conta((n) => n.credo), 176);
   conferir("nenhum dia fica sem o nome da Missa na linha",
     conta((n) => !n.resto.some((r) => /^Missa/.test(r))), 0);
   conferir("e nenhum repete o itinerário que a tabela já mostra",
@@ -266,17 +273,17 @@ async function rodar() {
   }
 
   if (de2026) {
-    const doOrdo = (data: string) => de2026.dias[data]?.penitencia;
+    const doOrdo = (data: string) => antigo.dias[data]?.penitencia;
     const calculada = (data: string) =>
       penitenciaDe(diaLiturgico(new Date(`${data}T00:00:00Z`)));
 
     let batem = 0;
     const divergem: string[] = [];
-    for (const data of Object.keys(de2026.dias)) {
+    for (const data of Object.keys(antigo.dias)) {
       if (doOrdo(data) === calculada(data)) batem += 1;
       else divergem.push(`${data}: Ordo ${doOrdo(data) ?? "—"}, calculado ${calculada(data) ?? "—"}`);
     }
-    conferir("a regra de 1962 bate com o Ordo em 364 dos 365", batem, 364);
+    conferir("a regra de 1962 bate com o Ordo em 333 dos 334", batem, 333);
     conferir(
       "a única divergência é o Sacratíssimo Coração, que o Ordo dispensa por provisão própria",
       divergem,
@@ -292,18 +299,18 @@ async function rodar() {
       calculada("2026-04-10"), "abstinencia");
 
     const contar = (q: string) =>
-      Object.values(de2026.dias).filter((d) => d.penitencia === q).length;
-    conferir("o Ordo marca 49 abstinências, 2 jejuns e 2 dispensas",
+      Object.values(antigo.dias).filter((d) => d.penitencia === q).length;
+    conferir("o Ordo marca 46 abstinências, 2 jejuns e 1 dispensa",
       [contar("abstinencia"), contar("jejum-e-abstinencia"), contar("dispensada")],
-      [49, 2, 2]);
+      [46, 2, 1]);
   }
 
   {
-    const maiores = Object.values(de2026.dias).filter(ehFestaMaiorDoOrdo);
-    conferir("81 festas de 1ª ou 2ª classe em 2026", maiores.length, 81);
+    const maiores = Object.values(antigo.dias).filter(ehFestaMaiorDoOrdo);
+    conferir("70 festas de 1ª ou 2ª classe até novembro de 2026", maiores.length, 70);
 
     const porGrau = (q: string) =>
-      Object.values(de2026.dias).filter((d) => d.grau === q);
+      Object.values(antigo.dias).filter((d) => d.grau === q);
     conferir("'Duples de 1ª classe' é festa maior",
       porGrau("Duples de 1ª classe").every(ehFestaMaiorDoOrdo), true);
     conferir("'Féria maior de 2ª ordem, simples' não é: ordem não é classe",
@@ -320,7 +327,7 @@ async function rodar() {
     let comRotulo = 0;
     const porRotulo = new Map<string, number>();
 
-    for (const [data, bruto] of Object.entries(de2026.dias)) {
+    for (const [data, bruto] of Object.entries(antigo.dias)) {
       const dia = { ...bruto, data: new Date(`${data}T00:00:00Z`), tempo: "tempo-comum" } as DiaDoOrdo;
       const celebracoes = celebracoesDoOrdo(dia);
 
@@ -352,24 +359,24 @@ async function rodar() {
       perdidas, []);
     conferir("celebrações: a primeira é sempre a da capela",
       celebracoesDoOrdo({
-        ...de2026.dias["2026-02-26"],
+        ...antigo.dias["2026-02-26"],
         data: new Date("2026-02-26T00:00:00Z"),
         tempo: "quaresma",
       } as DiaDoOrdo).length, 1);
 
     {
-      const comProprio = Object.entries(de2026.dias).flatMap(([data, bruto]) =>
+      const comProprio = Object.entries(antigo.dias).flatMap(([data, bruto]) =>
         celebracoesDoOrdo({
           ...bruto, data: new Date(`${data}T00:00:00Z`), tempo: "tempo-comum",
         } as DiaDoOrdo).filter((c) => c.proprio).map((c) => [data, c] as const));
-      conferir("39 celebrações dizem de que próprio sai a Missa", comProprio.length, 39);
+      conferir("35 celebrações dizem de que próprio sai a Missa", comProprio.length, 35);
       conferir("e todas elas continuam abrindo em 'Missa'",
         comProprio.filter(([, c]) => !c.missa?.startsWith("Missa")).length, 0);
       conferir("os títulos são os do Ordo",
         [...new Set(comProprio.map(([, c]) => c.proprio))].sort(),
         ["Próprio da Arquidiocese da Paraíba", "Próprio do Brasil",
          "Quatro Têmporas da Quaresma", "Quatro Têmporas de Pentecostes",
-         "Quatro Têmporas de Setembro", "Quatro Têmporas do Advento"]);
+         "Quatro Têmporas de Setembro"]);
       conferir("a Dedicação de Santa Maria das Neves sai do próprio da Arquidiocese",
         comProprio.find(([d]) => d === "2026-08-05")?.[1].proprio,
         "Próprio da Arquidiocese da Paraíba");
@@ -377,17 +384,17 @@ async function rodar() {
         comProprio.some(([d]) => d === "2026-07-02"), false);
     }
 
-    conferir("31 celebrações rotuladas em 2026", comRotulo, 31);
-    conferir("em 35 dias o dia tem mais de uma celebração", comSegunda, 35);
+    conferir("30 celebrações rotuladas até novembro de 2026", comRotulo, 30);
+    conferir("em 34 dias o dia tem mais de uma celebração", comSegunda, 34);
     conferir("os três rótulos do Ordo, com as contagens dele",
       [...porRotulo.entries()].sort((a, b) => a[0].localeCompare(b[0])),
       [["Na Igreja Catedral", 1],
        ["Na Igreja Catedral da Arquidiocese da Paraíba", 2],
        ["No Brasil", 2],
-       ["No Calendário Universal", 26]]);
+       ["No Calendário Universal", 25]]);
 
     const abril27 = celebracoesDoOrdo({
-      ...de2026.dias["2026-04-27"],
+      ...antigo.dias["2026-04-27"],
       data: new Date("2026-04-27T00:00:00Z"),
       tempo: "pascoa",
     } as DiaDoOrdo);
@@ -401,7 +408,7 @@ async function rodar() {
 
     for (const data of ["2026-04-03", "2026-04-04", "2026-05-23"]) {
       const c = celebracoesDoOrdo({
-        ...de2026.dias[data],
+        ...antigo.dias[data],
         data: new Date(`${data}T00:00:00Z`),
         tempo: "quaresma",
       } as DiaDoOrdo);
@@ -411,7 +418,7 @@ async function rodar() {
     }
 
     const pentecostes = celebracoesDoOrdo({
-      ...de2026.dias["2026-05-23"],
+      ...antigo.dias["2026-05-23"],
       data: new Date("2026-05-23T00:00:00Z"),
       tempo: "pascoa",
     } as DiaDoOrdo);
@@ -419,7 +426,7 @@ async function rodar() {
       pentecostes[0].notas.some((n) => /^Missa Cum sanctificatus/.test(n)), true);
 
     const maio3 = celebracoesDoOrdo({
-      ...de2026.dias["2026-05-03"],
+      ...antigo.dias["2026-05-03"],
       data: new Date("2026-05-03T00:00:00Z"),
       tempo: "pascoa",
     } as DiaDoOrdo);

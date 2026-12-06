@@ -4191,6 +4191,7 @@
    "partes": [
     "Missa própria Dominus secus mare; oração Concede e Ecclesiæ; Prefácio Comum; Benedicamus Domino",
     "➢ Evangelho deve-se comemorar na ocorrência",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
     "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene; nupcial"
    ]
   },
@@ -4221,66 +4222,108 @@
   },
   "2026-12-01": {
    "nome": "Féria do Advento",
+   "grau": "Féria maior de 3ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Maior de 3ª ordem, simples",
    "partes": [
-    "Missa Ad te levavi do domingo precedente: oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual, sem Aleluia; sem Credo; Prefácio Comum; Benedicamus Domino",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Ad te levavi; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ]
   },
   "2026-12-02": {
    "nome": "Santa Bibiana, Virgem e Mártir",
+   "rito": "Semiduples",
    "cor": "vermelho",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Me exspectaverunt; Glória; Coleta própria; comemoração da féria (I Domingo do Advento) e oração Deus, qui de beatæ Mariæ; Prefácio Comum; Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Me exspectaverunt; Glória; comemoração da Féria e oração Deus, qui de beatæ Mariæ; Gradual; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ]
   },
   "2026-12-03": {
    "nome": "São Francisco Xavier, Confessor",
+   "rito": "Duples maior",
    "cor": "branco",
-   "grau": "Duples maior",
    "partes": [
-    "Missa própria Loquebar; Glória; comemoração da féria (I Domingo do Advento); Prefácio Comum; Ite, Missa est",
-    "➢ Hoje pode-se celebrar uma única Missa votiva solene de Nosso Senhor Jesus Cristo Sumo e Eterno Sacerdote – cor branca",
-    "Missa Juravit; Glória; comem. da féria; Credo; Pref. da Cruz; Ite",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Loquebar; Glória; comemoração da Féria; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Nosso Senhor Jesus Cristo Sumo e Eterno Sacerdote",
+     "grau": "Missa votiva solene",
+     "cor": "branco",
+     "rito": "",
+     "partes": [
+      "Missa Juravit; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio da Santa Cruz; Ite Missa est; Último Evangelho do Prólogo de São João"
+     ]
+    }
    ]
   },
   "2026-12-04": {
    "nome": "São Pedro Crisólogo, Bispo, Confessor e Doutor da Igreja",
+   "rito": "Duples",
    "cor": "branco",
-   "grau": "Duples",
    "partes": [
-    "Missa própria In medio; Glória; comemoração da féria (I Domingo do Advento) e de Santa Bárbara Virgem e Mártir; Credo; Prefácio Comum; Ite, Missa est",
-    "➢ Hoje pode-se celebrar uma única Missa votiva solene do Sacratíssimo Coração de Jesus – cor branca",
-    "Missa Cogitationes; Glória; comem. da féria; Credo; Pref. do Coração de Jesus; Ite",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene",
-    "Dia de abstinência"
+    "Missa In medio; Glória; comemoração da Féria e de Santa Bárbara Virgem e Mártir; Gradual e Aleluia; Credo; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Sacratíssimo Coração de Jesus",
+     "grau": "Missa votiva solene",
+     "cor": "branco",
+     "rito": "",
+     "partes": [
+      "Missa Cogitationes; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio do Sagrado Coração de Jesus; Ite Missa est; Último Evangelho do Prólogo de São João"
+     ]
+    }
    ],
    "penitencia": "abstinencia"
   },
   "2026-12-05": {
    "nome": "Féria do Advento",
+   "grau": "Féria maior de 3ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Maior de 3ª ordem, simples",
    "partes": [
-    "Missa Ad te levavi do domingo precedente: comemoração de São Sabas Abade e oração Deus, qui de beatæ Mariæ; Gradual, sem Aleluia; sem Credo; Prefácio Comum; Benedicamus Domino",
-    "➢ Nas Missas privadas pode-se celebrar Santa Maria no sábado – cor branca",
-    "Missa Rorate cæli (Missa I), Glória, comem. da féria e de S. Sabas, Pref. BVM (Et te in Veneratione), Ite",
-    "➢ Pode-se dizer, com rito festivo, a Missa de São Sabas Abade – cor branca",
-    "Missa Os justi, Glória, or. própria, comem. da féria e or. Deus, qui de beatæ Mariæ, Pref. Comum, Ite",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Ad te levavi; comemoração de São Sabas Abade e oração Deus, qui de beatæ Mariæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Santa Maria no sábado",
+     "rito": "Simples",
+     "cor": "branco",
+     "partes": [
+      "Missa Rorate cæli; Glória; comemoração da Feria e de São Sabas Abade; Gradual e Aleluia; Prefácio de Nossa Senhora (Et te in Veneratione), Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    },
+    {
+     "alternativa": true,
+     "nome": "São Sabas, Abade",
+     "rito": "Simples",
+     "cor": "branco",
+     "partes": [
+      "Missa Os justi; Glória; comemoração da Féria e oração Deus, qui de beatæ Mariæ; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    }
    ]
   },
   "2026-12-06": {
    "nome": "II Domingo do Advento",
+   "grau": "Maior de 2ª classe",
+   "rito": "Semiduples",
    "cor": "roxo",
-   "grau": "Maior, semiduples de 2ª classe",
    "partes": [
-    "Missa Populus Sion; comemoração de São Nicolau Bispo e Confessor; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Populus Sion; comemoração de São Nicolau Bispo e Confessor; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
@@ -4291,24 +4334,33 @@
   },
   "2026-12-07": {
    "nome": "Santo Ambrósio, Bispo, Confessor e Doutor da Igreja",
+   "rito": "Duples",
    "cor": "branco",
-   "grau": "Duples",
    "partes": [
-    "Missa própria In medio; Glória; comemoração da féria (II Domingo do Advento) e da Vigília da Imaculada Conceição; Credo; Prefácio Comum; Ite, Missa est; Último Evangelho da Vigília",
-    "➢ Nas Missas privadas pode-se celebrar a Vigília da Imaculada Conceição – cor roxa",
-    "Missa própria Venite audite, comem. de S. Ambrósio e da féria, Pref. Comum, Benedicamus",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa In medio; Glória; comemoração da Féria e da Vigília da Imaculada Conceição da Bem-aventurada Virgem Maria; Gradual e Aleluia; Credo; Prefácio Comum; Ite Missa est; Último Evangelho da Vigília",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Vigília da Imaculada Conceição da Bem-aventurada Virgem Maria",
+     "rito": "Simples",
+     "cor": "roxo",
+     "partes": [
+      "Missa Venite audite; comemoração de Santo Ambrósio Bispo, Confessor e Doutor da Igreja e da Féria; Gradual; Prefácio Comum, Benedicamus Domino; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+     ]
+    }
    ]
   },
   "2026-12-08": {
-   "nome": "IMACULADA CONCEIÇÃO DA BEM-AVENTURADA VIRGEM MARIA",
+   "nome": "Imaculada Conceição da Bem-aventurada Virgem Maria",
+   "rito": "Duples de 1ª classe com Oitava comum",
    "cor": "branco",
-   "grau": "Duples de 1ª classe com Oitava comum",
    "guarda": true,
    "partes": [
-    "Missa própria Gaudens gaudebo; Glória; comemoração da féria (II Domingo do Advento); Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Missas permitidas: nenhuma"
+    "Missa Gaudens gaudebo; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Nenhuma"
    ],
    "anexos": [
     {
@@ -4318,47 +4370,66 @@
    ]
   },
   "2026-12-09": {
-   "nome": "Dia segundo da Oitava da Imaculada Conceição",
+   "nome": "Dia segundo da Oitava da Imaculada Conceição da Bem-aventurada Virgem Maria",
+   "rito": "Semiduples",
    "cor": "branco",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Gaudens gaudebo da festa; Glória; comemoração da féria (II Domingo do Advento) e oração Deus qui corda fidelium; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Gaudens gaudebo; Glória; comemoração da Féria e oração Deus qui corda fidelium; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ]
   },
   "2026-12-10": {
-   "nome": "Dia terceiro da Oitava da Imaculada Conceição",
+   "nome": "Dia terceiro da Oitava da Imaculada Conceição da Bem-aventurada Virgem Maria",
+   "rito": "Semiduples",
    "cor": "branco",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Gaudens gaudebo da festa; Glória; comemoração da féria (II Domingo do Advento) e de São Melquíades Papa e Mártir; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Pode-se dizer, com rito festivo, a Missa de São Melquíades Papa e Mártir – cor vermelha",
-    "Missa Si diligis me, Glória, comem. da Oitv. e da féria, Credo (por causa da Oitava), Pref. dos Apóstolos, Ite",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Gaudens gaudebo; Glória; comemoração da Féria e de São Melquíades Papa e Mártir; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "São Melquíades, Papa e Mártir",
+     "rito": "Simples",
+     "cor": "vermelho",
+     "partes": [
+      "Missa Si diligis me; Glória; comemoração da Oitava da Imaculada Conceição e da Féria; Gradual e Aleluia; Credo (por causa da Oitava); Prefácio dos Apóstolos; Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    }
    ]
   },
   "2026-12-11": {
    "nome": "São Dâmaso I, Papa e Confessor",
+   "rito": "Semiduples",
    "cor": "branco",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Si diligis me; Glória; comemoração da Oitava da Imaculada Conceição e da féria (II Domingo do Advento); Credo (por causa da Oitava); Prefácio dos Apóstolos; Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada",
-    "Dia de abstinência"
+    "Missa Si diligis me; Glória; comemoração da Oitava da Imaculada Conceição e da Féria; Gradual e Aleluia; Credo (por causa da Oitava); Prefácio dos Apóstolos; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ],
    "penitencia": "abstinencia"
   },
   "2026-12-12": {
-   "nome": "BEM-AVENTURADA VIRGEM MARIA DE GUADALUPE",
+   "nome": "Bem-aventurada Virgem Maria de Guadalupe",
+   "proprio": "Próprio do Brasil",
+   "subtitulo": "Padroeira Principal da América Latina",
+   "rito": "Duples de 1ª classe com Oitava comum",
    "cor": "branco",
-   "grau": "Padroeira Principal da América Latina, Duples de 1ª classe com Oitava comum",
    "partes": [
-    "Próprio do Brasil\n  Missa própria Salve sancta Parens; Glória; comemoração da féria (II Domingo do Advento); Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite, Missa est",
-    "➢ Missas permitidas: nenhuma",
-    "No Calendário Universal:",
-    "Dia quinto da Oitava da Imaculada Conceição, semiduples – cor branca",
-    "Missa Gaudens gaudebo da festa; Glória; comemoração da féria (II Domingo do Advento) e oração Deus qui corda fidelium; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Salve sancta Parens; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Nenhuma"
+   ],
+   "outras": [
+    {
+     "rotulo": "Na Igreja universal",
+     "nome": "Dia quinto da Oitava da Imaculada Conceição da Bem-aventurada Virgem Maria",
+     "rito": "Semiduples",
+     "cor": "branco",
+     "partes": [
+      "Missa Gaudens gaudebo; Glória; comemoração da Féria e oração Deus qui corda fidelium; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    }
    ],
    "anexos": [
     {
@@ -4369,15 +4440,14 @@
   },
   "2026-12-13": {
    "nome": "III Domingo do Advento",
+   "grau": "Maior de 2ª classe",
+   "rito": "Semiduples",
    "cor": "rosa",
-   "grau": "Maior, semiduples de 2ª classe",
-   "cores": "cor rósea (ou na falta roxa)",
    "partes": [
-    "Missa Gaudete in Domino; comemoração de Santa Luzia Virgem e Mártir e da Oitava da Imaculada Conceição; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino",
-    "➢ É permitido usar o órgão e ornar o altar com flores ou relicários",
-    "➢ Na Missa solene, os ministros sagrados usam dalmática e tunicela",
-    "➢ Na América Latina: pode-se ajuntar à oração do III Domingo do Advento, sob única conclusão, a comemoração da Solenidade de Nossa Senhora de Guadalupe (neste caso, não se faz a comemoração da Oitava da Imaculada Conceição)",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Gaudete in Domino; comemoração de Santa Luzia Virgem e Mártir e da Oitava da Imaculada Conceição; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ É permitido usar o órgão e ornar o altar com flores e relicários",
+    "➢ Na América Latina: pode-se ajuntar à oração do III Domingo do Advento, sob única conclusão, a comemoração da Solenidade exterior de Nossa Senhora de Guadalupe (neste caso, não se faz a comemoração da Oitava da Imaculada Conceição)",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
@@ -4387,81 +4457,136 @@
    ]
   },
   "2026-12-14": {
-   "nome": "Dia sétimo da Oitava da Imaculada Conceição",
+   "nome": "Dia sétimo da Oitava da Imaculada Conceição da Bem-aventurada Virgem Maria",
+   "rito": "Semiduples",
    "cor": "branco",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Gaudens gaudebo da festa; Glória; comemoração da féria (III Domingo do Advento) e oração Deus qui corda fidelium; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Gaudens gaudebo; Glória; comemoração da Féria e oração Deus qui corda fidelium; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
    ]
   },
   "2026-12-15": {
    "nome": "Dia Oitavo da Imaculada Conceição da Bem-aventurada Virgem Maria",
+   "rito": "Duples maior",
    "cor": "branco",
-   "grau": "Duples maior",
    "partes": [
-    "Missa Gaudens gaudebo da festa; Glória; comemoração da féria (III Domingo do Advento); Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite, Missa est",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Gaudens gaudebo; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Conceptione immaculata); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ]
   },
   "2026-12-16": {
    "nome": "Santo Eusébio, Bispo e Mártir",
+   "proprio": "Quatro Têmporas do Advento · Próprio do Brasil",
+   "rito": "Semiduples",
    "cor": "vermelho",
-   "grau": "Semiduples",
    "partes": [
-    "Quatro Têmporas do Advento\n  Missa Sacerdotes Dei; Glória; comemoração da Quarta-feira das Quatro Têmporas do Advento (Oração Festina quæsumus pós Kyrie) e oração Deus, qui de beatæ Mariæ; Prefácio Comum; Ite, Missa est; Último Evangelho das Têmporas",
-    "➢ Na América Latina: comemoração da Oitava de Nossa Senhora de Guadalupe e das Têmporas do Advento, Credo e Prefácio de Nossa Senhora (Et te in Festivitate), por causa da Oitava",
-    "➢ Na América Latina pode-se celebrar com rito festivo o Dia quinto da Oitava de Nossa Senhora de Guadalupe – cor branca",
-    "Missa da festa, Glória, comem. de S. Eusébio e das Têmporas do Advento, Credo, Pref. BVM (Et te in Festivitate), Ite, Últ. Evan. das Têmporas",
-    "➢ Nas Missas privadas pode-se celebrar a Quarta-feira das Quatro Têmporas do Advento – cor roxa",
-    "Missa Rorate cæli, comem. de S. Eusébio e or. Deus, qui de beatæ Mariæ, Pref. Comum, Benedicamus",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Na América Latina: comemoração de S. Eusébio e da Oitava de Nossa Senhora de Guadalupe, sem Credo e Pref. Comum",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; quotidiana; votiva solene; votiva privada"
+    "Missa Sacerdotes Dei; Glória; comemoração da Oitava da Bem-aventurada Virgem Maria de Guadalupe e da Quarta-feira das Quatro Têmporas do Advento; Gradual e Aleluia; Credo e Prefácio de Nossa Senhora (Et te in Festivitate), por causa da Oitava; Ite Missa est; Último Evangelho das Têmporas",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Dia quinto da Oitava da Bem-aventurada Virgem Maria de Guadalupe",
+     "rito": "Semiduples",
+     "cor": "branco",
+     "partes": [
+      "Missa Salve sancta parens; Glória; comemoração de Santo Eusébio Bispo e Mártir e da Quarta-feira das Quatro Têmporas do Advento; Gradual e Aleluia; Credo; Prefácio de Nossa Senhora (Et te in Festivitate); Ite Missa est; Último Evangelho das Têmporas",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    },
+    {
+     "alternativa": true,
+     "nome": "Quarta-feira das Quatro Têmporas do Advento",
+     "grau": "Féria maior de 2ª ordem",
+     "rito": "Simples",
+     "cor": "roxo",
+     "partes": [
+      "Missa Rorate cæli; comemoração de Santo Eusébio Bispo e Mártir e da Oitava da Bem-aventurada Virgem Maria de Guadalupe; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    },
+    {
+     "rotulo": "Na Igreja universal",
+     "nome": "Santo Eusébio, Bispo e Mártir",
+     "rito": "Semiduples",
+     "cor": "vermelho",
+     "partes": [
+      "Missa Sacerdotes Dei; Glória; comemoração da Quarta-feira das Quatro Têmporas do Advento e oração Deus, qui de beatæ Mariæ; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho das Têmporas",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    },
+    {
+     "alternativa": true,
+     "nome": "Quarta-feira das Quatro Têmporas do Advento",
+     "grau": "Féria maior de 2ª ordem",
+     "rito": "Simples",
+     "cor": "roxo",
+     "partes": [
+      "Missa Rorate cæli; comemoração de Santo Eusébio Bispo e Mártir e oração Deus, qui de beatæ Mariæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene e votiva privada"
+     ]
+    }
    ]
   },
   "2026-12-17": {
    "nome": "Féria do Advento",
+   "grau": "Maior de 3ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Maior de 3ª ordem, simples",
    "partes": [
-    "Missa Gaudete in Domino do domingo precedente: oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual, sem Aleluia; sem Credo; Prefácio Comum; Benedicamus Domino",
-    "➢ A partir de hoje cessam-se todas as Oitavas particulares até a Vigília do Natal do Senhor inclusive",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Gaudete in Domino; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ A partir de hoje cessam-se todas as Oitavas particulares até a Vigília do Natal do Senhor, inclusive",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ]
   },
   "2026-12-18": {
    "nome": "Sexta-feira das Quatro Têmporas do Advento",
+   "proprio": "Quatro Têmporas do Advento",
+   "grau": "Féria maior de 2ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Féria maior de 2ª ordem, simples",
    "partes": [
-    "Quatro Têmporas do Advento\n  Missa Prope es tu Domine; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Prefácio Comum; Benedicamus Domino",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene",
-    "Dia de abstinência"
+    "Missa Prope es tu Domine; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ],
    "penitencia": "abstinencia"
   },
   "2026-12-19": {
    "nome": "Sábado das Quatro Têmporas do Advento",
+   "proprio": "Quatro Têmporas do Advento",
+   "grau": "Féria maior de 2ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Féria maior de 2ª ordem, simples",
    "partes": [
-    "Quatro Têmporas do Advento\n  Missa Veni et ostende; pós Hino de Daniel Benedictus es comemoração da Vigília de São Tomé Apóstolo (antecipada) e oração Deus, qui de beatæ Mariæ; Prefácio Comum; Benedicamus Domino; Último Evangelho da Vigília",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Nas Missas privadas pode-se celebrar a Vigília de São Tomé Apóstolo (antecipada) – cor roxa",
-    "Missa Ego autem, comem. da féria (or. Deus qui tribus pós Hino de Daniel) e or. Deus, qui de beatæ Mariæ, Pref. Comum, Benedicamus, Últ. Evan. das Têmporas",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Veni et ostende; comemoração da Vigília de São Tomé Apóstolo e oração Deus, qui de beatæ Mariæ; Gradual e Trato; Prefácio Comum; Benedicamus Domino; Último Evangelho da Vigília",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+   ],
+   "outras": [
+    {
+     "alternativa": true,
+     "nome": "Vigília de São Tomé, Apóstolo",
+     "grau": "Antecipada",
+     "rito": "Simples",
+     "cor": "roxo",
+     "partes": [
+      "Missa Ego autem; comemoração da Féria e oração Deus, qui de beatæ Mariæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho das Têmporas",
+      "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+      "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
+     ]
+    }
    ]
   },
   "2026-12-20": {
    "nome": "IV Domingo do Advento",
+   "grau": "Maior de 2ª classe",
+   "rito": "Semiduples",
    "cor": "roxo",
-   "grau": "Maior, semiduples de 2ª classe",
    "partes": [
-    "Missa Rorate cæli; comemoração Deus, qui de beatæ Mariæ e oração Ecclesiæ; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Rorate cæli; comemoração Deus, qui de beatæ Mariæ e oração Ecclesiæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
@@ -4472,43 +4597,44 @@
   },
   "2026-12-21": {
    "nome": "São Tomé, Apóstolo",
+   "rito": "Duples de 2ª classe",
    "cor": "vermelho",
-   "grau": "Duples de 2ª classe",
    "partes": [
-    "Missa própria Mihi autem; Glória; comemoração da féria (IV Domingo do Advento); Credo; Prefácio dos Apóstolos; Ite, Missa est",
-    "➢ Evangelho estritamente próprio",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Mihi autem; Glória; comemoração da Féria; Gradual e Aleluia; Credo; Prefácio dos Apóstolos; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ]
   },
   "2026-12-22": {
    "nome": "Féria do Advento",
+   "grau": "Maior de 3ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Maior de 3ª ordem, simples",
    "partes": [
-    "Missa Rorate cæli do domingo precedente: oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual, sem Aleluia; sem Credo; Prefácio Comum; Benedicamus Domino",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Rorate cæli; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ]
   },
   "2026-12-23": {
    "nome": "Féria do Advento",
+   "grau": "Maior de 3ª ordem",
+   "rito": "Simples",
    "cor": "roxo",
-   "grau": "Maior de 3ª ordem, simples",
    "partes": [
-    "Missa Rorate cæli do domingo precedente: oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual, sem Aleluia; sem Credo; Prefácio Comum; Benedicamus Domino",
-    "➢ Missas permitidas: exequial; 3º, 7º, 30º dias e de aniversário; votiva solene"
+    "Missa Rorate cæli; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Durante a Coleta e a Pós-comunhão todos devem ajoelhar-se",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ]
   },
   "2026-12-24": {
-   "nome": "VIGÍLIA DO NATAL DO SENHOR",
+   "nome": "Vigília da Natividade do Senhor",
+   "grau": "Vigília privilegiada de 1ª classe",
+   "rito": "Duples",
    "cor": "roxo",
-   "grau": "Privilegiada de 1ª classe, duples",
    "partes": [
-    "Missa Hodie scietis; oração única; omite-se o Aleluia; Prefácio Comum (tom solene); Benedicamus Domino (com tom de rito duples)",
-    "➢ Evangelho deve-se comemorar na ocorrência",
-    "➢ Os paramentos do Altar e do celebrante, assim como do diácono e subdiácono podem ser um pouco mais suntuosos, mas devem ser absolutamente roxos",
-    "➢ Na Missa solene, os ministros sagrados usam dalmática e tunicela",
-    "➢ É permitido usar o órgão e ornar o altar com flores e ornamentos semelhantes",
-    "➢ Missas permitidas: exequial apenas"
+    "Missa Hodie scietis; Gradual; Prefácio Comum; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ É permitido usar o órgão e ornar o altar com flores e relicários",
+    "➢ Missas permitidas: Exequial, apenas"
    ],
    "anexos": [
     {
@@ -4518,29 +4644,46 @@
    ]
   },
   "2026-12-25": {
-   "nome": "NATIVIDADE DE NOSSO SENHOR JESUS CRISTO",
+   "nome": "Natividade de Nosso Senhor Jesus Cristo",
+   "subtitulo": "Missa da Noite",
+   "rito": "Duples de 1ª classe com Oitava privilegiada de 3ª ordem",
    "cor": "branco",
-   "grau": "Duples de 1ª classe com Oitava privilegiada de 3ª ordem",
    "guarda": true,
    "partes": [
-    "Missa (ver abaixo); Glória; Credo; Prefácio e Communicantes do Natal; Ite, Missa est",
-    "➢ Hoje, por privilégio, podem ser celebradas três Missas",
-    "❖ A primeira (Missa da noite) deve ser celebrada à meia-noite, mas por graves razões, pode se iniciar mais cedo, desde que após o crepúsculo do sol:",
-    "Missa Dominus dixit ad me; no Communicantes diz-se et noctem sacratissimam",
-    "❖ A segunda (Missa da aurora) deve ser celebrada em qualquer horário a contar do nascer do sol e desde que termine até a \nTércia:",
-    "Missa Lux fulgebit; comemoração de Santa Anastácia Mártir (mesmo nas Missas cantadas); no Communicantes diz-se diem sacratissimum",
-    "❖ A terceira (Missa do dia) deve ser celebrada após a Tércia:",
-    "Missa Puer natus est; no Evangelho, às palavras et Verbum caro factum est, todos devem ajoelhar-se; Último Evangelho da Epifania do Senhor",
-    "➢ O sacerdote que celebrar as três Missas sem nenhum intervalo seguirá as rubricas para a binação",
-    "➢ O sacerdote pode receber intenção e espórtula pelas três Missas, salvo os pastores de almas que devem aplicar uma missa pro populo",
-    "➢ Hoje, em todas as Missas cantadas, durante o Credo, o sacerdote deve ir ajoelhar-se ao pé do altar ao Et incarnatus est",
-    "➢ A imagem do Menino Jesus, exposta no lugar principal do altar durante o tempo do Natal, é incensada com triplici ductu logo após a Cruz (S.R.C. 15-II-1873)",
-    "➢ Missas permitidas: nenhuma",
-    "Hoje é dispensada a Abstinência de carne",
-    "Indulgência plenária: Receber com devoção a bênção Urbi et Orbi, dada pelo Papa, mesmo que por televisão ou rádio. Também é possível receber a bênção do Bispo diocesano.",
-    "Concessão N° 4 do Enchiridion Indulgentiarum, norma 7, 2"
+    "Missa Dominus dixit ad me; Glória; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ A Missa deve ser celebrada à meia-noite, mas por motivos pastorais pode ser antecipada para qualquer hora depois do pôr-do-sol do dia 24 de Dezembro",
+    "➢ Hoje, na Missa cantada, durante o Credo, o sacerdote deve ir ajoelhar-se ao pé do altar ao Et incarnatus es",
+    "➢ Missas permitidas: Nenhuma"
    ],
-   "penitencia": "dispensada",
+   "outras": [
+    {
+     "junta": true,
+     "nome": "Natividade de Nosso Senhor Jesus Cristo",
+     "subtitulo": "Missa da Aurora",
+     "rito": "Duples de 1ª classe com Oitava privilegiada de 3ª ordem",
+     "cor": "branco",
+     "partes": [
+      "Missa Lux fulgebit; Glória; comemoração de Santa Anastácia Mártir; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal; Ite Missa est; Último Evangelho do Prólogo de São João",
+      "➢ Esta Missa deve ser celebrada do nascer do sol até o horário da Tércia (9 horas da manhã)",
+      "➢ Hoje, na Missa cantada, durante o Credo, o sacerdote deve ir ajoelhar-se ao pé do altar ao Et incarnatus est",
+      "➢ Missas permitidas: Nenhuma"
+     ]
+    },
+    {
+     "junta": true,
+     "nome": "Natividade de Nosso Senhor Jesus Cristo",
+     "subtitulo": "Missa do Dia",
+     "rito": "Duples de 1ª classe com Oitava privilegiada de 3ª ordem",
+     "cor": "branco",
+     "partes": [
+      "Missa Puer natus est; Glória; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal; Ite Missa est; Último Evangelho da Epifania do Senhor",
+      "➢ Esta Missa deve ser celebrada após a Tércia (9 horas da manhã)",
+      "➢ No Evangelho, às palavras et Verbum caro factum est, todos devem ajoelhar-se",
+      "➢ Hoje, na Missa cantada, durante o Credo, o sacerdote deve ir ajoelhar-se ao pé do altar ao Et incarnatus est",
+      "➢ Missas permitidas: Nenhuma"
+     ]
+    }
+   ],
    "anexos": [
     {
      "nome": "Natal de nosso Senhor Jesus Cristo - Missa da noite",
@@ -4558,32 +4701,30 @@
   },
   "2026-12-26": {
    "nome": "Santo Estêvão, Protomártir",
+   "rito": "Duples de 2ª classe com Oitava simples",
    "cor": "vermelho",
-   "grau": "Duples de 2ª classe com Oitava simples",
    "partes": [
-    "Missa própria Sederunt príncipes; Glória; comemoração da Oitava do Natal do Senhor; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite, Missa est",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Sederunt principes; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ]
   },
   "2026-12-27": {
    "nome": "São João, Apóstolo e Evangelista",
+   "rito": "Duples de 2ª classe com Oitava simples",
    "cor": "branco",
-   "grau": "Duples de 2ª classe com Oitava simples",
    "partes": [
-    "Missa própria In medio; Glória; comemoração da Oitava do Natal do Senhor; Credo; Prefácio e Communicantes do Natal (por causa da Oitava); Ite, Missa est",
-    "➢ Evangelho estritamente próprio",
-    "➢ Hoje, após o último Evangelho, faz-se a bênção dos vinhos: o celebrante retira o manípulo e realiza a bênção",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa In medio; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Hoje, após o Último Evangelho, faz-se a bênção dos vinhos: o Celebrante retira o manípulo e realiza a bênção",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ]
   },
   "2026-12-28": {
-   "nome": "Santos Inocentes",
+   "nome": "Santos Inocentes, Mártires",
+   "rito": "Duples de 2ª classe com Oitava simples",
    "cor": "roxo",
-   "grau": "Duples de 2ª classe com Oitava simples",
    "partes": [
-    "Missa própria Ex ore infantium; comemoração da Oitava do Natal do Senhor; Trato; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Benedicamus Domino",
-    "➢ Evangelho estritamente próprio",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Ex ore infantium; comemoração da Oitava do Natal do Senhor; Gradual e Trato; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
@@ -4594,20 +4735,21 @@
   },
   "2026-12-29": {
    "nome": "São Tomás, Bispo e Mártir",
+   "rito": "Duples",
    "cor": "vermelho",
-   "grau": "Duples",
    "partes": [
-    "Missa própria Gaudeamus omnes; Glória; comemoração da Oitava do Natal do Senhor; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite, Missa est",
-    "➢ Missas permitidas: exequial; votiva solene; nupcial"
+    "Missa Gaudeamus omnes; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, votiva solene e nupcial"
    ]
   },
   "2026-12-30": {
-   "nome": "Domingo dentro da Oitava do Natal do Senhor transferido",
+   "nome": "Domingo dentro da Oitava da Natividade do Senhor",
+   "grau": "Menor, transferido",
+   "rito": "Semiduples",
    "cor": "branco",
-   "grau": "Semiduples",
    "partes": [
-    "Missa Dum medium silentium; Glória; comemoração da Oitava do Natal; Credo; Prefácio e Communicantes do Natal; Ite, Missa est",
-    "➢ Missas permitidas: exequial; votiva solene"
+    "Missa Dum medium silentium; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
@@ -4618,13 +4760,11 @@
   },
   "2026-12-31": {
    "nome": "São Silvestre I, Papa e Confessor",
+   "rito": "Duples",
    "cor": "branco",
-   "grau": "Duples",
    "partes": [
-    "Missa Si diligis me; Glória; comemoração da Oitava do Natal; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite, Missa est",
-    "➢ Missas permitidas: exequial; votiva solene; nupcial",
-    "Indulgência plenária: Na igreja ou oratório, tomar parte no canto ou récita solene do Te Deum, em ação de graças pelos benefícios recebidos ao longo do ano",
-    "Concessão N° 26, §1, 2° do Enchiridion Indulgentiarum"
+    "Missa Si diligis me; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo, Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, votiva solene e nupcial"
    ]
   }
  }
