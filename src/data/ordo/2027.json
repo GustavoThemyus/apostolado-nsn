@@ -170,7 +170,7 @@
    "penitencia": "abstinencia"
   },
   "2027-01-16": {
-   "nome": "São Marcelino I, Papa e Mártir",
+   "nome": "São Marcelo I, Papa e Mártir",
    "rito": "Semiduples",
    "cor": "vermelho",
    "partes": [
@@ -486,7 +486,7 @@
    "rito": "Duples",
    "cor": "branco",
    "partes": [
-    "Missa Justi decantaverunt; Glória; comemoração da Sexta-feira depois das Cinzas; Gradual e Trato; Prefácio Comum; Ite Missa est; Último Evangelho da Féria",
+    "Missa Justi decantaverunt; Glória; comemoração da Sexta-feira depois das Cinzas; Gradual e Trato; Prefácio da Quaresma; Ite Missa est; Último Evangelho da Féria",
     "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ],
    "outras": [
@@ -890,7 +890,7 @@
    "rito": "Duples",
    "cor": "branco",
    "partes": [
-    "Missa Os justi; comemoração da Segunda-feira depois do IV Domingo da Quaresma; Gradual e Trato; Prefácio da Quaresma; Ite Missa est; Último Evangelho da Féria",
+    "Missa Os justi; Glória; comemoração da Segunda-feira depois do IV Domingo da Quaresma; Gradual e Trato; Prefácio da Quaresma; Ite Missa est; Último Evangelho da Féria",
     "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário e votiva solene"
    ],
    "outras": [
@@ -2242,7 +2242,7 @@
    "rito": "Semiduples",
    "cor": "branco",
    "partes": [
-    "Missa Respice in me; Glória; comemoração de São Noberto Bispo e Confessor e da Oitava do Sacratíssimo Coração de Jesus; Gradual e Aleluia; Credo; Prefácio do Sagrado Coração de Jesus; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "Missa Respice in me; Glória; comemoração de São Norberto Bispo e Confessor e da Oitava do Sacratíssimo Coração de Jesus; Gradual e Aleluia; Credo; Prefácio do Sagrado Coração de Jesus; Ite Missa est; Último Evangelho do Prólogo de São João",
     "➢ Nas igrejas consagradas do Brasil, exceto nas Catedrais e Metropolitanas, pode-se fazer a Solenidade exterior da própria Dedicação",
     "➢ Missas permitidas: Exequial e votiva solene"
    ],
@@ -2995,7 +2995,8 @@
    "rito": "Semiduples",
    "cor": "branco",
    "partes": [
-    "Missa Dilexisti justitiam; Glória; comemoração dos Santos Félix II Papa, Simplício, Faustino e Beatriz Mártires e oração A cunctis; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João"
+    "Missa Dilexisti justitiam; Glória; comemoração dos Santos Félix II Papa, Simplício, Faustino e Beatriz Mártires e oração A cunctis; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, quotidiana, votiva solene, votiva privada e nupcial"
    ],
    "outras": [
     {
@@ -5080,7 +5081,7 @@
    "rito": "Duples",
    "cor": "branco",
    "partes": [
-    "Missa Statuit ei Dominus; Glória; comemoração de Santa Mena Mártir; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
+    "Missa Statuit ei Dominus; Glória; comemoração de São Mena Mártir; Gradual e Aleluia; Prefácio Comum; Ite Missa est; Último Evangelho do Prólogo de São João",
     "➢ Missas permitidas: Exequial, 3º, 7º, 30º dias e aniversário, votiva solene e nupcial"
    ]
   },

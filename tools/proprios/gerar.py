@@ -74,12 +74,13 @@ PROPRIOS = [
     dict(
         id="proprio-advento-iii",
         pdf="advento-3.pdf",
-        drive="1tFvqt723b1iCpNr-pleQuxNbwWKDSVmG",
+        drive="1oiuY10xqFt6kW-zcSH37qpXVQskTZYHJ",
+        no_ordo="1tFvqt723b1iCpNr-pleQuxNbwWKDSVmG",
         titulo="III Domingo do Advento",
         cabecalho=dict(nome="III Domingo do Advento",
-                       grau="Semiduples de 2ª classe – róseo (ou roxo)"),
-        resumo="O próprio da Missa, em latim e em português. Semiduples de 2ª classe, "
-               "róseo ou roxo.",
+                       grau="Semiduples de 2ª classe – roxo",
+                       estacao="Estação em São Pedro"),
+        resumo="O próprio da Missa, em latim e em português. Semiduples de 2ª classe, roxo.",
     ),
     dict(
         id="proprio-advento-iv",
