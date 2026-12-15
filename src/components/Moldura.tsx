@@ -1,10 +1,15 @@
 import { useContext, useLayoutEffect, type ReactNode } from "react";
+import { site } from "../data/site";
 import { usarRota } from "../routes/usarRota";
 import { ContextoDaCasca } from "./Casca";
+import { Lateral } from "./Lateral";
+import { Rodape } from "./Rodape";
+import { Trilha } from "./Trilha";
 
 /**
- * O que a página diz sobre si à casca do site. Não desenha nada: a barra, o
- * menu e o rodapé já estão na tela e não saem dela quando a página troca.
+ * Tudo o que acompanha uma página: os retratos da lateral, o caminho de
+ * navegação e o rodapé. Chega e sai com ela. A barra e o menu, que não saem da
+ * tela, recebem daqui só o que dependem da página.
  */
 export function Moldura({
   titulo,
@@ -18,11 +23,24 @@ export function Moldura({
   children: ReactNode;
 }) {
   const definir = useContext(ContextoDaCasca);
-  const { caminho } = usarRota();
+  const { caminho, rota } = usarRota();
 
   useLayoutEffect(() => {
-    definir?.({ caminho, titulo, comProgresso, sumario });
+    definir?.({ caminho, comProgresso, sumario });
   });
 
-  return <>{children}</>;
+  return (
+    <>
+      {rota?.padrao !== "/" && <Lateral />}
+      <Trilha rota={rota} atual={titulo} />
+      {children}
+      <Rodape
+        paragrafos={site.rodape}
+        marca={site.marca}
+        lema={site.lema}
+        email={site.email}
+        credito={site.credito}
+      />
+    </>
+  );
 }

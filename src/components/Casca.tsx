@@ -7,7 +7,6 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { Lateral } from "./Lateral";
 import { site } from "../data/site";
 import { usarProgressoDeLeitura } from "../hooks/usarProgressoDeLeitura";
 import { usarTema } from "../hooks/usarTema";
@@ -16,14 +15,11 @@ import { SECOES_DO_MENU, rotaPorPadrao } from "../routes/rotas";
 import { usarRota } from "../routes/usarRota";
 import { BarraSuperior } from "./BarraSuperior";
 import { MenuPrincipal } from "./MenuPrincipal";
-import { Rodape } from "./Rodape";
 import { SeletorDeTema } from "./SeletorDeTema";
-import { Trilha } from "./Trilha";
 
-/** O que cada página diz à casca: o resto do cabeçalho não muda de uma página para outra. */
+/** O que cada página diz à casca sobre a barra: o Sumário e a barra de progresso. */
 export interface ConfigDaCasca {
   caminho: string;
-  titulo: string;
   comProgresso: boolean;
   sumario?: { aberto: boolean; alternar: () => void };
 }
@@ -31,8 +27,8 @@ export interface ConfigDaCasca {
 export const ContextoDaCasca = createContext<((config: ConfigDaCasca) => void) | null>(null);
 
 /**
- * A parte do site que não troca de página: a barra, o menu, os retratos da
- * lateral e o rodapé. Fica montada, e só o miolo muda quando se navega.
+ * A parte do site que não troca de página: a barra e o menu. Fica montada, e
+ * o resto, retratos, caminho e rodapé incluídos, chega junto com a página.
  */
 export function Casca({ children }: { children: ReactNode }) {
   const { caminho } = usarRota();
@@ -43,7 +39,7 @@ export function Casca({ children }: { children: ReactNode }) {
 function CascaDoSite({ children }: { children: ReactNode }) {
   const [menuAberto, definirMenuAberto] = useState(false);
   const { tema, alternar } = usarTema();
-  const { rota, caminho } = usarRota();
+  const { caminho } = usarRota();
   const [config, definirConfig] = useState<Omit<ConfigDaCasca, "sumario"> & {
     sumario?: { aberto: boolean };
   }>();
@@ -56,7 +52,6 @@ function CascaDoSite({ children }: { children: ReactNode }) {
     definirConfig((atual) =>
       atual &&
       atual.caminho === resto.caminho &&
-      atual.titulo === resto.titulo &&
       atual.comProgresso === resto.comProgresso &&
       atual.sumario?.aberto === sumario?.aberto &&
       !!atual.sumario === !!sumario
@@ -129,16 +124,7 @@ function CascaDoSite({ children }: { children: ReactNode }) {
       </BarraSuperior>
 
       <main className="moldura conteudo" id="conteudo">
-        {rota?.padrao !== "/" && <Lateral />}
-        <Trilha rota={rota} atual={daPaginaAtual?.titulo} />
         {children}
-        <Rodape
-          paragrafos={site.rodape}
-          marca={site.marca}
-          lema={site.lema}
-          email={site.email}
-          credito={site.credito}
-        />
       </main>
 
       <MenuPrincipal
