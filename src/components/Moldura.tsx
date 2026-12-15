@@ -1,17 +1,11 @@
-import { useState, type ReactNode } from "react";
-import { Lateral } from "./Lateral";
-import { site } from "../data/site";
-import { usarProgressoDeLeitura } from "../hooks/usarProgressoDeLeitura";
-import { usarTema } from "../hooks/usarTema";
-import { Elo } from "../routes/Elo";
-import { SECOES_DO_MENU, rotaPorPadrao } from "../routes/rotas";
+import { useContext, useLayoutEffect, type ReactNode } from "react";
 import { usarRota } from "../routes/usarRota";
-import { BarraSuperior } from "./BarraSuperior";
-import { MenuPrincipal } from "./MenuPrincipal";
-import { Rodape } from "./Rodape";
-import { SeletorDeTema } from "./SeletorDeTema";
-import { Trilha } from "./Trilha";
+import { ContextoDaCasca } from "./Casca";
 
+/**
+ * O que a página diz sobre si à casca do site. Não desenha nada: a barra, o
+ * menu e o rodapé já estão na tela e não saem dela quando a página troca.
+ */
 export function Moldura({
   titulo,
   local,
@@ -25,83 +19,12 @@ export function Moldura({
   comProgresso?: boolean;
   children: ReactNode;
 }) {
-  const [menuAberto, definirMenuAberto] = useState(false);
-  const { tema, alternar } = usarTema();
-  const progresso = usarProgressoDeLeitura(comProgresso);
-  const { rota } = usarRota();
+  const definir = useContext(ContextoDaCasca);
+  const { caminho } = usarRota();
 
-  return (
-    <>
-      <a className="pular-para-conteudo" href="#conteudo">
-        Pular para o conteúdo
-      </a>
+  useLayoutEffect(() => {
+    definir?.({ caminho, titulo, local, comProgresso, sumario });
+  });
 
-      <BarraSuperior
-        marca={site.marcaCurta}
-        local={local ?? titulo}
-        progresso={comProgresso ? progresso : undefined}
-        menu={
-          <button
-            type="button"
-            className="barra__botao barra__botao--menu"
-            onClick={() => definirMenuAberto(true)}
-            aria-haspopup="dialog"
-            aria-expanded={menuAberto}
-          >
-            <svg
-              className="barra__barras"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path d="M4 7h16M4 12h16M4 17h16" />
-            </svg>
-            Menu
-          </button>
-        }
-      >
-        <nav className="barra__site" aria-label="Seções do site">
-          {SECOES_DO_MENU.map((padrao) => (
-            <Elo
-              key={padrao}
-              para={padrao}
-              className="barra__botao barra__botao--secao"
-            >
-              {rotaPorPadrao(padrao)?.curto ?? rotaPorPadrao(padrao)?.titulo}
-            </Elo>
-          ))}
-        </nav>
-        <SeletorDeTema tema={tema} aoAlternar={alternar} />
-        {sumario && (
-          <button
-            type="button"
-            className="barra__botao barra__botao--secao barra__botao--sumario"
-            onClick={sumario.alternar}
-            aria-expanded={sumario.aberto}
-            aria-haspopup="dialog"
-          >
-            Sumário
-          </button>
-        )}
-      </BarraSuperior>
-
-      <main className="moldura conteudo" id="conteudo">
-        {rota?.padrao !== "/" && <Lateral />}
-        <Trilha rota={rota} atual={titulo} />
-        {children}
-        <Rodape
-          paragrafos={site.rodape}
-          marca={site.marca}
-          lema={site.lema}
-          email={site.email}
-          credito={site.credito}
-        />
-      </main>
-
-      <MenuPrincipal
-        aberto={menuAberto}
-        aoFechar={() => definirMenuAberto(false)}
-      />
-    </>
-  );
+  return <>{children}</>;
 }
