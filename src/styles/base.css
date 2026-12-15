@@ -129,6 +129,7 @@ button {
 }
 
 .barra__interior {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -142,6 +143,10 @@ button {
 }
 
 .barra__marca {
+  /* no celular o brasão fica no meio da barra */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -214,7 +219,7 @@ button {
 }
 
 .barra__botao--secao[aria-current="page"] {
-  color: var(--ouro-tinta);
+  color: var(--tinta);
   text-decoration: underline;
   text-decoration-color: var(--ouro);
   text-decoration-thickness: 2px;
@@ -2237,9 +2242,6 @@ button {
     --altura-barra: 3.5rem;
   }
 
-  .barra__local {
-    display: block;
-  }
   .barra__botao--secao {
     padding-inline: 0.6rem;
     font-size: 0.7rem;
@@ -2907,8 +2909,14 @@ button {
     align-items: center;
     gap: 0.1rem;
   }
-  .barra__local {
-    display: none;
+  /* no computador o brasão encosta no traço que separa as seções */
+  .barra__marca {
+    position: static;
+    transform: none;
+    margin-left: auto;
+  }
+  .barra__secoes {
+    margin-left: 0;
   }
 }
 
