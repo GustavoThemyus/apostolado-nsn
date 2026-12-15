@@ -8,13 +8,11 @@ import { ContextoDaCasca } from "./Casca";
  */
 export function Moldura({
   titulo,
-  local,
   sumario,
   comProgresso = false,
   children,
 }: {
   titulo: string;
-  local?: string;
   sumario?: { aberto: boolean; alternar: () => void };
   comProgresso?: boolean;
   children: ReactNode;
@@ -23,7 +21,7 @@ export function Moldura({
   const { caminho } = usarRota();
 
   useLayoutEffect(() => {
-    definir?.({ caminho, titulo, local, comProgresso, sumario });
+    definir?.({ caminho, titulo, comProgresso, sumario });
   });
 
   return <>{children}</>;

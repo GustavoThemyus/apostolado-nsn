@@ -4,13 +4,11 @@ import { Brasao } from "./Brasao";
 
 export function BarraSuperior({
   marca,
-  local,
   progresso,
   menu,
   children,
 }: {
   marca: string;
-  local: string;
   progresso?: RefObject<HTMLDivElement>;
   menu: ReactNode;
   children: ReactNode;
@@ -23,7 +21,6 @@ export function BarraSuperior({
           <Brasao tamanho="barra" />
           <span className="barra__letreiro">{marca}</span>
         </Elo>
-        <span className="barra__local">{local}</span>
         <nav className="barra__secoes" aria-label="Menu">
           {children}
         </nav>

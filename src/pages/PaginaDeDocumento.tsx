@@ -44,11 +44,6 @@ export function PaginaDeDocumento({
 
   const temSumario = secoesIndexadas.length > 3;
 
-  const local = useMemo(
-    () => secoesReais.find((s) => s.id === secaoAtiva)?.titulo,
-    [secoesReais, secaoAtiva],
-  );
-
   const corpo = useMemo(() => {
     let contador = 0;
     return secoesReais.map((secao) => {
@@ -68,7 +63,6 @@ export function PaginaDeDocumento({
     <ProvedorDeNumeracao secoes={secoesReais}>
       <Moldura
         titulo={conteudo.titulo}
-        local={temSumario ? local : undefined}
         sumario={
           temSumario
             ? {

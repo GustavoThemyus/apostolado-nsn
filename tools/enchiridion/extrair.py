@@ -1,4 +1,4 @@
-import re, io, json, unicodedata
+import io, json
 from xml.etree import ElementTree as ET
 
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"

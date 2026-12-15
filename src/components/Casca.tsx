@@ -24,7 +24,6 @@ import { Trilha } from "./Trilha";
 export interface ConfigDaCasca {
   caminho: string;
   titulo: string;
-  local?: string;
   comProgresso: boolean;
   sumario?: { aberto: boolean; alternar: () => void };
 }
@@ -58,7 +57,6 @@ function CascaDoSite({ children }: { children: ReactNode }) {
       atual &&
       atual.caminho === resto.caminho &&
       atual.titulo === resto.titulo &&
-      atual.local === resto.local &&
       atual.comProgresso === resto.comProgresso &&
       atual.sumario?.aberto === sumario?.aberto &&
       !!atual.sumario === !!sumario
@@ -72,7 +70,6 @@ function CascaDoSite({ children }: { children: ReactNode }) {
 
   /* a configuração de uma página que já saiu não vale para a seguinte */
   const daPaginaAtual = config?.caminho === caminho ? config : undefined;
-  const titulo = daPaginaAtual?.titulo ?? rota?.titulo ?? "";
   const sumario = daPaginaAtual?.sumario;
 
   const aoAlternarSumario = useMemo(() => () => alternarSumario.current?.(), []);
@@ -85,7 +82,6 @@ function CascaDoSite({ children }: { children: ReactNode }) {
 
       <BarraSuperior
         marca={site.marcaCurta}
-        local={daPaginaAtual?.local ?? titulo}
         progresso={daPaginaAtual?.comProgresso ? progresso : undefined}
         menu={
           <button

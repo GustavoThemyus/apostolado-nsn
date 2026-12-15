@@ -12,10 +12,6 @@ export interface TextoDaSecao {
 
 const guardadas = new Map<string, TextoDaSecao>();
 
-export function secaoJaBaixada(id: string): TextoDaSecao | undefined {
-  return guardadas.get(id);
-}
-
 export async function carregarSecao(id: string): Promise<TextoDaSecao | null> {
   const guardada = guardadas.get(id);
   if (guardada) return guardada;

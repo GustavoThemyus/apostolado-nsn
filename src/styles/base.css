@@ -176,17 +176,6 @@ button {
   white-space: nowrap;
 }
 
-.barra__local {
-  flex: 1;
-  min-width: 0;
-  display: none;
-  font-size: 0.9rem;
-  color: var(--tinta-suave);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .barra__botao {
   text-decoration: none;
   display: inline-flex;
@@ -1293,42 +1282,6 @@ button {
   .calendario__mes {
     font-size: 1.2rem;
   }
-}
-
-.observacoes {
-  margin: 0.9rem 0 0;
-  padding: 0.7rem 1rem;
-  border: 1px solid var(--fio);
-  border-radius: 0.3rem;
-}
-
-.observacoes__resumo {
-  cursor: pointer;
-  list-style-position: outside;
-  font-family: var(--sem-serifa);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tinta-suave);
-}
-.observacoes__resumo::marker {
-  color: var(--ouro);
-}
-.observacoes__resumo:hover,
-.observacoes__resumo:focus-visible {
-  color: var(--ouro-tinta);
-}
-
-.observacoes__pista {
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  text-transform: none;
-  font-style: italic;
-}
-
-.observacoes[open] .observacoes__resumo {
-  margin-bottom: 0.7rem;
 }
 
 .folha__cortina {
@@ -4639,23 +4592,9 @@ button {
   white-space: nowrap;
 }
 
-.modo-missa__secao--atual {
-  border-color: var(--ouro);
-  background: var(--realce);
-  color: var(--tinta);
-  font-weight: 600;
-}
-
 .modo-missa__secao--fora {
   font-style: italic;
   opacity: 0.8;
-}
-
-.modo-missa__titulo {
-  margin: 0 0 1rem;
-  font-family: var(--titular);
-  font-size: 1.5rem;
-  color: var(--tinta);
 }
 
 .proprio {

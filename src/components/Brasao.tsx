@@ -1,6 +1,5 @@
 const TAMANHOS = {
   cabecalho: { classe: "cabecalho__brasao" },
-  pagina: { classe: "cabecalho__brasao cabecalho__brasao--pagina" },
   menu: { classe: "menu__brasao" },
 } as const;
 
