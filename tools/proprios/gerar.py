@@ -85,10 +85,12 @@ PROPRIOS = [
     dict(
         id="proprio-advento-iv",
         pdf="advento-4.pdf",
-        drive="1nsQzcNloI5dieoT1Sm_gDfXg1DOaHGIs",
+        drive="18d3yEazODhbeHSCrYj4VWp4YHJY_oKzK",
+        no_ordo="1nsQzcNloI5dieoT1Sm_gDfXg1DOaHGIs",
         titulo="IV Domingo do Advento",
         cabecalho=dict(nome="IV Domingo do Advento",
-                       grau="Semiduples de 2ª classe – roxo"),
+                       grau="Semiduples de 2ª classe – roxo",
+                       estacao="Estação nos Doze Apóstolos"),
         resumo="O próprio da Missa, em latim e em português. Semiduples de 2ª classe, roxo.",
     ),
     dict(
