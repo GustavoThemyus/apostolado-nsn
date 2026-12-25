@@ -270,7 +270,10 @@ async function rodar() {
       comAnexo.flatMap((d) => d.anexos!).filter((a) => !a.nome || !a.url).length, 0);
     conferir("todo anexo aponta para o Drive",
       comAnexo.flatMap((d) => d.anexos!).filter((a) => !a.url.startsWith("https://drive.google.com/")).length, 0);
-    conferir("o Natal traz as três Missas", de2026.dias["2026-12-25"]?.anexos?.length, 3);
+    conferir("o Natal traz o próprio da Missa do dia",
+      folhetoDoDia(de2026.dias["2026-12-25"]?.anexos), "proprio-natal-missa-do-dia");
+    conferir("São João traz o próprio da Missa",
+      folhetoDoDia(de2026.dias["2026-12-27"]?.anexos), "proprio-sao-joao-evangelista");
   }
 
   if (de2026) {

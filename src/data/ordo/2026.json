@@ -4206,7 +4206,7 @@
    "anexos": [
     {
      "nome": "I Domingo do Advento",
-     "url": "https://drive.google.com/file/d/1KfjXhKd9HzUDQpJai-4vj1mMaDwWuRlk/view?usp=drivesdk"
+     "url": "https://drive.google.com/file/d/15bfsOOw-sVG0J-JOTe8nEd1FjSCnwd0z/view?usp=drivesdk"
     }
    ]
   },
@@ -4328,7 +4328,7 @@
    "anexos": [
     {
      "nome": "II Domingo do Advento",
-     "url": "https://drive.google.com/file/d/1eUpQdrnq6v0vYE1NexX-mB4PKRHeWo3S/view?usp=drivesdk"
+     "url": "https://drive.google.com/file/d/16C55T9FHC94AgvI-u6TybKIUjnp_icS1/view?usp=drivesdk"
     }
    ]
   },
@@ -4452,7 +4452,7 @@
    "anexos": [
     {
      "nome": "III Domingo do Advento",
-     "url": "https://drive.google.com/file/d/1oiuY10xqFt6kW-zcSH37qpXVQskTZYHJ/view?usp=drivesdk"
+     "url": "https://drive.google.com/file/d/1IfIRO52nowVNHpn5JHlPIDlb7DUHX3Bt/view?usp=drivesdk"
     }
    ]
   },
@@ -4585,13 +4585,13 @@
    "rito": "Semiduples",
    "cor": "roxo",
    "partes": [
-    "Missa Rorate cæli; comemoração Deus, qui de beatæ Mariæ e oração Ecclesiæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
+    "Missa Rorate cæli; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
     "➢ Missas permitidas: Exequial e votiva solene"
    ],
    "anexos": [
     {
      "nome": "IV Domingo do Advento",
-     "url": "https://drive.google.com/file/d/1nsQzcNloI5dieoT1Sm_gDfXg1DOaHGIs/view?usp=drivesdk"
+     "url": "https://drive.google.com/file/d/1T1fg4UA3SlRlQshNOFkP9ddpmTJ-OeuT/view?usp=drivesdk"
     }
    ]
   },
@@ -4638,8 +4638,8 @@
    ],
    "anexos": [
     {
-     "nome": "Vigília do Natal",
-     "url": "https://drive.google.com/file/d/1erpfMkC2Ev2xra0bceRyzr8r91_hUWPB/view?usp=drivesdk"
+     "nome": "Vigília da Natividade do Senhor - Dia de semana",
+     "url": "https://drive.google.com/file/d/1y8xPQn21JgS_2yOUgeqGLmo4qKdyQrJL/view?usp=drivesdk"
     }
    ]
   },
@@ -4684,18 +4684,11 @@
      ]
     }
    ],
+   "penitencia": "dispensada",
    "anexos": [
     {
-     "nome": "Natal de nosso Senhor Jesus Cristo - Missa da noite",
-     "url": "https://drive.google.com/file/d/1B21Oh27JsrWKApg8pDLiQltLh7kS3TD2/view?usp=drivesdk"
-    },
-    {
-     "nome": "Natal de nosso Senhor Jesus Cristo - Missa da aurora",
-     "url": "https://drive.google.com/file/d/1Y5v159ZEOmhTXVbYT5-GHhuZPlO5lTHl/view?usp=drivesdk"
-    },
-    {
-     "nome": "Natal de nosso Senhor Jesus Cristo - Missa do dia",
-     "url": "https://drive.google.com/file/d/1oFAm15Vd8EtT4fr0loUODzwzz37Qh8I6/view?usp=drivesdk"
+     "nome": "Natividade de Nosso Senhor Jesus Cristo - Missa do dia",
+     "url": "https://drive.google.com/file/d/1m7Wh84ZbPlJ20K30cxQSnEkLKATVIApv/view?usp=drivesdk"
     }
    ]
   },
@@ -4716,6 +4709,12 @@
     "Missa In medio; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
     "➢ Hoje, após o Último Evangelho, faz-se a bênção dos vinhos: o Celebrante retira o manípulo e realiza a bênção",
     "➢ Missas permitidas: Exequial e votiva solene"
+   ],
+   "anexos": [
+    {
+     "nome": "\"São João, Apóstolo e Evangelista.pdf\"",
+     "url": "https://drive.google.com/file/d/1DqH02L4o8sJc-Kk931r-ciJb2fvH_NsF/view?usp=drivesdk"
+    }
    ]
   },
   "2026-12-28": {

@@ -1172,10 +1172,10 @@
     "grau": "Semiduples de 1ª classe – roxo",
     "estacao": "Estação em Santa Maria Maior"
    },
-   "imagem": "/folhetos/proprio-advento-i-1fe1d5a9.webp",
+   "imagem": "/folhetos/proprio-advento-i-73c14360.webp",
    "largura": 1000,
    "altura": 608,
-   "arquivo": "https://drive.google.com/file/d/1KfjXhKd9HzUDQpJai-4vj1mMaDwWuRlk/view",
+   "arquivo": "https://drive.google.com/file/d/15bfsOOw-sVG0J-JOTe8nEd1FjSCnwd0z/view",
    "blocos": [
     {
      "tipo": "subtitulo",
@@ -1194,7 +1194,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "A Vós elevei minha alma: meu Deus, em Vós confio, não serei envergonhado: nem zombem de mim os meus inimigos: pois todos os que em Vós esperam, não serão confundidos. [i]Sl. Ibid.,4.[/i] Vossas vias, Senhor, mostrai-me: e instruí-me nas Vossas veredas. ℣[i].[/i] Glória ao Pai e ao Filho e ao Espírito Santo. Assim como era no princípio agora e sempre e por todos os séculos dos séculos. Amém. A Vós elevei.",
+       "texto": "A Vós elevei minha alma: meu Deus, em Vós confio, não serei envergonhado: nem zombem de mim os meus inimigos: pois todos os que em Vós esperam não serão confundidos. [i]Sl. ibid.,4.[/i] Vossos caminhos, Senhor, mostrai-me: e instruí-me nas Vossas veredas. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. A Vós.",
        "id": "proprio-advento-i-02-pt-01"
       }
      ],
@@ -1210,14 +1210,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Excita, quǽsumus Dómine, poténtiam tuam, et veni: ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. ℟.Amen.",
+       "texto": "Éxcita, quǽsumus, Dómine, poténtiam tuam, et veni: ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. ℟.Amen.",
        "id": "proprio-advento-i-04-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Suscitai, pedimos Senhor, o Vosso poder, e vinde: para que, dos iminentes perigos de nossos pecados, por Vossa proteção, mereçamos ser livres e salvos por Vossa mão libertadora: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Suscitai, Vos pedimos, Senhor, o Vosso poder, e vinde: para que, dos iminentes perigos de nossos pecados, mereçamos ser resgatados por Vossa proteção, e salvos por Vossa libertação: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus: por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-i-04-pt-01"
       }
      ],
@@ -1255,7 +1255,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Irmãos: Sabeis que já é hora de despertarmos do sono. Na verdade, agora está mais perto a salvação, do que quando abraçamos a fé. A noite vai avançada e o dia [do Cristo] aproxima-se. Renunciemos, portanto, às obras das trevas e revistamo-nos das armas da luz. Caminhemos honestamente como quem anda em plena luz; não em banquetes, e embriaguez, não em luxúrias e impurezas, não em contendas e inveja. Pelo contrário, revesti-vos do Senhor Jesus Cristo. ℟.Graças a Deus.",
+       "texto": "Irmãos: Sabeis que já é hora de despertarmos do sono. Agora, com efeito, está mais perto a nossa salvação, do que quando abraçamos a fé. A noite vai avançada, porém o dia aproxima-se. Rejeitemos, portanto, as obras das trevas e revistamo-nos das armas da luz. Caminhemos honestamente como [quem anda] de dia: não em banquetes e embriaguez, não em luxúrias e impurezas, não em contendas e inveja: mas revesti-vos do Senhor Jesus Cristo. ℟.Graças a Deus.",
        "id": "proprio-advento-i-07-pt-02"
       }
      ],
@@ -1278,7 +1278,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Todos os que em Vós esperam, não serão confundidos, Senhor. ℣[i].[/i] Vossos caminhos, Senhor, fazei-me conhecer e ensinai-me as Vossas veredas.",
+       "texto": "Todos os que em Vós esperam não serão confundidos, Senhor. ℣[i].[/i] Vossos caminhos, Senhor, fazei-me conhecer: e instruí-me nas Vossas veredas.",
        "id": "proprio-advento-i-09-pt-01"
       }
      ],
@@ -1334,7 +1334,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Naquele tempo: Disse Jesus a Seus discípulos: «Haverá sinais no sol, na lua, e nas estrelas, e na terra consternação dos povos por causa da confusão do bramido do mar, e das ondas: definhando-se os homens de temor e expectativa do que sobrevirá a todo o orbe: porque os poderes dos céus se abalarão. E então ver-se-á o Filho do homem vindo sobre uma nuvem com grande poder e majestade. Quando começarem, pois, a cumprir-se estas coisas, olhai para cima e erguei vossas cabeças: porque se aproxima a vossa redenção». E contou-lhes ainda uma parábola: «Vede a figueira, e as demais árvores: quando começam a dar fruto, sabeis que está próximo o verão. Assim também vós, quando virdes que se realizam estas coisas, sabeis que perto está o reino de Deus. Em verdade vos digo, que não passará esta geração, sem que tudo se cumpra. O céu e a terra passarão: porém as minhas palavras não passarão». ℟.Louvor a Vós, Cristo.",
+       "texto": "Naquele tempo: Disse Jesus a Seus discípulos: «Haverá sinais no sol, na lua e nas estrelas, e na terra consternação dos povos por causa da confusão do bramido do mar e das ondas: desfalecendo os homens de temor e expectativa do que sobrevirá a todo o mundo: porque os poderes dos céus se abalarão. E então verão o Filho do homem vindo sobre uma nuvem com grande poder e majestade. Quando, porém, começarem a cumprir-se estas coisas, olhai para cima e erguei vossas cabeças: porque se aproxima a vossa redenção». E contou-lhes uma parábola: «Vede a figueira e todas as árvores: quando já produzem de si o fruto, sabeis que está próximo o verão. Assim também vós, quando virdes que se realizam estas coisas, sabei que perto está o reino de Deus. Em verdade vos digo que não passará esta geração, até que tudo se cumpra. O céu e a terra passarão: as Minhas palavras, porém. não passarão». ℟.Louvor a Vós, Cristo.",
        "id": "proprio-advento-i-13-pt-02"
       }
      ],
@@ -1357,7 +1357,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "A Vós elevo minha alma: meu Deus, em Vós confio, não serei envergonhado: nem zombem de mim os meus inimigos: pois todos os que em Vós esperam, não serão confundidos.",
+       "texto": "A Vós elevei minha alma: meu Deus, em Vós confio, não serei envergonhado: nem zombem de mim os meus inimigos: pois todos os que em Vós esperam não serão confundidos.",
        "id": "proprio-advento-i-15-pt-01"
       }
      ],
@@ -1380,7 +1380,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Por estas sagradas [oblações], Senhor, a potente virtude nos limpe, para, mais puros, fazer-nos alcançar Aquele que é o seu princípio. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "texto": "Estas sagradas [oblações], Senhor, purificando-nos com potente virtude, façam-nos chegar mais puros até [Aquele que é] o seu princípio. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
        "id": "proprio-advento-i-17-pt-01"
       }
      ],
@@ -1401,14 +1401,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non céssant clamáre quotídie, una voce dicéntes:",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre quotídie, una voce dicéntes:",
        "id": "proprio-advento-i-20-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós sempre, e em toda a parte Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que com o Vosso unigênito Filho, e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. O que de Vossa glória, por Vossa revelação cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença de separação reconhecemos. Para que, na confissão da verdadeira e sempiterna Deidade, nas pessoas, a propriedade; na essência, a unidade; e na majestade seja adorada a igualdade. A Ela louvam os Anjos e os Arcanjos, os Querubins e também os Serafins: que não cessam de cantar cada dia, dizendo a uma voz:",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que, com o Vosso unigênito Filho e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois o que de Vossa glória, por Vossa revelação, cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença nem separação, reconhecemos. De modo que, na confissão da verdadeira e sempiterna Deidade, seja adorada nas pessoas a propriedade, na essência a unidade e na majestade a igualdade. A Qual louvam os Anjos e os Arcanjos, e também os Querubins e os Serafins: que não cessam de clamar cada dia, dizendo a uma só voz:",
        "id": "proprio-advento-i-20-pt-01"
       }
      ],
@@ -1431,7 +1431,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "O Senhor dará a Sua benignidade e a nossa terra dará o seu fruto.",
+       "texto": "O Senhor dará a Sua benignidade: e a nossa terra dará o seu fruto.",
        "id": "proprio-advento-i-22-pt-01"
       }
      ],
@@ -1454,7 +1454,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Recebamos, Senhor, a Vossa misericórdia no meio do Vosso templo: a fim de que, para as futuras solenidades da nossa reparação, com as devidas honras, precedamos. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Recebamos, Senhor, a Vossa misericórdia no meio do Vosso templo: a fim de que, às futuras solenidades da nossa reparação, com as devidas honras, precedamos. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-i-24-pt-01"
       }
      ],
@@ -1462,7 +1462,7 @@
     },
     {
      "tipo": "rubrica",
-     "texto": "Após a Pós-Comunhão, fazem-se a Orações segundo o tempo: 2ª de Nossa Senhora (Grátiam tuam) e 3ª Contra os perseguidores da Igreja (Quǽsumus, Dómine) ou Pelo Papa (Hæc nos). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
+     "texto": "Após a Pós-Comunhão, fazem-se as Orações segundo o tempo: 2ª de Nossa Senhora (Grátiam tuam) e 3ª Contra os perseguidores da Igreja (Quǽsumus, Dómine) ou Pelo Papa (Hæc nos). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
      "id": "proprio-advento-i-25"
     }
    ]
@@ -1478,10 +1478,10 @@
     "grau": "Semiduples de 2ª classe – roxo",
     "estacao": "Estação em Santa Cruz de Jerusalém"
    },
-   "imagem": "/folhetos/proprio-advento-ii-12e6a180.webp",
+   "imagem": "/folhetos/proprio-advento-ii-63b1797b.webp",
    "largura": 1000,
    "altura": 604,
-   "arquivo": "https://drive.google.com/file/d/1eUpQdrnq6v0vYE1NexX-mB4PKRHeWo3S/view",
+   "arquivo": "https://drive.google.com/file/d/16C55T9FHC94AgvI-u6TybKIUjnp_icS1/view",
    "blocos": [
     {
      "tipo": "subtitulo",
@@ -1500,7 +1500,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Povo de Sião, eis que o Senhor virá para salvar os povos: e fará ouvir o Senhor a glória da Sua voz na alegria do vosso coração. [i]Sl. 79,2.[/i] Que regeis Israel, atendei: Vós que conduzis a José, como a uma ovelha. ℣[i].[/i] Glória ao Pai e ao Filho e ao Espírito Santo. Assim como era no princípio agora e sempre e por todos os séculos dos séculos. Amém. Povo de Sião.",
+       "texto": "Povo de Sião, eis que o Senhor virá para salvar as nações: e fará ouvir o Senhor a glória da Sua voz na alegria do vosso coração. [i]Sl. 79,2.[/i] Vós, que regeis Israel, atendei: que conduzis, como uma ovelha, a José. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Povo de Sião.",
        "id": "proprio-advento-ii-02-pt-01"
       }
      ],
@@ -1516,14 +1516,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Excita, Dómine, corda nostra ad præparándas Unigéniti tui vias: ut per ejus advéntum, purificátis tibi méntibus servíre mereámur: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. ℟.Amen",
+       "texto": "Éxcita, Dómine, corda nostra ad præparándas Unigéniti tui vias: ut per ejus advéntum, purificátis tibi méntibus servíre mereámur: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. ℟.Amen.",
        "id": "proprio-advento-ii-04-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Excitai, Senhor, os nossos corações a preparar os caminhos do Vosso Unigênito: para que, por Seu advento, com as mentes purificadas mereçamos servir-Vos. Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Suscitai, Senhor, os nossos corações para preparar os caminhos do Vosso Unigênito: para que, por Seu advento, com as mentes purificadas, mereçamos servir-Vos: Que conVosco vive e reina na unidade do Espírito Santo, Deus: por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-ii-04-pt-01"
       }
      ],
@@ -1531,7 +1531,7 @@
     },
     {
      "tipo": "rubrica",
-     "texto": "Após a Coleta, fazem-se as Orações segundo o tempo: 2ª de Nossa Senhora (Deus, qui de beátæ) e 3ª Contra os inimigos da Igreja (Ecclésiæ) ou Pelo Papa (Deus, ómnium fidélium). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
+     "texto": "Após a Coleta, fazem-se as Orações segundo o tempo: 2ª de Nossa Senhora (Deus, qui de beátæ) e 3ª Contra os perseguidores da Igreja (Ecclésiæ) ou Pelo Papa (Deus, ómnium fidélium). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
      "id": "proprio-advento-ii-05"
     },
     {
@@ -1549,7 +1549,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Fratres: Quæcúmque scripta sunt, ad nostram doctrínam scripta sunt: ut per patiéntiam, et consolatiónem Scripturárum, spem habeámus. Deus autem patiéntiæ, et solátii, det vobis idípsum sápere in altérutrum secúndum Jesum Christum: ut unánimes, uno ore honorificétis Deum et Patrem Dómini nostri Jesu Christi. Propter quod suscípite ínvicem, sicut et Christus suscépit vos in honórem Dei. Dico enim Christum Jesum minístrum fuísse circumcisiónis propter veritátem Dei, ad confirmándas promissiónes patrum: gentes autem super misericórdia honoráre Deum, sicut scriptum est: Proptérea confitébor tibi in géntibus, Dómine, et nómini tuo cantábo. Et íterum dicit: Lætámini, gentes, cum plebe ejus. Et iterum: Laudáte, omnes gentes, Dóminum: et magnificáte eum omnes pópuli. Et rursus Isaías ait: Erit radix Jesse, et qui exsúrget régere gentes, in eum gentes sperábunt. Deus autem spei répleat vos omni gáudio, et pace in credéndo: ut abundétis in spe, et virtúte Spíritus Sancti. ℟.Deo grátias.",
+       "texto": "Fratres: Quæcúmque scripta sunt, ad nostram doctrínam scripta sunt: ut per patiéntiam, et consolatiónem Scripturárum, spem habeámus. Deus autem patiéntiæ, et solátii, det vobis idípsum sápere in altérutrum secúndum Jesum Christum: ut unánimes, uno ore honorificétis Deum et Patrem Dómini nostri Jesu Christi. Propter quod suscípite ínvicem, sicut et Christus suscépit vos in honórem Dei. Dico enim Christum Jesum minístrum fuísse circumcisiónis propter veritátem Dei, ad confirmándas promissiónes patrum: gentes autem super misericórdia honoráre Deum, sicut scriptum est: Proptérea confitébor tibi in géntibus, Dómine, et nómini tuo cantábo. Et íterum dicit: Lætámini, gentes, cum plebe ejus. Et íterum: Laudáte, omnes gentes, Dóminum: et magnificáte eum omnes pópuli. Et rursus Isaías ait: Erit radix Jesse, et qui exsúrget régere gentes, in eum gentes sperábunt. Deus autem spei répleat vos omni gáudio, et pace in credéndo: ut abundétis in spe, et virtúte Spíritus Sancti. ℟.Deo grátias.",
        "id": "proprio-advento-ii-07-la-02"
       }
      ],
@@ -1561,7 +1561,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Irmãos: Tudo o que está escrito, foi escrito para o nosso ensinamento: para que, pela paciência, e pela consolação das Escrituras, tenhamos esperança. O Deus da paciência, e da consolação, vos conceda ter uns para com os outros os mesmos sentimentos segundo Jesus Cristo: para que, unânimes, a uma voz, glorifiqueis ao Deus e Pai de nosso Senhor Jesus Cristo. Por isso acolhei-vos uns aos outros, como também o Cristo vos acolheu para glória de Deus. Digo, pois, que Cristo Jesus foi ministro da circuncisão em testemunho da verdade de Deus, para confirmar as promessas feitas a nossos pais: e para que os gentios glorifiquem a Deus por causa da Sua misericórdia, como está escrito: Por isso confessar-Vos-ei entre os povos, Senhor, e cantarei [hinos] ao Vosso nome. E está ainda escrito: Alegrai-vos, nações, com o seu povo. E ainda: Louvai, todos os povos, ao Senhor: e engrandecei-O todas as nações. E também Isaías disse: Sairá uma raiz de Jessé, e Aquele que dela se levantará regerá as nações, n’Ele esperarão os povos. O Deus da esperança vos encha de toda a alegria, e paz em vossa fé: para que sejais abundantes em esperança, e na virtude do Espírito Santo. ℟.Graças a Deus.",
+       "texto": "Irmãos: Tudo o que está escrito foi escrito para o nosso ensinamento: para que, pela paciência e pela consolação das Escrituras, tenhamos esperança. O Deus da paciência e da consolação vos conceda ter uns para com os outros os mesmos sentimentos segundo Jesus Cristo: para que, unânimes, a uma voz, glorifiqueis ao Deus e Pai de nosso Senhor Jesus Cristo. Por isso acolhei-vos uns aos outros, como também o Cristo vos acolheu para glória de Deus. Digo, pois, que Cristo Jesus foi ministro da circuncisão em testemunho da verdade de Deus, para confirmar as promessas feitas aos [nossos] pais: e para que os gentios glorifiquem a Deus por causa da Sua misericórdia, como está escrito: Por isso confessar-Vos-ei entre os povos, Senhor, e cantarei [louvores] ao Vosso nome. E de novo diz: Alegrai-vos, nações, com o Seu povo. E ainda: Louvai, todas as nações, ao Senhor: e engrandecei-O, todos os povos. E também Isaías disse: Sairá uma raiz de Jessé, e Aquele que dela se levantará para reger as nações, nEle esperarão os povos. O Deus da esperança vos encha de toda a alegria e paz em vossa fé: para que sejais abundantes em esperança e na virtude do Espírito Santo. ℟.Graças a Deus.",
        "id": "proprio-advento-ii-07-pt-02"
       }
      ],
@@ -1577,14 +1577,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Ex Sion spécies decóris ejus: Deus maniféste véniet, ℣[i].[/i] Congregáte illi sanctos ejus, qui ordinavérunt testaméntum ejus super sacrifícia.",
+       "texto": "Ex Sion spécies decóris ejus: Deus maniféste véniet. ℣[i].[/i] Congregáte illi sanctos ejus, qui ordinavérunt testaméntum ejus super sacrifícia.",
        "id": "proprio-advento-ii-09-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "De Sião irradia o esplendor de Sua formosura: Deus manifestamente virá, ℣[i].[/i] Congregai com Ele os Seus santos, que constituem aliança com Ele sobre sacrifícios.",
+       "texto": "De Sião irradia o esplendor de Sua formosura: Deus manifestamente virá. ℣[i].[/i] Congregai-Lhe os Seus santos, que constituíram aliança com Ele sobre sacrifícios.",
        "id": "proprio-advento-ii-09-pt-01"
       }
      ],
@@ -1600,14 +1600,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Allelúja, allelúja. ℣[i].[/i] Lætátus sum in his, quæ dicta sunt mihi: in domum Dómini íbimus. Allelúja",
+       "texto": "Allelúja, allelúja. ℣[i].[/i] Lætátus sum in his, quæ dicta sunt mihi: in domum Dómini íbimus. Allelúja.",
        "id": "proprio-advento-ii-11-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Aleluia, aleluia. ℣[i].[/i] Alegrei-me nisto, que me foi dito: à casa do Senhor iremos. Aleluia.",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] Alegrei-me nisto que me foi dito: à casa do Senhor iremos. Aleluia.",
        "id": "proprio-advento-ii-11-pt-01"
       }
      ],
@@ -1628,7 +1628,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "In illo tempore: Cum audísset Joánnes in vínculis ópera Christi, mittens duos de discípulis suis, ait illi: Tu es, qui ventúrus es, an álium exspectámus? Et respóndens Jesus, ait illis: Eúntes renuntiáte Joánni, quæ audístis, et vidístis. Cæci vident, claudi ámbulant, leprósi mundántur, surdi áudiunt, mórtui resúrgunt, páuperes evangelizántur: et beátus est, qui non fúerit scandalizátus in me. Illis autem abeúntibus, cœpit Jesus dícere ad turbas de Joánne: Quid exístis in desértum vidére? arúndinem vento agitátam? Sed quid exístis vidére? hóminem móllibus vestítum? Ecce qui móllibus vestiúntur, in dómibus regum sunt. Sed quid exístis vidére? prophétam? Etiam dico vobis, et plus quam prophétam. Hic est enim, de quo scriptum est: Ecce ego mitto Angelum meum ante fáciem tuam, qui præparábit viam tuam ante te. ℟.Laus tibi, Christe.",
+       "texto": "In illo témpore: Cum audísset Joánnes in vínculis ópera Christi, mittens duos de discípulis suis, ait illi: Tu es, qui ventúrus es, an álium exspectámus? Et respóndens Jesus, ait illis: Eúntes renuntiáte Joánni, quæ audístis, et vidístis. Cæci vident, claudi ámbulant, leprósi mundántur, surdi áudiunt, mórtui resúrgunt, páuperes evangelizántur: et beátus est, qui non fúerit scandalizátus in me. Illis autem abeúntibus, cœpit Jesus dícere ad turbas de Joánne: Quid exístis in desértum vidére? Arúndinem vento agitátam? Sed quid exístis vidére? Hóminem móllibus vestítum? Ecce qui móllibus vestiúntur, in dómibus regum sunt. Sed quid exístis vidére? prophétam? Etiam dico vobis, et plus quam prophétam. Hic est enim, de quo scriptum est: Ecce ego mitto Angelum meum ante fáciem tuam, qui præparábit viam tuam ante te. ℟.Laus tibi, Christe.",
        "id": "proprio-advento-ii-13-la-02"
       }
      ],
@@ -1640,7 +1640,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Naquele tempo: Ouvindo João, no cárcere, as obras do Cristo, enviou dois dos seus discípulos a dizer-Lhe: «És Tu, o que há de vir, ou devemos esperar por outro?» E respondendo Jesus, lhes disse: «Ide repetir a João, o que ouvistes, e vistes. Os cegos veem, os coxos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, os pobres são evangelizados: e bem-aventurado é, aquele que não achar em Mim motivo de escândalo.» E quando eles partiram, começou Jesus a falar ao povo acerca de João: «Que saístes a ver no deserto? Uma cana agitada pelo vento? Mas que saístes a ver? Um homem vestido suntuosamente? Ora, os que vestem roupas finas, habitam nos palácios dos reis. Então que saístes a ver? Um profeta? Então vos digo, ainda mais que um profeta. Porque este é, de quem está escrito: Eis que envio diante de Tua face o meu Mensageiro, que preparará o Teu caminho adiante de Ti». ℟.Louvor a Vós, Cristo.",
+       "texto": "Naquele tempo: Ouvindo João, no cárcere, as obras do Cristo, enviou dois dos seus discípulos a dizer-Lhe: «És Tu o que há de vir, ou devemos esperar por outro?» E respondendo Jesus, disse-lhes: «Ide anunciar a João o que ouvistes e vistes. Os cegos veem, os coxos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, os pobres são evangelizados: e bem-aventurado é aquele que não achar em Mim motivo de escândalo». E quando eles partiram, começou Jesus a falar ao povo acerca de João: «Que saístes a ver no deserto? Uma cana agitada pelo vento? Mas que saístes a ver? Um homem vestido suntuosamente? Ora, os que vestem roupas finas habitam nos palácios dos reis. Mas que saístes a ver? Um profeta? Sim, Eu vos digo, e mais que um profeta. Porque este é [aquele] de quem está escrito: Eis que envio o Meu Mensageiro diante de Tua face, que preparará o Teu caminho diante de Ti». ℟.Louvor a Vós, Cristo.",
        "id": "proprio-advento-ii-13-pt-02"
       }
      ],
@@ -1663,7 +1663,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Deus, voltando-Vos, nos vivificarás e Vosso povo se alegrará em Vós: Mostrai-nos, Senhor, a Vossa misericórdia, e dai-nos a Vossa salvação.",
+       "texto": "Deus, voltando-Vos, vivificar-nos-eis, e Vosso povo se alegrará em Vós: mostrai-nos, Senhor, a Vossa misericórdia, e dai-nos a Vossa salvação.",
        "id": "proprio-advento-ii-15-pt-01"
       }
      ],
@@ -1686,7 +1686,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Aplacai-Vos, pedimos Senhor, pelas preces e vítimas da nossa humildade: e onde não forem suficientes os sufrágios de nossos méritos, socorrei-nos com a Vossa proteção. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "texto": "Aplacai-Vos, pedimos, Senhor, pelas preces e vítimas da nossa humildade: e onde não há nenhum sufrágio de méritos, socorrei-nos com a Vossa proteção. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
        "id": "proprio-advento-ii-17-pt-01"
       }
      ],
@@ -1707,14 +1707,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non céssant clamáre quotídie, una voce dicéntes:",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre quotídie, una voce dicéntes:",
        "id": "proprio-advento-ii-20-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós sempre, e em toda a parte Vos rendamos graças: Senhor Santo, Pai onipotente, Deus eterno. Que com o Vosso unigênito Filho, e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. O que de Vossa glória, por Vossa revelação cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença de separação reconhecemos. Para que, na confissão da verdadeira e sempiterna Deidade, nas pessoas, a propriedade; na essência, a unidade; e na majestade seja adorada a igualdade. A Ela louvam os Anjos e os Arcanjos, os Querubins e também os Serafins: que não cessam de cantar cada dia, dizendo a uma voz:",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que, com o Vosso unigênito Filho e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois o que de Vossa glória, por Vossa revelação, cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença nem separação, reconhecemos. De modo que, na confissão da verdadeira e sempiterna Deidade, seja adorada nas pessoas a propriedade, na essência a unidade e na majestade a igualdade. A Qual louvam os Anjos e os Arcanjos, e também os Querubins e os Serafins: que não cessam de clamar cada dia, dizendo a uma só voz:",
        "id": "proprio-advento-ii-20-pt-01"
       }
      ],
@@ -1737,7 +1737,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Jerusalém levanta-te, e põe-te de pé nas alturas, e vê a alegria, que te virá de teu Deus.",
+       "texto": "Jerusalém, levanta-te, e põe-te de pé nas alturas, e vê a alegria que te virá de teu Deus.",
        "id": "proprio-advento-ii-22-pt-01"
       }
      ],
@@ -1753,14 +1753,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Repléti cibo spirituális alimóniæ, súpplices te, Dómine, deprecámur: ut hujus participatióne mystérii, dóceas nos terréna despícere et amáre cæléstia. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+       "texto": "Repléti cibo spirituális alimóniæ, súpplices te, Dómine, deprecámur: ut hujus participatióne mystérii, dóceas nos terréna despícere et amáre cæléstia. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
        "id": "proprio-advento-ii-24-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Repletos com o alimento de nutrição espiritual, suplicantes, Senhor, Vos pedimos: que com a participação neste mistério, ensinai-nos a desprezar as coisas terrenas e a amar as celestes. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟. Amém.",
+       "texto": "Repletos do alimento de nutrição espiritual, suplicantes, Senhor, Vos pedimos: que, pela participação neste mistério, nos ensineis a desprezar as coisas terrenas e a amar as celestes. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-ii-24-pt-01"
       }
      ],
@@ -2390,17 +2390,17 @@
    "id": "proprio-advento-iii",
    "chapeu": "Próprio da Missa",
    "titulo": "III Domingo do Advento",
-   "resumo": "O próprio da Missa, em latim e em português. Semiduples de 2ª classe, roxo.",
+   "resumo": "O próprio da Missa, em latim e em português. Semiduples de 2ª classe, róseo.",
    "categoria": "proprio",
    "cabecalho": {
     "nome": "III Domingo do Advento",
-    "grau": "Semiduples de 2ª classe – roxo",
+    "grau": "Semiduples de 2ª classe – róseo",
     "estacao": "Estação em São Pedro"
    },
    "imagem": "/folhetos/proprio-advento-iii-738a876c.webp",
    "largura": 1000,
    "altura": 558,
-   "arquivo": "https://drive.google.com/file/d/1oiuY10xqFt6kW-zcSH37qpXVQskTZYHJ/view",
+   "arquivo": "https://drive.google.com/file/d/1IfIRO52nowVNHpn5JHlPIDlb7DUHX3Bt/view",
    "blocos": [
     {
      "tipo": "subtitulo",
@@ -2419,7 +2419,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Alegrai-vos no Senhor sempre: de novo digo, alegrai-vos. Vossa modéstia seja conhecida por todos os homens: o Senhor de fato está perto. De nada vos inquieteis: mas apresentai em toda oração os vossos pedidos diante de Deus. [i]Sl. 84,2.[/i] Abençoastes, Senhor, a Vossa terra: e livrastes Jacó do cativeiro. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, agora, e sempre, e por todos os séculos dos séculos. Amém. Alegrai-vos.",
+       "texto": "Alegrai-vos no Senhor sempre: de novo digo, alegrai-vos. Vossa modéstia seja conhecida por todos os homens: o Senhor, de fato, está próximo. De nada vos inquieteis: mas apresentai em toda oração os vossos pedidos diante de Deus. [i]Sl. 84,2.[/i] Abençoastes, Senhor, a Vossa terra: libertastes do cativeiro a Jacó. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Alegrai-vos.",
        "id": "proprio-advento-iii-02-pt-01"
       }
      ],
@@ -2442,7 +2442,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Vossos ouvidos, pedimos, Senhor, inclinai às nossas preces: e as trevas da nossa mente, ilustrai com a graça da Vossa visita: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Vosso ouvido, Vos pedimos, Senhor, inclinai às nossas preces: e iluminai as trevas da nossa mente com a graça da Vossa visita: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus: por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-iii-04-pt-01"
       }
      ],
@@ -2468,7 +2468,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Fratres: Gaudéte in Dómino semper: íterum dico, gaudéte. Modéstia vestra nota sit ómnibus homínibus: Dóminus prope est. Nihil sollíciti sitis: sed in omni oratióne et obsecratióne, cum gratiárum actióne, petitiónes vestræ innotéscant apud Deum. Et pax Dei, quæ exsúperat omnem sensum, custódiat corda vestra et intellegéntias vestras, in Christo Jesu, Dómino nostro. ℟.Deo grátias.",
+       "texto": "Fratres: Gaudéte in Dómino semper: íterum dico, gaudéte. Modéstia vestra nota sit ómnibus homínibus: Dóminus prope est. Nihil sollíciti sitis: sed in omni oratióne, et obsecratióne, cum gratiárum actióne, petitiónes vestræ innotéscant apud Deum. Et pax Dei, quæ exsúperat omnem sensum, custódiat corda vestra, et intelligéntias vestras, in Christo Jesu Dómino nostro. ℟.Deo grátias.",
        "id": "proprio-advento-iii-07-la-02"
       }
      ],
@@ -2480,7 +2480,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Irmãos: Alegrai-vos no Senhor sempre: de novo digo, Alegrai-vos. Vossa modéstia seja conhecida por todos os homens: o Senhor está próximo. De nada vos inquieteis: mas, em toda oração e súplica, dando graças, apresentai os vossos pedidos diante de Deus. E a paz de Deus, que supera todo o entendimento, guarde os vossos corações e as vossas mentes, em Cristo Jesus, nosso Senhor. ℟.Graças a Deus.",
+       "texto": "Irmãos: Alegrai-vos no Senhor sempre: de novo digo, alegrai-vos. Vossa modéstia seja conhecida por todos os homens: o Senhor está próximo. De nada vos inquieteis: mas, em toda oração e súplica, dando graças, apresentai os vossos pedidos diante de Deus. E a paz de Deus, que supera todo o entendimento, guarde os vossos corações e as vossas mentes, em Cristo Jesus, nosso Senhor. ℟.Graças a Deus.",
        "id": "proprio-advento-iii-07-pt-02"
       }
      ],
@@ -2496,14 +2496,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Qui sedes, Dómine, super Chérubim, éxcita poténtiam tuam, et veni. ℣[i].[/i] Qui regis Israel, inténde: qui dedúcis, velut ovem, Joseph.",
+       "texto": "Qui sedes, Dómine, super Chérubim, éxcita poténtiam tuam, et veni. ℣[i].[/i] Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph.",
        "id": "proprio-advento-iii-09-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Vós, que sentais, Senhor, acima dos Querubins, suscitai o Vosso poder, e vinde. ℣[i].[/i] Que regeis Israel, atendei: Que conduzis, como uma ovelha, a José.",
+       "texto": "Vós, que estais sentado, Senhor, sobre os Querubins, suscitai o Vosso poder, e vinde. ℣[i].[/i] Vós, que regeis Israel, atendei: que conduzis, como uma ovelha, a José.",
        "id": "proprio-advento-iii-09-pt-01"
       }
      ],
@@ -2526,7 +2526,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Aleluia, aleluia. ℣[i].[/i] Suscitai, Senhor, o Vosso poder, e vinde, para que sejamos salvos. Aleluia.",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] Suscitai, Senhor, o Vosso poder, e vinde, para que nos salveis. Aleluia.",
        "id": "proprio-advento-iii-11-pt-01"
       }
      ],
@@ -2547,7 +2547,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "In illo témpore: Misérunt Judǽi ab Jerosólymis sacerdótes et levítas ad Joánnem, ut interrogárent eum: Tu quis es? Et conféssus est, et non negávit: et conféssus est: Quia non sum ego Christus. Et interrogavérunt eum: Quid ergo? Elías es tu? Et dixit: Non sum. Prophéta es tu? Et respondit: Non. Dixérunt ergo ei: Quis es, ut respónsum demus his, qui misérunt nos? Quid dicis de te ipso? Ait: Ego vox clamántis in desérto: Dirígite viam Dómini, sicut dixit Isaías Prophéta. Et qui missi fúerant, erant ex pharisǽis. Et interrogavérunt eum, et dixérunt ei: Quid ergo baptízas, si tu non es Christus, neque Elías, neque Prophéta? Respóndit eis Joánnes, dicens: Ego baptízo in aqua: médius autem vestrum stetit, quem vos nescítis. Ipse est, qui post me ventúrus est, qui ante me factus est: cujus ego non sum dignus ut solvam ejus corrígiam calceaménti. Hæc in Bethánia facta sunt trans Jordánem, ubi erat Joánnes baptízans. ℟.Laus tibi, Christe.",
+       "texto": "In illo témpore: Misérunt Judǽi ab Jerosólymis sacerdótes et levítas ad Joánnem, ut interrogárent eum: Tu quis es? Et conféssus est, et non negávit: et conféssus est: Quia non sum ego Christus. Et interrogavérunt eum: Quid ergo? Elías es tu? Et dixit: Non sum. Prophéta es tu? Et respóndit: Non. Dixérunt ergo ei: Quis es, ut respónsum demus his, qui misérunt nos? Quid dicis de te ipso? Ait: Ego vox clamántis in desérto: Dirígite viam Dómini, sicut dixit Isaías prophéta. Et qui missi fúerant, erant ex pharisǽis. Et interrogavérunt eum, et dixérunt ei: Quid ergo baptízas, si tu non es Christus, neque Elías, neque prophéta? Respóndit eis Joánnes, dicens: Ego baptízo in aqua: médius autem vestrum stetit, quem vos nescítis. Ipse est, qui post me ventúrus est, qui ante me factus est: cujus ego non sum dignus ut solvam ejus corrígiam calceaménti. Hæc in Bethánia facta sunt trans Jordánem, ubi erat Joánnes baptízans. ℟.Laus tibi, Christe.",
        "id": "proprio-advento-iii-13-la-02"
       }
      ],
@@ -2559,7 +2559,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Naquele tempo: Os judeus enviaram de Jerusalém, sacerdotes e levitas a João, para lhe perguntar: «Quem és tu?». Ele confessou, e não negou: e confessou: «Eu não sou o Cristo». E perguntaram lhe: «Então, quem és? És tu Elias?». Ele respondeu: «Não sou». «És tu o Profeta?». Ele repetiu: «Não». Disseram-lhe então: «Quem és, pois, para respondermos aos que nos enviaram? O que dizes de ti mesmo?». E respondeu-lhes: «Eu sou a voz do que clama no deserto: Preparai o caminho do Senhor, como disse o profeta Isaias». E os que foram enviados pertenciam aos fariseus. E o interrogaram, e perguntaram-lhe: «Por que então batizas tu, se não és o Cristo, nem Elias, nem o Profeta?». Respondeu-lhes João, dizendo: «Eu batizo com água: no meio de vós, porém, está Um que vós não conheceis. Este é, O que virá depois de mim, que existia antes de mim: e de Quem eu não sou digno de desatar a correia das sandálias». Isto se deu em Betânia, além do Jordão, onde João batizava. ℟.Louvor a Vós, Cristo.",
+       "texto": "Naquele tempo: Os judeus enviaram de Jerusalém sacerdotes e levitas a João, para lhe perguntar: «Quem és tu?». Ele confessou, e não negou: e confessou: «Eu não sou o Cristo». E perguntaram-lhe: «Então, quem és? És tu Elias?». Ele respondeu: «Não sou». «És tu o Profeta?». Ele respondeu: «Não». Disseram-lhe então: «Quem és, para respondermos aos que nos enviaram? O que dizes de ti mesmo?». E respondeu-lhes: «Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías». E os que foram enviados pertenciam aos fariseus. E interrogaram-no, e disseram-lhe: «Por que então batizas tu, se não és o Cristo, nem Elias, nem o Profeta?». Respondeu-lhes João, dizendo: «Eu batizo com água: no meio de vós, porém, está Um que vós não conheceis. Este é Aquele que virá depois de mim, que existia antes de mim: de Quem eu não sou digno de desatar a correia das sandálias». Isto se deu em Betânia, além do Jordão, onde João batizava. ℟.Louvor a Vós, Cristo.",
        "id": "proprio-advento-iii-13-pt-02"
       }
      ],
@@ -2582,7 +2582,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Abençoastes, Senhor, a Vossa terra: e libertastes do cativeiro a Jacó: remistes a iniquidade do Vosso povo.",
+       "texto": "Abençoastes, Senhor, a Vossa terra: libertastes do cativeiro a Jacó: remistes a iniquidade do Vosso povo.",
        "id": "proprio-advento-iii-15-pt-01"
       }
      ],
@@ -2605,7 +2605,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Nós Vos pedimos, Senhor, que a vítima da nossa devoção Vos seja continuamente imolada: a fim de que ela realize o que foi instituído por este sagrado mistério, e opere admiravelmente em nós a Vossa salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "texto": "A vítima da nossa devoção, Vos pedimos, Senhor, seja-Vos continuamente imolada: a fim de que ela realize o que foi instituído neste sagrado mistério, e opere admiravelmente em nós a Vossa salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
        "id": "proprio-advento-iii-17-pt-01"
       }
      ],
@@ -2626,14 +2626,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non céssant clamáre quotídie, una voce dicéntes:",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre quotídie, una voce dicéntes:",
        "id": "proprio-advento-iii-20-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós sempre, e em toda a parte Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que com o Vosso unigênito Filho, e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. O que de Vossa glória, por Vossa revelação cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença de separação reconhecemos. Para que, na confissão da verdadeira e sempiterna Deidade, nas pessoas, a propriedade; na essência, a unidade; e na majestade seja adorada a igualdade. A Ela louvam os Anjos e os Arcanjos, os Querubins e também os Serafins: que não cessam de cantar cada dia, dizendo a uma voz:",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que, com o Vosso unigênito Filho e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois o que de Vossa glória, por Vossa revelação, cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença nem separação, reconhecemos. De modo que, na confissão da verdadeira e sempiterna Deidade, seja adorada nas pessoas a propriedade, na essência a unidade e na majestade a igualdade. A Qual louvam os Anjos e os Arcanjos, e também os Querubins e os Serafins: que não cessam de clamar cada dia, dizendo a uma só voz:",
        "id": "proprio-advento-iii-20-pt-01"
       }
      ],
@@ -2649,14 +2649,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Dícite: pusillánimes, confortámini et nolíte timére: ecce Deus noster véniet et salvábit nos.",
+       "texto": "Dícite: pusillánimes confortámini, et nolíte timére: ecce Deus noster véniet, et salvábit nos.",
        "id": "proprio-advento-iii-22-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Dizei: desanimados, confortai-vos e não temais: eis que o nosso Deus virá e salvar-nos-á.",
+       "texto": "Dizei: desanimados, confortai-vos, e não temais: eis que o nosso Deus virá, e salvar-nos-á.",
        "id": "proprio-advento-iii-22-pt-01"
       }
      ],
@@ -2679,7 +2679,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Imploramos, Senhor, a Vossa clemência: a fim de que este subsídio divino, expurgados dos vícios, prepare-nos para as festas futuras. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Imploramos, Senhor, a Vossa clemência: a fim de que estes auxílios divinos, purificando-nos dos vícios, nos preparem para as festas vindouras. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-iii-24-pt-01"
       }
      ],
@@ -2687,7 +2687,7 @@
     },
     {
      "tipo": "rubrica",
-     "texto": "Após a Pós-Comunhão, fazem-se a Orações segundo o tempo: 2ª de Nossa Senhora (Grátiam tuam) e 3ª Contra os perseguidores da Igreja (Quǽsumus, Dómine) ou Pelo Papa (Hæc nos). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
+     "texto": "Após a Pós-Comunhão, fazem-se as Orações segundo o tempo: 2ª de Nossa Senhora (Grátiam tuam) e 3ª Contra os perseguidores da Igreja (Quǽsumus, Dómine) ou Pelo Papa (Hæc nos). Estas Orações omitem-se na comemoração de um Duples ou de uma Oitava.",
      "id": "proprio-advento-iii-25"
     }
    ]
@@ -2706,7 +2706,7 @@
    "imagem": "/folhetos/proprio-advento-iv-819000c9.webp",
    "largura": 1000,
    "altura": 558,
-   "arquivo": "https://drive.google.com/file/d/18d3yEazODhbeHSCrYj4VWp4YHJY_oKzK/view",
+   "arquivo": "https://drive.google.com/file/d/1T1fg4UA3SlRlQshNOFkP9ddpmTJ-OeuT/view",
    "blocos": [
     {
      "tipo": "subtitulo",
@@ -2718,14 +2718,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Roráte, cæli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem. [i]Ps. 18,2.[/i] Cæli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Roráte.",
+       "texto": "Roráte cæli désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem. [i]Ps. 18,2.[/i] Cæli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Roráte.",
        "id": "proprio-advento-iv-02-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Enviai o orvalho, ó céus, lá do alto, e as nuvens chovam o Justo: abra-se a terra, e germine o Salvador. [i]Sl. 18,2.[/i] Os céus narram a glória de Deus: e as obras de Suas mãos são anunciadas pelo firmamento. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, agora, e sempre, e por todos os séculos dos séculos. Amém. Enviai o orvalho.",
+       "texto": "Derramai, ó céus, o orvalho lá do alto, e as nuvens chovam o Justo: abra-se a terra, e germine o Salvador. [i]Sl. 18,2.[/i] Os céus narram a glória de Deus: e as obras de Suas mãos são anunciadas pelo firmamento. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Derramai.",
        "id": "proprio-advento-iv-02-pt-01"
       }
      ],
@@ -2748,7 +2748,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Suscitai, pedimos, Senhor, Vosso poder, e vinde: e com grande virtude socorrei-nos; para que, pelo auxílio da Vossa graça, o que nossos pecados atrasam, a indulgência da Vossa propiciação acelere: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus: por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Suscitai, Vos pedimos, Senhor, Vosso poder, e vinde: e com grande virtude socorrei-nos; para que, pelo auxílio da Vossa graça, a indulgência da Vossa propiciação acelere o que nossos pecados retardam: Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus: por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-iv-04-pt-01"
       }
      ],
@@ -2774,7 +2774,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Fratres: Sic nos exístimet homo ut minístros Christi, et dispensatóres mysteriórum Dei. Hic jam quǽritur inter dispensatóres, ut fidélis quis inveniátur. Mihi autem pro mínimo est, ut a vobis júdicer, aut ab humano die: sed neque meípsum júdico. Nihil enim mihi cónscius sum: sed non in hoc justificátus sum: qui autem júdicat me, Dóminus est. Itaque nolíte ante tempus judicáre, quoadúsque véniat Dóminus: qui et illuminábit abscóndita tenebrárum, et manifestábit consília córdium: et tunc laus erit unicuíque a Deo. ℟.Deo grátias.",
+       "texto": "Fratres: Sic nos exístimet homo ut minístros Christi, et dispensatóres mysteriórum Dei. Hic jam quǽritur inter dispensatóres, ut fidélis quis inveniátur. Mihi autem pro mínimo est, ut a vobis júdicer, aut ab humáno die: sed neque meípsum júdico. Nihil enim mihi cónscius sum: sed non in hoc justificátus sum: qui autem júdicat me, Dóminus est. Itaque nolíte ante tempus judicáre, quoadúsque véniat Dóminus: qui et illuminábit abscóndita tenebrárum, et manifestábit consília córdium: et tunc laus erit unicuíque a Deo. ℟.Deo grátias.",
        "id": "proprio-advento-iv-07-la-02"
       }
      ],
@@ -2786,7 +2786,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "Irmãos: Assim nos considerem os homens, como a ministros de Cristo, e administradores dos mistérios de Deus. Ora, exige-se entre os administradores que cada um seja encontrado fiel. A mim, porém, pouco importa, ser julgado por vós, ou por um tribunal humano: mas nem eu mesmo me julgo. Nada me acusa minha consciência: mas nem por isso estou justificado: quem me julga, porém, é o Senhor. Portanto, não julgueis antes do tempo, até que venha o Senhor: o qual iluminará o que está oculto nas trevas, e manifestará as intenções dos corações: e então cada um terá de Deus louvor devido. ℟.Graças a Deus.",
+       "texto": "Irmãos: Assim nos considerem os homens, como ministros de Cristo e administradores dos mistérios de Deus. Ora, exige-se entre os administradores que cada um seja encontrado fiel. A mim, porém, pouco importa ser julgado por vós ou por um tribunal humano: mas nem eu mesmo me julgo. Pois de nada me acusa minha consciência: mas nem por isso estou justificado: quem me julga, porém, é o Senhor. Portanto, não julgueis antes do tempo, até que venha o Senhor: o qual iluminará o que está oculto nas trevas, e manifestará as intenções dos corações: e então cada um terá de Deus o devido louvor. ℟.Graças a Deus.",
        "id": "proprio-advento-iv-07-pt-02"
       }
      ],
@@ -2809,7 +2809,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "O Senhor está perto de todos que O invocam: de todos que O invocam em verdade. ℣[i].[/i] Os louvores do Senhor minha boca proclamará: e toda criatura bendiga o Seu santo nome.",
+       "texto": "O Senhor está perto de todos os que O invocam: de todos os que O invocam em verdade. ℣[i].[/i] O louvor do Senhor minha boca proclamará: e toda criatura bendiga o Seu santo nome.",
        "id": "proprio-advento-iv-09-pt-01"
       }
      ],
@@ -2832,7 +2832,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Aleluia, aleluia. ℣[i].[/i] Vinde, Senhor, e não tardeis; remiti os crimes do Vosso povo Israel. Aleluia.",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] Vinde, Senhor, e não tardeis: remiti os crimes do Vosso povo Israel. Aleluia.",
        "id": "proprio-advento-iv-11-pt-01"
       }
      ],
@@ -2848,12 +2848,12 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Sequéntia sancti Evangélii secundum Lucam.",
+       "texto": "Sequéntia sancti Evangélii secúndum Lucam.",
        "id": "proprio-advento-iv-13-la-01"
       },
       {
        "tipo": "paragrafo",
-       "texto": "Anno quintodécimo impérii Tibérii Cǽsaris, procuránte Póntio Piláto Judǽam, tetrárcha autem Galilǽæ Heróde, Philíppo autem fratre ejus tetrárcha Iturǽæ et Trachonítidis regiónis, et Lysánia Abilínæ tetrárcha, sub princípibus sacerdótum Anna et Cáipha: factum est verbum Dómini super Joánnem, Zacharíæ fílium, in desérto. Et venit in omnem regiónem Jordánis, prǽdicans baptísmum pœniténtiæ in remissiónem peccatórum, sicut scriptum est in libro sermónum Isaíæ Prophétæ: Vox clamántis in desérto: Paráte viam Dómini: rectas fácite sémitas ejus: omnis vallis implébitur: et omnis mons et collis humiliábitur: et erunt prava in dirécta, et áspera in vias planas: et vidébit omnis caro salutáre Dei. ℟.Laus tibi, Christe.",
+       "texto": "Anno quintodécimo impérii Tibérii Cǽsaris, procuránte Póntio Piláto Judǽam, tetrárcha autem Galilǽæ Heróde, Philíppo autem fratre ejus tetrárcha Iturǽæ, et Trachonítidis regiónis, et Lysánia Abilínæ tetrárcha, sub princípibus sacerdótum Anna et Cáipha: factum est verbum Dómini super Joánnem, Zacharíæ fílium, in desérto. Et venit in omnem regiónem Jordánis, prǽdicans baptísmum pœniténtiæ in remissiónem peccatórum, sicut scriptum est in libro sermónum Isaíæ prophétæ: Vox clamántis in desérto: Paráte viam Dómini: rectas fácite sémitas ejus: omnis vallis implébitur: et omnis mons, et collis humiliábitur: et erunt prava in dirécta, et áspera in vias planas: et vidébit omnis caro salutáre Dei. ℟.Laus tibi, Christe.",
        "id": "proprio-advento-iv-13-la-02"
       }
      ],
@@ -2865,7 +2865,7 @@
       },
       {
        "tipo": "paragrafo",
-       "texto": "No décimo quinto ano do império de Tibério César, governando Pôncio Pilatos a Judeia, sendo Herodes o tetrarca da Galileia, seu irmão Felipe, o tetrarca da Itureia e da província de Traconites, e Lisânias o tetrarca da Abilínia, sendo Anás e Caifás, príncipes dos sacerdotes: veio a palavra do Senhor sobre João, filho de Zacarias, no deserto. E ele veio por toda a região do Jordão, pregando o batismo da penitência para a remissão dos pecados, como está escrito no livro das palavras do Profeta Isaias: Voz do que clama no deserto: Preparai o caminho do Senhor: endireitai as suas veredas: todo vale será preenchido: e todo mon-te e colina serão rebaixados: o que é torto ficará reto e os caminhos ásperos serão aplainados: e toda a criatura verá a salvação de Deus. ℟.Louvor a Vós, Cristo.",
+       "texto": "No décimo quinto ano do império de Tibério César, governando Pôncio Pilatos a Judeia, sendo Herodes tetrarca da Galileia, seu irmão Filipe tetrarca da Itureia e da província de Traconites, e Lisânias tetrarca da Abilínia, sendo Anás e Caifás príncipes dos sacerdotes: veio a palavra do Senhor sobre João, filho de Zacarias, no deserto. E ele foi por toda a região do Jordão, pregando o batismo da penitência para a remissão dos pecados, como está escrito no livro das palavras do profeta Isaías: Voz do que clama no deserto: Preparai o caminho do Senhor: endireitai as Suas veredas: todo vale será preenchido: e todo monte e toda colina serão rebaixados: o que é torto ficará reto e os caminhos ásperos serão aplanados: e toda a criatura verá a salvação de Deus. ℟.Louvor a Vós, Cristo.",
        "id": "proprio-advento-iv-13-pt-02"
       }
      ],
@@ -2904,14 +2904,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Sacrifíciis præséntibus, quǽsumus, Dómine, placátus inténde: ut et devotióni nostræ profíciant et salúti. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "texto": "Sacrifíciis præséntibus, quǽsumus, Dómine, placátus inténde: ut et devotióni nostræ profíciant, et salúti. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
        "id": "proprio-advento-iv-17-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Aos presentes sacrifícios, pedimos, Senhor, aplacado atendei: para que sejam proveitosos à nossa devoção e salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "texto": "Aos presentes sacrifícios, Vos pedimos, Senhor, aplacado atendei: para que sejam proveitosos à nossa devoção e salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
        "id": "proprio-advento-iv-17-pt-01"
       }
      ],
@@ -2932,14 +2932,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non céssant clamáre quotídie, una voce dicéntes:",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo, et Spíritu Sancto, unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto, sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre quotídie, una voce dicéntes:",
        "id": "proprio-advento-iv-20-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós sempre, e em toda a parte Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que com o Vosso unigênito Filho, e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. O que de Vossa glória, por Vossa revelação cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença de separação reconhecemos. Para que, na confissão da verdadeira e sempiterna Deidade, nas pessoas, a propriedade; na essência, a unidade; e na majestade seja adorada a igualdade. A Ela louvam os Anjos e os Arcanjos, os Querubins e também os Serafins: que não cessam de cantar cada dia, dizendo a uma voz:",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Que, com o Vosso unigênito Filho e o Espírito Santo, sois um só Deus, sois um só Senhor: não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois o que de Vossa glória, por Vossa revelação, cremos, isto mesmo do Vosso Filho, isto mesmo do Espírito Santo, sem diferença nem separação, reconhecemos. De modo que, na confissão da verdadeira e sempiterna Deidade, seja adorada nas pessoas a propriedade, na essência a unidade e na majestade a igualdade. A Qual louvam os Anjos e os Arcanjos, e também os Querubins e os Serafins: que não cessam de clamar cada dia, dizendo a uma só voz:",
        "id": "proprio-advento-iv-20-pt-01"
       }
      ],
@@ -2962,7 +2962,7 @@
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Eis que uma Virgem conceberá, e dará à luz um filho: e seu nome será Emanuel.",
+       "texto": "Eis que uma Virgem conceberá e dará à luz um Filho: e Seu nome será chamado Emanuel.",
        "id": "proprio-advento-iv-22-pt-01"
       }
      ],
@@ -2978,14 +2978,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Sumptis munéribus, quǽsumus, Dómine: ut, cum frequentatióne mystérii, crescat nostræ salútis efféctus. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "texto": "Sumptis munéribus, quǽsumus, Dómine: ut cum frequentatióne mystérii, crescat nostræ salútis efféctus. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
        "id": "proprio-advento-iv-24-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Recebidas as dádivas, pedimos, Senhor: que, com a frequência deste mistério, cresça o efeito da nossa salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "texto": "Recebidas as dádivas, Vos pedimos, Senhor: que, com a frequência deste mistério, cresça o efeito da nossa salvação. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-advento-iv-24-pt-01"
       }
      ],
@@ -3002,20 +3002,22 @@
    "id": "proprio-vigilia-do-natal",
    "chapeu": "Próprio da Missa",
    "titulo": "Vigília do Natal do Senhor",
-   "resumo": "O próprio da Missa de 24 de dezembro, em latim e em português. Privilegiada de 1ª classe, roxo.",
+   "resumo": "O próprio da Missa de 24 de dezembro, em latim e em português. Privilegiada de 1ª classe, duples, roxo.",
    "categoria": "proprio",
    "cabecalho": {
-    "nome": "Vigília do Natal do Senhor",
-    "grau": "Privilegiada de 1ª classe – roxo"
+    "data": "24 de Dezembro",
+    "nome": "Vigília da Natividade do Senhor",
+    "grau": "Privilegiada de 1ª classe, duples – roxo",
+    "estacao": "Estação em Santa Maria Maior"
    },
-   "imagem": "/folhetos/proprio-vigilia-do-natal-fb47257a.webp",
-   "largura": 839,
-   "altura": 498,
-   "arquivo": "https://drive.google.com/file/d/1erpfMkC2Ev2xra0bceRyzr8r91_hUWPB/view",
+   "imagem": "/folhetos/proprio-vigilia-do-natal-cab691b9.webp",
+   "largura": 1000,
+   "altura": 610,
+   "arquivo": "https://drive.google.com/file/d/1y8xPQn21JgS_2yOUgeqGLmo4qKdyQrJL/view",
    "blocos": [
     {
      "tipo": "subtitulo",
-     "texto": "Intróito (Ex XVI,6-7)",
+     "texto": "Intróito (Ex 16,6-7)",
      "id": "proprio-vigilia-do-natal-01"
     },
     {
@@ -3023,14 +3025,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam eius. [i]Ps. XXIII, 1.[/i] Dómini est terra, et plenitúdo eius: orbis terrárum, et univérsi, qui hábitant in eo. ℣. Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+       "texto": "Hódie sciétis, quia véniet Dóminus, et salvábit nos: et mane vidébitis glóriam ejus. [i]Ps. 23,1.[/i] Dómini est terra, et plenitúdo ejus: orbis terrárum, et univérsi, qui hábitant in eo. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Hódie sciétis.",
        "id": "proprio-vigilia-do-natal-02-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Hoje sabereis que o Senhor virá e salvar-nos-á; e pela manhã vereis a sua glória. [i]Sl.[/i] Do Senhor é a terra e tudo que a enche: o orbe da terra e tudo quanto nele habita. ℣. Glória ao Pai e ao Filho e ao Espírito Santo. Assim como era no princípio agora e sempre e por todos os séculos dos séculos. Amém.",
+       "texto": "Hoje sabereis que virá o Senhor e salvar-nos-á: e pela manhã vereis a Sua glória. [i]Sl. 23,1.[/i] Do Senhor é a terra e sua plenitude: o orbe terrestre e todos os que nele habitam. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Hoje sabereis.",
        "id": "proprio-vigilia-do-natal-02-pt-01"
       }
      ],
@@ -3046,14 +3048,14 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Deus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas: præsta; ut Unigénitum tuum, quem Redemptórem læti suscípimus, veniéntem quoque Júdicem secúri videámus, Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+       "texto": "Deus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas: præsta; ut Unigénitum tuum, quem Redemptórem læti suscípimus, veniéntem quoque júdicem secúri videámus, Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
        "id": "proprio-vigilia-do-natal-04-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Deus, que nos alegrais anualmente com a expectativa da nossa redenção, fazei que recebendo alegremente vosso Unigênito, como Redentor, vejamo-lo, confiantes, vir como Juiz, nosso Senhor Jeusus Cristo, vosso Filho. Que, Deus, conVosco vive e reina na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amém.",
+       "texto": "Deus, que nos alegrais com a expectativa anual da nossa redenção: concedei; que, recebendo alegremente Vosso Unigênito como Redentor, O vejamos, confiantes, vir também como Juiz, nosso Senhor Jesus Cristo, Vosso Filho: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
        "id": "proprio-vigilia-do-natal-04-pt-01"
       }
      ],
@@ -3061,7 +3063,7 @@
     },
     {
      "tipo": "subtitulo",
-     "texto": "Epístola (Rm I,1-6)",
+     "texto": "Epístola (Rm 1,1-6)",
      "id": "proprio-vigilia-do-natal-05"
     },
     {
@@ -3069,22 +3071,32 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Lectio Epístolæ beati Pauli Apostoli ad Romános. Paulus, servus Jesu Christi, vocátus Apóstolus, segregátus in Evangélium Dei, quod ante promíserat per Prophétas suos in Scriptúris sanctis de Fílio suo, qui factus est ei ex sémine David secúndum carnem: qui prædestinátus est Fílius Dei in virtúte secúndum spíritum sanctificatiónis ex resurrectióne mortuórum Jesu Christi, Dómini nostri: per quem accépimus grátiam, et apostolátum ad obœdiéndum fídei in ómnibus géntibus pro nómine ejus, in quibus estis et vos vocáti Jesu Christi, Dómini nostri. ℟.Deo grátias.",
+       "texto": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános.",
        "id": "proprio-vigilia-do-natal-06-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Paulus, servus Jesu Christi, vocátus Apóstolus, segregátus in Evangélium Dei, quod ante promíserat per prophétas suos in Scriptúris sanctis de Fílio suo, qui factus est ei ex sémine David secúndum carnem: qui prædestinátus est Fílius Dei in virtúte secúndum spíritum sanctificatiónis ex resurrectióne mortuórum Jesu Christi Dómini nostri: per quem accépimus grátiam, et apostolátum ad obediéndum fídei in ómnibus géntibus pro nómine ejus, in quibus estis et vos vocáti Jesu Christi Dómini nostri. ℟.Deo grátias.",
+       "id": "proprio-vigilia-do-natal-06-la-02"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Leitura da Epístola de São Paulo Apóstolo aos Romanos. Paulo, servo de Jesus Cristo, chamado Apóstolo, escolhido para anunciar o Evangelho de Deus, que Ele havia antes prometido por seus Profetas, nas santas Escrituras, acerca de seu Filho. Este nasceu da linhagem de Davi, segundo a carne, predestinado Filho de Deus, com poder, segundo o [seu] espirito de santificação por sua ressurreição dentre os mortos, Jesus Cristo, nosso Senhor. Por Ele recebemos a graça e o apostolado, para trazer em seu nome à obediência da fé todos os gentios; entre eles, sois também vós chamados por Jesus Cristo, nosso Senhor.",
+       "texto": "Leitura da Epístola de São Paulo Apóstolo aos Romanos.",
        "id": "proprio-vigilia-do-natal-06-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Paulo, servo de Jesus Cristo, chamado Apóstolo, escolhido para [anunciar] o Evangelho de Deus, o qual Ele antes havia prometido pelos Seus profetas nas sagradas Escrituras acerca de Seu Filho, que nasceu para Ele da descendência de Davi segundo a carne: o Qual foi predestinado Filho de Deus, com poder, segundo o espírito de santificação pela [Sua] ressurreição dentre os mortos, Jesus Cristo, Senhor nosso: por Quem recebemos a graça e o apostolado para a obediência da fé entre todas as nações por [amor do] Seu nome, entre as quais estais também vós, chamados [a pertencer] a Jesus Cristo, nosso Senhor. ℟.Graças a Deus.",
+       "id": "proprio-vigilia-do-natal-06-pt-02"
       }
      ],
      "id": "proprio-vigilia-do-natal-06"
     },
     {
      "tipo": "subtitulo",
-     "texto": "Gradual (Ex XVI,6 e 7)",
+     "texto": "Gradual (Ex 16,6-7)",
      "id": "proprio-vigilia-do-natal-07"
     },
     {
@@ -3092,143 +3104,125 @@
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam ejus. ℣. [i]Ps. LXXIX, 2-3.[/i] Qui regis Israel, inténde: qui dedúcis, velut ovem, Joseph: qui sedes super Chérubim, appáre coram Ephraim, Bénjamin, et Manásse.",
+       "texto": "Hódie sciétis, quia véniet Dóminus, et salvábit nos: et mane vidébitis glóriam ejus. ℣[i]. Ps. 79,2-3.[/i] Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph: qui sedes super Chérubim, appáre coram Ephraïm, Bénjamin, et Manásse.",
        "id": "proprio-vigilia-do-natal-08-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Hoje sabereis que o Senhor virá e salvar-nos-á; e pela manhã vereis a sua glória. Vós que regeis Israel, atendei: que conduzis, como uma ovelha, a José: que sentais acima dos Querubins, manifestai-Vos diante de Efraim, Benjamim e Manassés.",
+       "texto": "Hoje sabereis que virá o Senhor e salvar-nos-á: e pela manhã vereis a Sua glória. ℣[i]. Sl. 79,2- 3.[/i] Vós, que regeis Israel, atendei: que conduzis, como uma ovelha, a José: Vós, que estais sentado sobre os Querubins, manifestai-Vos diante de Efraim, Benjamim e Manassés.",
        "id": "proprio-vigilia-do-natal-08-pt-01"
       }
      ],
      "id": "proprio-vigilia-do-natal-08"
     },
     {
-     "tipo": "rubrica",
-     "texto": "Se cair em domingo, diz-se o verso abaixo. Do contrário omite-se.",
+     "tipo": "subtitulo",
+     "texto": "Evangelho (Mt 1,18-21)",
      "id": "proprio-vigilia-do-natal-09"
     },
     {
-     "tipo": "subtitulo",
-     "texto": "Aleluia",
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+       "id": "proprio-vigilia-do-natal-10-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Cum esset desponsáta mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu Sancto. Joseph autem vir ejus, cum esset justus, et nollet eam tradúcere, vóluit occúlte dimíttere eam. Hæc autem eo cogitánte, ecce Angelus Dómini appáruit in somnis ei, dicens: Joseph fili David, noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est, de Spíritu Sancto est. Páriet autem fílium, et vocábis nomen ejus Jesum: ipse enim salvum fáciet pópulum suum a peccátis eórum. ℟.Laus tibi, Christe.",
+       "id": "proprio-vigilia-do-natal-10-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequência do Santo Evangelho segundo Mateus.",
+       "id": "proprio-vigilia-do-natal-10-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Estando desposada Maria, mãe de Jesus, com José, antes que coabitassem, achou-se trazendo no seio [um Filho] por obra do Espírito Santo. José, porém, seu esposo, como era [um homem] justo e não queria difamá-la, resolveu deixá-la em segredo. Enquanto, porém, ele pensava nestas coisas, eis que um Anjo do Senhor lhe apareceu em sonhos, dizendo: «José, filho de Davi, não temas receber Maria como tua esposa: pois o que nela foi gerado vem do Espírito Santo. Ela dará à luz um Filho, e dar-Lhe-ás o nome de Jesus: pois Ele mesmo salvará o Seu povo dos seus pecados». ℟.Louvor a Vós, Cristo.",
+       "id": "proprio-vigilia-do-natal-10-pt-02"
+      }
+     ],
      "id": "proprio-vigilia-do-natal-10"
     },
     {
-     "tipo": "bilingue",
-     "latim": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Allelúia, allelúia. ℣. Crástina die delébitur iníquitas terræ: et regnábit super nos Salvátor mundi. Allelúia.",
-       "id": "proprio-vigilia-do-natal-11-la-01"
-      }
-     ],
-     "portugues": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Aleluia, aleluia. No dia de amanhã será apagada a iniquidade da terra e reinará sobre nós o Salvador do mundo. Aleluia.",
-       "id": "proprio-vigilia-do-natal-11-pt-01"
-      }
-     ],
+     "tipo": "subtitulo",
+     "texto": "Ofertório (Sl 23,7)",
      "id": "proprio-vigilia-do-natal-11"
     },
     {
-     "tipo": "subtitulo",
-     "texto": "Evangelho (Mt I,18-21)",
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Tóllite portas, príncipes, vestras: et elevámini portæ æternáles, et introíbit Rex glóriæ.",
+       "id": "proprio-vigilia-do-natal-12-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Levantai, ó príncipes, as vossas portas: e elevai-vos, ó portas eternas, e entrará o Rei da glória.",
+       "id": "proprio-vigilia-do-natal-12-pt-01"
+      }
+     ],
      "id": "proprio-vigilia-do-natal-12"
-    },
-    {
-     "tipo": "bilingue",
-     "latim": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Sequéntia sancti Evangélii secúndum Matthǽum. Cum esset desponsáta Mater Jesu Maria Joseph, ántequam convenírent, inventa est in útero habens de Spiritu Sancto. Joseph autem, vir eius, cum esset justus et nollet eam tradúcere, vóluit occúlte dimíttere eam. Hæc autem eo cogitánte, ecce, Angelus Dómini appáruit in somnis ei, dicens: Joseph, fili David, noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est, de Spíritu Sancto est. Páriet autem fílium, et vocábis nomen ejus Jesum: ipse enim salvum fáciet pópulum suum a peccátis eórum. ℟.Laus tibi, Christe.",
-       "id": "proprio-vigilia-do-natal-13-la-01"
-      }
-     ],
-     "portugues": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Seqüência do Santo Evangelho segundo Mateus: Estando já desposada Maria, Mãe de Jesus, com José, antes que habitassem juntos, achou-se ter esta concebido por obra do Espírito Santo. Então José, seu esposo, como era um homem justo e não a queria difamar, resolveu deixa-la secretamente. Enquanto, porém, intentava fazer isso, eis que um Anjo do Senhor apareceu-lhe em sonhos, dizendo: «José, filho de Davi, não temas receber Maria como tua esposa, porque O que nela esta concebido foi formado pelo Espírito Santo. E ela dará à luz um filho, ao qual tu darás o nome de Jesus, porque Ele salvará o seu povo de seus pecados».",
-       "id": "proprio-vigilia-do-natal-13-pt-01"
-      }
-     ],
-     "id": "proprio-vigilia-do-natal-13"
-    },
-    {
-     "tipo": "subtitulo",
-     "texto": "Ofertório (Sl XXIII,7)",
-     "id": "proprio-vigilia-do-natal-14"
-    },
-    {
-     "tipo": "bilingue",
-     "latim": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Tóllite portas, principes, vestras: et elevámini, portæ æternáles, et introíbit Rex glóriæ.",
-       "id": "proprio-vigilia-do-natal-15-la-01"
-      }
-     ],
-     "portugues": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Levantai, príncipes, vossas portas, elevai-vos, portas eternas e entrará o Rei da glória.",
-       "id": "proprio-vigilia-do-natal-15-pt-01"
-      }
-     ],
-     "id": "proprio-vigilia-do-natal-15"
     },
     {
      "tipo": "subtitulo",
      "texto": "Secreta",
+     "id": "proprio-vigilia-do-natal-13"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Da nobis, quǽsumus, omnípotens Deus: ut, sicut adoránda Fílii tui natalítia prævenímus, sic ejus múnera capiámus sempitérna gaudéntes: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-vigilia-do-natal-14-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Dai-nos, Vos pedimos, Deus onipotente: que, assim como nos preparamos para o adorável nascimento do Vosso Filho, do mesmo modo alcancemos, alegres, Suas dádivas eternas: Que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-vigilia-do-natal-14-pt-01"
+      }
+     ],
+     "id": "proprio-vigilia-do-natal-14"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Prefácio",
+     "id": "proprio-vigilia-do-natal-15"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli, cælorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces, ut admítti júbeas, deprecámur, súpplici confessióne dicéntes:",
+       "id": "proprio-vigilia-do-natal-16-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: por Cristo, Senhor nosso. Por Quem louvam os Anjos a Vossa majestade, adoram-na as Dominações, tremem as Potestades. Os céus, e as Virtudes dos céus, e os bem-aventurados Serafins, em comum exultação, concelebram-na. Com eles, rogamos que mandeis admitir também as nossas vozes, em súplice confissão, dizendo:",
+       "id": "proprio-vigilia-do-natal-16-pt-01"
+      }
+     ],
      "id": "proprio-vigilia-do-natal-16"
     },
     {
-     "tipo": "bilingue",
-     "latim": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Da nobis, quǽsumus, omnípotens Deus: ut, sicut adoránda Fílii tui natalítia prævenímus, sic ejus múnera capiámus sempitérna gaudéntes: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
-       "id": "proprio-vigilia-do-natal-17-la-01"
-      }
-     ],
-     "portugues": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Dai-nos, pedimos, Deus onipotente, que como preparamos o adorável natalício do vosso Filho, assim alcancemos, alegres, suas dádivas sempiternas. Que, Deus, conVosco vive e reina na unidade do Espírito Santo, por todos os séculos dos séculos ℟. Amém.",
-       "id": "proprio-vigilia-do-natal-17-pt-01"
-      }
-     ],
+     "tipo": "subtitulo",
+     "texto": "Comunhão (Is 40,5)",
      "id": "proprio-vigilia-do-natal-17"
-    },
-    {
-     "tipo": "subtitulo",
-     "texto": "Prefácio (galicano)",
-     "id": "proprio-vigilia-do-natal-18"
-    },
-    {
-     "tipo": "bilingue",
-     "latim": [
-      {
-       "tipo": "paragrafo",
-       "texto": "Vere dignum et justum est, ǽquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus, per Christum Dóminum nostrum; quem, pérdito hominum géneri, Salvatórem miséricors et fidélis promisísti, cujus véritas instrúeret ínscios, sánctitas justificáret ímpios, virtus adjuváret infírmos. Dum ergo prope est ut véniat quem missúrus es, et dies affúlget liberatiónis nostræ, in hac promissiónum tuárum fide piis gáudiis exultámus. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
-       "id": "proprio-vigilia-do-natal-19-la-01"
-      }
-     ],
-     "portugues": [
-      {
-       "tipo": "paragrafo",
-       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós sempre e em toda a parte Vos rendamos graças, Senhor Santo, Pai onipotente, Deus eterno, por Cristo nosso Senhor; Quem, ao gênero humano perdido, misericordiosa e fielmente, prometestes como Salvador, para sua verdade instruir os néscios; sua santidade justificar os ímpios; sua força ajudar os fracos. Enquanto, pois, que está prestes a vir Quem havíeis de enviar e já desponta o dia de nossa libertação, na fé dessas vossas promessas, exultamos em pia alegria. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações e com toda a milícia do exército celeste, cantamos o hino de vossa glória, sem fim dizendo:",
-       "id": "proprio-vigilia-do-natal-19-pt-01"
-      }
-     ],
-     "id": "proprio-vigilia-do-natal-19"
-    },
-    {
-     "tipo": "subtitulo",
-     "texto": "Comunhão (Is XL,5)",
-     "id": "proprio-vigilia-do-natal-20"
     },
     {
      "tipo": "bilingue",
@@ -3236,40 +3230,716 @@
       {
        "tipo": "paragrafo",
        "texto": "Revelábitur glória Dómini: et vidébit omnis caro salutáre Dei nostri.",
-       "id": "proprio-vigilia-do-natal-21-la-01"
+       "id": "proprio-vigilia-do-natal-18-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Revelar-se-á a glória do Senhor e toda carne verá a salvação de nosso Deus.",
-       "id": "proprio-vigilia-do-natal-21-pt-01"
+       "texto": "Revelar-se-á a glória do Senhor: e toda criatura verá a salvação de nosso Deus.",
+       "id": "proprio-vigilia-do-natal-18-pt-01"
       }
      ],
-     "id": "proprio-vigilia-do-natal-21"
+     "id": "proprio-vigilia-do-natal-18"
     },
     {
      "tipo": "subtitulo",
      "texto": "Pós-Comunhão",
-     "id": "proprio-vigilia-do-natal-22"
+     "id": "proprio-vigilia-do-natal-19"
     },
     {
      "tipo": "bilingue",
      "latim": [
       {
        "tipo": "paragrafo",
-       "texto": "Da nobis, quǽsumus, Dómine: unigéniti Fílii tui recensíta nativitáte respiráre; cuius cœlésti mystério páscimur et potámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
-       "id": "proprio-vigilia-do-natal-23-la-01"
+       "texto": "Da nobis, quǽsumus, Dómine: unigéniti Fílii tui recensíta nativitáte respiráre; cujus cælésti mystério páscimur et potámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-vigilia-do-natal-20-la-01"
       }
      ],
      "portugues": [
       {
        "tipo": "paragrafo",
-       "texto": "Dai-nos, pedimos, Senhor, que nossos pensamentos respirem a natividade de vosso Filho unigênito, cujo celeste mistério nos alimenta e sacia. Pelo mesmo nosso Senhor Jesus Cristo, vosso Filho, Deus, que conVosco vive e reina na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amém.",
-       "id": "proprio-vigilia-do-natal-23-pt-01"
+       "texto": "Dai-nos, Vos pedimos, Senhor: que, ao celebrarmos o nascimento do Vosso Filho unigênito, sejamos consolados; por cujo celeste mistério somos alimentados e saciados. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-vigilia-do-natal-20-pt-01"
       }
      ],
-     "id": "proprio-vigilia-do-natal-23"
+     "id": "proprio-vigilia-do-natal-20"
+    }
+   ]
+  },
+  {
+   "id": "proprio-natal-missa-do-dia",
+   "chapeu": "Próprio da Missa",
+   "titulo": "Natividade de Nosso Senhor Jesus Cristo (Missa do dia)",
+   "resumo": "O próprio da Missa do dia de Natal, 25 de dezembro, em latim e em português. Duples de 1ª classe com Oitava privilegiada de 3ª ordem, branco.",
+   "categoria": "proprio",
+   "cabecalho": {
+    "data": "25 de Dezembro",
+    "nome": "Natividade de Nosso Senhor Jesus Cristo",
+    "grau": "Duples de 1ª classe com Oitava privilegiada de 3ª ordem – branco",
+    "estacao": "Estação em Santa Maria Maior"
+   },
+   "imagem": "/folhetos/proprio-natal-missa-do-dia-9047a281.webp",
+   "largura": 1000,
+   "altura": 368,
+   "arquivo": "https://drive.google.com/file/d/1m7Wh84ZbPlJ20K30cxQSnEkLKATVIApv/view",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Intróito (Is 9,6)",
+     "id": "proprio-natal-missa-do-dia-01"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus, magni consílii Angelus. [i]Ps. 97,1.[/i] Cantáte Dómino cánticum novum, quia mirabília fecit. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Puer natus.",
+       "id": "proprio-natal-missa-do-dia-02-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Um Menino nasceu para nós, e um Filho nos foi dado: cujo império [repousa] sobre Seus ombros: e Seu nome será chamado Anjo do grande conselho. [i]Sl. 97,1.[/i] Cantai ao Senhor um cântico novo, pois Ele fez maravilhas. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Um Menino.",
+       "id": "proprio-natal-missa-do-dia-02-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-02"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "id": "proprio-natal-missa-do-dia-03"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-natal-missa-do-dia-04-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que a nova Natividade do Vosso Unigênito pela carne nos liberte; a nós, que a antiga servidão aprisiona sob o jugo do pecado. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-natal-missa-do-dia-04-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-04"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Epístola (Hb 1,1-12)",
+     "id": "proprio-natal-missa-do-dia-05"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos.",
+       "id": "proprio-natal-missa-do-dia-06-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Multifáriam, multísque modis olim Deus loquens pátribus in prophétis: novíssime diébus istis locútus est nobis in Fílio, quem constítuit herédem universórum, per quem fecit et sǽcula: qui cum sit splendor glóriæ, et figúra substántiæ ejus, portánsque ómnia verbo virtútis suæ, purgatiónem peccatórum fáciens, sedet ad déxteram majestátis in excélsis: tanto mélior Angelis efféctus, quanto differéntius præ illis nomen hereditávit. Cui enim dixit aliquándo Angelórum: Fílius meus es tu, ego hódie génui te? Et rursum: Ego ero illi in patrem, et ipse erit mihi in fílium? Et cum íterum introdúcit primogénitum in orbem terræ, dicit: Et adórent eum omnes Angeli Dei. Et ad Angelos quidem dicit: Qui facit Angelos suos spíritus, et minístros suos flammam ignis. Ad Fílium autem: Thronus tuus, Deus, in sǽculum sǽculi: virga æquitátis, virga regni tui. Dilexísti justítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo exsultatiónis præ particípibus tuis. Et: Tu in princípio, Dómine, terram fundásti: et ópera mánuum tuárum sunt cæli. Ipsi períbunt, tu autem permanébis; et omnes ut vestiméntum veteráscent: et velut amíctum mutábis eos, et mutabúntur: tu autem idem ipse es, et anni tui non defícient. ℟.Deo grátias.",
+       "id": "proprio-natal-missa-do-dia-06-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Leitura da Epístola de São Paulo Apóstolo aos Hebreus.",
+       "id": "proprio-natal-missa-do-dia-06-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Muitas vezes e de vários modos, outrora Deus falou aos [nossos] pais pelos profetas: nestes últimos dias falou-nos pelo [Seu] Filho, a Quem constituiu herdeiro de todas as coisas, por [meio de] Quem fez também o universo: Ele, que é o esplendor da [Sua] glória, e a expressa imagem de Sua substância, sustentando todas as coisas com a Sua poderosa palavra, tendo feito a purificação dos [nossos] pecados, está sentado à direita da majestade nas alturas: feito tanto superior aos Anjos, quanto mais distinto é o nome que herdou em comparação a eles. Com efeito, a qual dos Anjos [Deus] já disse alguma vez: «Tu és o Meu Filho, Eu hoje Te gerei?» e outra vez: «Eu Lhe serei por Pai, e Ele Me será por Filho?». E novamente introduzindo o Primogênito no mundo, diz: «E adorem-nO todos os Anjos de Deus». E quanto aos Anjos diz: «[Aquele] que faz dos Seus Anjos espíritos, e dos Seus ministros, chama de fogo». Ao Filho, porém, diz: «O Teu trono, ó Deus, subsistirá pelos séculos dos séculos: cetro de justiça é o cetro do Teu reino. Amaste a justiça e odiaste a iniquidade: por isso, Deus, o Teu Deus, Te ungiu com o óleo da alegria, acima dos Teus companheiros». E ainda: «Tu, Senhor, no princípio fundaste a terra: e os céus são obra de Tuas mãos. Estes perecerão, mas Tu permanecerás; e todos envelhecerão como uma roupa: e como um manto Tu os mudarás, e serão transformados: Tu, porém, és sempre o mesmo, e os Teus anos não terão fim». ℟.Graças a Deus.",
+       "id": "proprio-natal-missa-do-dia-06-pt-02"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-06"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Gradual (Sl 97,3 e 2)",
+     "id": "proprio-natal-missa-do-dia-07"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vidérunt omnes fines terræ salutáre Dei nostri: jubiláte Deo omnis terra. ℣[i].[/i] Notum fecit Dóminus salutáre suum: ante conspéctum géntium revelávit justítiam suam.",
+       "id": "proprio-natal-missa-do-dia-08-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Viram todos os confins da terra a salvação do nosso Deus: aclamai a Deus, ó terra inteira. ℣[i].[/i] Manifestou o Senhor a Sua salvação: diante dos olhos das nações revelou Sua justiça.",
+       "id": "proprio-natal-missa-do-dia-08-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-08"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Aleluia",
+     "id": "proprio-natal-missa-do-dia-09"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Allelúja, allelúja. ℣[i].[/i] Dies sanctificátus illúxit nobis: veníte gentes, et adoráte Dóminum: quia hódie descéndit lux magna super terram. Allelúja.",
+       "id": "proprio-natal-missa-do-dia-10-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] Um dia santificado brilhou sobre nós: vinde, nações, e adorai ao Senhor: pois hoje desceu uma grande luz sobre a terra. Aleluia.",
+       "id": "proprio-natal-missa-do-dia-10-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-10"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Evangelho (Jo 1,1-14)",
+     "id": "proprio-natal-missa-do-dia-11"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Inítium sancti Evangélii secúndum Joánnem.",
+       "id": "proprio-natal-missa-do-dia-12-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est: in ipso vita erat, et vita erat lux hóminum: et lux in ténebris lucet, et ténebræ eam non comprehendérunt. Fuit homo missus a Deo, cui nomen erat Joánnes. Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum. Non erat ille lux, sed ut testimónium perhibéret de lúmine. Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit. In própria venit, et sui eum non recepérunt. Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his, qui credunt in nómine ejus: qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt. ([i]Hic genuflectitur[/i]) Et Verbum caro factum est, et habitávit in nobis: et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis. ℟.Laus tibi, Christe.",
+       "id": "proprio-natal-missa-do-dia-12-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Início do Santo Evangelho segundo João.",
+       "id": "proprio-natal-missa-do-dia-12-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio junto de Deus. Tudo foi feito por meio dEle: e sem Ele nada do que foi feito se fez: nEle estava a vida, e a vida era a luz dos homens: e a luz brilha nas trevas, e as trevas não a compreenderam. Houve um homem enviado por Deus, cujo nome era João. Este veio como testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dele. Não era ele a luz, mas veio para dar testemunho da luz. Era a luz verdadeira, que ilumina todo homem que vem a este mundo. Ele estava no mundo, e o mundo foi feito por Ele, e o mundo não O conheceu. Veio para o que era Seu, e os Seus não O receberam. Mas a todos aqueles que O receberam, deu-lhes o poder de se tornarem filhos de Deus, aos que creem no Seu nome: os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas sim de Deus. ([i]Aqui todos genufletem[/i]) E o Verbo Se fez carne, e habitou entre nós: e vimos Sua glória, glória como do Unigênito do Pai, cheio de graça e de verdade. ℟.Louvor a Vós, Cristo.",
+       "id": "proprio-natal-missa-do-dia-12-pt-02"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-12"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Ofertório (Sl 88,12 e 15)",
+     "id": "proprio-natal-missa-do-dia-13"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Tui sunt cæli, et tua est terra: orbem terrárum, et plenitúdinem ejus tu fundásti: justítia et judícium præparátio sedis tuæ.",
+       "id": "proprio-natal-missa-do-dia-14-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vossos são os céus e Vossa é a terra: Vós fundastes o orbe terrestre e sua plenitude: a justiça e o juízo são o fundamento do Vosso tro-no.",
+       "id": "proprio-natal-missa-do-dia-14-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-14"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Secreta",
+     "id": "proprio-natal-missa-do-dia-15"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Obláta, Dómine, múnera, nova Unigéniti tui Nativitáte sanctífica: nosque a peccatórum nostrórum máculis emúnda. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-natal-missa-do-dia-16-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Santificai, Senhor, pela nova Natividade do Vosso Unigênito, as oferendas apresentadas: e purificai-nos das manchas dos nossos pecados. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-natal-missa-do-dia-16-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-16"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Prefácio",
+     "id": "proprio-natal-missa-do-dia-17"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium, nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cæléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+       "id": "proprio-natal-missa-do-dia-18-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Porque, pelo mistério do Verbo Encarnado, aos olhos da nossa men-te resplandeceu nova luz da Vossa claridade: a fim de que, conhecendo visivelmente a Deus, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações, e com toda a milícia do exército celeste, cantamos o hino da Vossa glória, dizendo sem fim:",
+       "id": "proprio-natal-missa-do-dia-18-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-18"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Comunhão (Sl 97,3)",
+     "id": "proprio-natal-missa-do-dia-19"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vidérunt omnes fines terræ salutáre Dei nostri.",
+       "id": "proprio-natal-missa-do-dia-20-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Viram todos os confins da terra a salvação do nosso Deus.",
+       "id": "proprio-natal-missa-do-dia-20-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-20"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Pós-Comunhão",
+     "id": "proprio-natal-missa-do-dia-21"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Præsta, quǽsumus, omnípotens Deus: ut natus hódie Salvátor mundi, sicut divínæ nobis generatiónis est auctor; ita et immortalitátis sit ipse largítor: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-natal-missa-do-dia-22-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que o Salvador do mundo, nascido hoje, assim como é o autor da nossa geração divina; seja também Ele mesmo o doador da imortalidade: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-natal-missa-do-dia-22-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-22"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Último Evangelho (Mt 2,1-12)",
+     "id": "proprio-natal-missa-do-dia-23"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequéntia sancti Evangélii secúndum Matthǽum. Cum natus esset Jesus in Béthlehem Juda in diébus Heródis regis, ecce Magi ab Oriénte venérunt Jerosólymam, dicéntes: Ubi est qui natus est rex Judæórum? Vídimus enim stellam ejus in Oriénte, et vénimus adoráre eum. Áudiens autem Heródes rex, turbátus est, et omnis Jerosólyma cum illo. Et cóngregans omnes príncipes sacerdótum, et scribas pópuli, sciscitabátur ab eis, ubi Christus nascerétur. At illi dixérunt ei: In Béthlehem Judæ: sic enim scriptum est per Prophétam: Et tu Béthlehem terra Juda, nequáquam mínima es in princípibus Juda: ex te enim éxiet dux, qui regat pópulum meum Israël. Tunc Heródes, clam vocátis Magis, diligénter dídicit ab eis tempus stellæ, quæ appáruit eis: et mittens illos in Béthlehem, dixit: Ite, et interrogáte diligénter de púero: et cum invenéritis, renuntiáte mihi, ut et ego véniens adórem eum. Qui cum audíssent regem, abiérunt. Et ecce stella, quam víderant in Oriénte, antecedébat eos, usque dum véniens, staret supra, ubi erat puer. Vidéntes autem stellam, gavísi sunt gáudio magno valde. Et intrántes domum, invenérunt púerum cum María matre ejus, ([i]Hic genuflectitur[/i]) et procidéntes adoravérunt eum. Et apértis thesáuris suis, obtulérunt ei múnera, aurum, thus, et myrrham. Et respónso accépto in somnis, ne redírent ad Heródem, per áliam viam revérsi sunt in regiónem suam. ℟.Deo grátias.",
+       "id": "proprio-natal-missa-do-dia-24-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequência do Santo Evangelho segundo Mateus. Tendo Jesus nascido em Belém de Judá, nos dias do rei Herodes, eis que do Oriente vieram Magos a Jerusalém, dizendo: «Onde está Aquele que nasceu rei dos Judeus? Porque vimos a Sua estrela no Oriente e viemos adorá-Lo». Ouvindo isto, porém, o rei Herodes perturbou-se, e toda Jerusalém com ele. E reunindo todos os príncipes dos sacerdotes e os escribas do povo, indagava deles onde o Cristo haveria de nascer. E eles disseram-lhe: «Em Belém de Judá: pois assim está escrito pelo Profeta: E tu, Belém, terra de Judá, de modo algum és a menor entre as principais cidades de Judá: porque de ti sairá o guia que há de governar o Meu povo de Israel». Então Herodes, tendo chamado secretamente os Magos, informou-se cuidadosamente com eles do tempo em que lhes aparecera a estrela: e, enviando-os a Belém, disse: «Ide e perguntai cuidadosamente pelo Menino: e quando O tiverdes encontrado, avisai-me, para que também eu vá adorá-Lo». Tendo eles ouvido o rei, partiram. E eis que a estrela, que tinham visto no Oriente, ia adiante deles, até que, chegando, parou sobre o lugar em que estava o Menino. Vendo, então, a estrela, exultaram com grandíssima alegria. E entrando na casa, acharam o Menino com Maria, Sua mãe ([i]Aqui todos ge- nufletem[/i]) e, prostrando-se, adoraram-nO. E abrindo os seus tesouros, ofereceram-Lhe presentes, ouro, incenso e mirra. E, sendo avisados em sonhos que não voltassem a Herodes, regressaram por outro caminho a sua terra. ℟.Graças a Deus.",
+       "id": "proprio-natal-missa-do-dia-24-pt-01"
+      }
+     ],
+     "id": "proprio-natal-missa-do-dia-24"
+    }
+   ]
+  },
+  {
+   "id": "proprio-sao-joao-evangelista",
+   "chapeu": "Próprio da Missa",
+   "titulo": "São João, Apóstolo e Evangelista",
+   "resumo": "O próprio da Missa de 27 de dezembro, em latim e em português. Duples de 2ª classe com Oitava simples, branco.",
+   "categoria": "proprio",
+   "cabecalho": {
+    "data": "27 de Dezembro",
+    "nome": "São João, Apóstolo e Evangelista",
+    "grau": "Duples de 2ª classe com Oitava simples – branco",
+    "estacao": "Estação em Santa Maria Maior"
+   },
+   "imagem": "/folhetos/proprio-sao-joao-evangelista-83b206ec.webp",
+   "largura": 1000,
+   "altura": 606,
+   "arquivo": "https://drive.google.com/file/d/1DqH02L4o8sJc-Kk931r-ciJb2fvH_NsF/view",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Intróito (Eclo 15,5)",
+     "id": "proprio-sao-joao-evangelista-01"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "In médio ecclésiæ apéruit os ejus: et implévit eum Dóminus spíritu sapiéntiæ, et intelléctus: stolam glóriæ índuit eum. [i]Ps. 91,2.[/i] Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. In médio.",
+       "id": "proprio-sao-joao-evangelista-02-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "No meio da Igreja abriu a sua boca: e o Senhor o encheu com o espírito de sabedoria e de entendimento: revestiu-o com uma túnica de glória. [i]Sl. 91,2.[/i] É bom louvar ao Senhor: e cantar salmos ao Vosso nome, ó Altíssimo. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. No meio.",
+       "id": "proprio-sao-joao-evangelista-02-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-02"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "id": "proprio-sao-joao-evangelista-03"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Ecclésiam tuam, Dómine, benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-sao-joao-evangelista-04-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vossa Igreja, Senhor, iluminai benignamente: para que, instruída pelas doutrinas de São João, Vosso Apóstolo e Evangelista, alcance os dons eternos. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-sao-joao-evangelista-04-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-04"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-sao-joao-evangelista-05"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-sao-joao-evangelista-06-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que a nova Natividade do Vosso Unigênito pela carne nos liberte; a nós, que a antiga servidão aprisiona sob o jugo do pecado. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-sao-joao-evangelista-06-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-06"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Epístola (Eclo 15,1-6)",
+     "id": "proprio-sao-joao-evangelista-07"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Léctio libri Sapiéntiæ.",
+       "id": "proprio-sao-joao-evangelista-08-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Qui timet Deum, fáciet bona: et qui cóntinens est justítiæ, apprehéndet illam, et obviábit illi quasi mater honorificáta. Cibábit illum pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potábit illum: et firmábitur in illo, et non flectétur: et continébit illum, et non confundétur: et exaltábit illum apud próximos suos, et in médio ecclésiæ apériet os ejus, et adimplébit illum spíritu sapiéntiæ et intelléctus, et stola glóriæ véstiet illum. Jucunditátem et exsultatiónem thesaurizábit super illum, et nómine ætérno hereditábit illum, Dóminus Deus noster. ℟.Deo grátias.",
+       "id": "proprio-sao-joao-evangelista-08-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Leitura do livro da Sabedoria.",
+       "id": "proprio-sao-joao-evangelista-08-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Quem teme a Deus fará o bem: e quem guarda a justiça alcançará a sabedoria, e ela virá ao seu encontro como uma mãe honrada. Ela o alimentará com o pão da vida e da inteligência, e lhe dará de beber da água da sabedoria salvífica: e ela se firmará nele, e ele não será abalado: e ela o sustentará, e ele não será confundido: e ela o exaltará diante dos seus próximos, e no meio da Igreja abrirá a sua boca, e o encherá com o espírito de sabedoria e de entendimento, e o revestirá com uma túnica de glória. O Senhor, nosso Deus, cumulá-lo-á de um tesouro de alegria e de exultação, e o fará herdeiro de um nome eterno. ℟.Graças a Deus.",
+       "id": "proprio-sao-joao-evangelista-08-pt-02"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-08"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Gradual (Jo 21,23 e 19)",
+     "id": "proprio-sao-joao-evangelista-09"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Exiit sermo inter fratres, quod discípulus ille non móritur: et non dixit Jesus: Non móritur. ℣[i].[/i] Sed: Sic eum volo manére, donec véniam: tu me séquere.",
+       "id": "proprio-sao-joao-evangelista-10-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Espalhou-se entre os irmãos o rumor de que aquele discípulo não morreria: mas Jesus não disse: «Não morrerá». ℣[i].[/i] Mas sim: «Quero que assim ele permaneça, até que Eu venha: tu, segue-Me».",
+       "id": "proprio-sao-joao-evangelista-10-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-10"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Aleluia (Jo 21,24)",
+     "id": "proprio-sao-joao-evangelista-11"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Allelúja, allelúja. ℣[i].[/i] Hic est discípulus ille, qui testimónium pérhibet de his: et scimus, quia verum est testimónium ejus. Allelúja.",
+       "id": "proprio-sao-joao-evangelista-12-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] Este é aquele discípulo que dá testemunho destas coisas: e sabemos que o seu testemunho é verdadeiro. Aleluia.",
+       "id": "proprio-sao-joao-evangelista-12-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-12"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Evangelho (Jo 21,19-24)",
+     "id": "proprio-sao-joao-evangelista-13"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequéntia sancti Evangélii secúndum Joánnem.",
+       "id": "proprio-sao-joao-evangelista-14-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "In illo témpore: Dixit Jesus Petro: Séquere me. Convérsus Petrus vidit illum discípulum, quem diligébat Jesus, sequéntem, qui et recúbuit in cœna super pectus ejus, et dixit: Dómine, quis est qui tradet te? Hunc ergo cum vidísset Petrus, dixit Jesu: Dómine, hic autem quid? Dicit ei Jesus: Sic eum volo manére, donec véniam, quid ad te? tu me séquere. Exiit ergo sermo iste inter fratres, quia discípulus ille non móritur. Et non dixit ei Jesus: Non móritur; sed: Sic eum volo manére, donec véniam: quid ad te? Hic est discípulus ille, qui testimónium pérhibet de his, et scripsit hæc: et scimus, quia verum est testimónium ejus. ℟.Laus tibi, Christe.",
+       "id": "proprio-sao-joao-evangelista-14-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequência do Santo Evangelho segundo João.",
+       "id": "proprio-sao-joao-evangelista-14-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Naquele tempo: Disse Jesus a Pedro: «Segue-Me». Voltando-se, Pedro viu que aquele discípulo, a quem Jesus amava, o seguia, o qual também, durante a ceia, reclinara a cabeça sobre o Seu peito, e Lhe dissera: «Senhor, quem é que Vos trairá?». E Pedro, então, tendo-o visto, disse a Jesus: «Senhor, e quanto a este?». Disse-lhe Jesus: «[Se Eu] quero que assim ele permaneça, até que Eu venha, que te importa? Tu, segue-Me». Espalhou-se, portanto, entre os irmãos este rumor de que aquele discípulo não morreria. Mas Jesus não lhe disse: «Não morrerá»; mas sim: «[Se Eu] quero que assim ele permaneça, até que Eu venha: que te importa?». Este é aquele discípulo que dá testemunho destas coisas e as escreveu: e sabemos que o seu testemunho é verdadeiro. ℟.Louvor a Vós, Cristo.",
+       "id": "proprio-sao-joao-evangelista-14-pt-02"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-14"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Ofertório (Sl 91,13)",
+     "id": "proprio-sao-joao-evangelista-15"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Justus ut palma florébit: sicut cedrus, quæ in Líbano est, multiplicábitur.",
+       "id": "proprio-sao-joao-evangelista-16-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "O justo florescerá como a palmeira: como o cedro que está no Líbano, multiplicar-se-á.",
+       "id": "proprio-sao-joao-evangelista-16-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-16"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Secreta",
+     "id": "proprio-sao-joao-evangelista-17"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Súscipe, Dómine, múnera, quæ in ejus tibi solemnitáte deférimus, cujus nos confídimus patrocínio liberári. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-sao-joao-evangelista-18-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Recebei, Senhor, estas ofertas que Vos apresentamos na solenidade daquele por cujo patrocínio confiamos ser libertados. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-sao-joao-evangelista-18-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-18"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-sao-joao-evangelista-19"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Obláta, Dómine, múnera, nova Unigéniti tui Nativitáte sanctífica: nosque a peccatórum nostrórum máculis emúnda. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-sao-joao-evangelista-20-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Santificai, Senhor, pela nova Natividade do Vosso Unigênito, as oferendas apresentadas: e purificai-nos das manchas dos nossos pecados. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-sao-joao-evangelista-20-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-20"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Prefácio",
+     "id": "proprio-sao-joao-evangelista-21"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium, nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cæléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+       "id": "proprio-sao-joao-evangelista-22-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Porque, pelo mistério do Verbo Encarnado, aos olhos da nossa men-te resplandeceu nova luz da Vossa claridade: a fim de que, conhecendo visivelmente a Deus, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações, e com toda a milícia do exército celeste, cantamos o hino da Vossa glória, dizendo sem fim:",
+       "id": "proprio-sao-joao-evangelista-22-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-22"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Comunhão (Jo 21,23)",
+     "id": "proprio-sao-joao-evangelista-23"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Exiit sermo inter fratres, quod discípulus ille non móritur: et non dixit Jesus: Non móritur; sed: Sic eum volo manére, donec véniam.",
+       "id": "proprio-sao-joao-evangelista-24-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Espalhou-se entre os irmãos o rumor de que aquele discípulo não morreria: mas Jesus não disse: «Não morrerá»; mas sim: «Quero que assim ele permaneça, até que Eu venha».",
+       "id": "proprio-sao-joao-evangelista-24-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-24"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Pós-Comunhão",
+     "id": "proprio-sao-joao-evangelista-25"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Refécti cibo potúque cælésti, Deus noster, te súpplices deprecámur: ut, in cujus hæc commemoratióne percépimus, ejus muniámur et précibus. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-sao-joao-evangelista-26-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Nutridos com o alimento e a bebida celestiais, Deus nosso, suplicamos-Vos humildemen-te: que sejamos fortalecidos também pelas preces daquele em cuja comemoração os recebemos. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-sao-joao-evangelista-26-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-26"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-sao-joao-evangelista-27"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Præsta, quǽsumus, omnípotens Deus: ut natus hódie Salvátor mundi, sicut divínæ nobis generatiónis est auctor; ita et immortalitátis sit ipse largítor: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-sao-joao-evangelista-28-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que o Salvador do mundo, nascido hoje, assim como é o autor da nossa geração divina; seja também Ele mesmo o doador da imortalidade: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-sao-joao-evangelista-28-pt-01"
+      }
+     ],
+     "id": "proprio-sao-joao-evangelista-28"
     }
    ]
   }

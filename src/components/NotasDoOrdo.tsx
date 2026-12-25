@@ -1,5 +1,5 @@
 const SO_PENITENCIA =
-  /^(Dia de (jejum e )?abstinência|Hoje é dispensada a Abstinência de carne)$/i;
+  /^(?:[➢❖]\s*)?(Dia de (jejum e )?abstinência|Hoje é dispensada a Abstinência de carne)$/i;
 
 const ehMarcada = (p: string) => /^[➢❖]/.test(p);
 

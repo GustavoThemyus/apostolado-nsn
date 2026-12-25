@@ -119,8 +119,20 @@ def separarNoMeio(fs):
 
 ABRE_O_CORPO = re.compile(r"^Intróito\b")
 
+PALAVRA_LATINA = re.compile(r"\b(et|est|quia|qui|ejus|Dómin\w+)\b")
+
+
+def latimAEsquerda(pdf):
+    voto = 0
+    for linha in linhas(pdf):
+        for f in linha:
+            achadas = len(PALAVRA_LATINA.findall(f["texto"]))
+            voto += achadas if f["esq"] < MEIO else -achadas
+    return voto > 0
+
 
 def extrair(pdf):
+    latim_a_esquerda = latimAEsquerda(pdf)
     cabecalho = []
     blocos = []
     pt, la, rubrica = [], [], []
@@ -182,10 +194,11 @@ def extrair(pdf):
 
         if rubrica:
             fechar()
-        if esquerda:
-            pt.append(juntar(esquerda))
-        if direita:
-            la.append(juntar(direita))
+        do_portugues, do_latim = (direita, esquerda) if latim_a_esquerda else (esquerda, direita)
+        if do_portugues:
+            pt.append(juntar(do_portugues))
+        if do_latim:
+            la.append(juntar(do_latim))
 
     fechar()
     return {"cabecalho": cabecalho, "blocos": blocos}

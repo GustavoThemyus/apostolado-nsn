@@ -1094,7 +1094,8 @@
    "partes": [
     "Missa Justus ut palma; Glória; comemoração (nas Missas privadas) das Sete dores da Bem-aventurada Virgem Maria e da Sexta-feira depois do Domingo da Paixão; Gradual e Trato; Credo; Prefácio de São José (Et te in Festivitate); Ite Missa est; Último Evangelho da Féria",
     "➢ Missas permitidas: Nenhuma"
-   ]
+   ],
+   "penitencia": "dispensada"
   },
   "2027-03-20": {
    "nome": "Sábado depois do Domingo da Paixão",
@@ -2223,7 +2224,8 @@
     "➢ Hoje na bênção do Santíssimo Sacramento recita-se o ato de reparação ao Sagrado Coração: Dulcíssimo Jesus",
     "➢ Este ano suprime-se São Francisco Caracciolo Confessor",
     "➢ Missas permitidas: Nenhuma"
-   ]
+   ],
+   "penitencia": "dispensada"
   },
   "2027-06-05": {
    "nome": "Bem-aventurada Virgem Maria Rainha",
@@ -5266,6 +5268,12 @@
    "partes": [
     "Missa Ad te levavi; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
     "➢ Missas permitidas: Exequial, apenas"
+   ],
+   "anexos": [
+    {
+     "nome": "I Domingo do Advento",
+     "url": "https://drive.google.com/file/d/15bfsOOw-sVG0J-JOTe8nEd1FjSCnwd0z/view?usp=drivesdk"
+    }
    ]
   },
   "2027-11-29": {
@@ -5358,6 +5366,12 @@
    "partes": [
     "Missa Populus Sion; comemoração de São Sabas Abade e oração Deus, qui de beatæ Mariæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
     "➢ Missas permitidas: Exequial e votiva solene"
+   ],
+   "anexos": [
+    {
+     "nome": "II Domingo do Advento",
+     "url": "https://drive.google.com/file/d/16C55T9FHC94AgvI-u6TybKIUjnp_icS1/view?usp=drivesdk"
+    }
    ]
   },
   "2027-12-06": {
@@ -5608,6 +5622,12 @@
    "partes": [
     "Missa Rorate cæli; oração Deus, qui de beatæ Mariæ e Ecclesiæ; Gradual e Aleluia; Credo; Prefácio da Santíssima Trindade; Benedicamus Domino; Último Evangelho do Prólogo de São João",
     "➢ Missas permitidas: Exequial e votiva solene"
+   ],
+   "anexos": [
+    {
+     "nome": "IV Domingo do Advento",
+     "url": "https://drive.google.com/file/d/1T1fg4UA3SlRlQshNOFkP9ddpmTJ-OeuT/view?usp=drivesdk"
+    }
    ]
   },
   "2027-12-20": {
@@ -5659,7 +5679,13 @@
     "➢ É permitido usar o órgão e ornar o altar com flores e relicários",
     "➢ Missas permitidas: Exequial, apenas"
    ],
-   "penitencia": "abstinencia"
+   "penitencia": "abstinencia",
+   "anexos": [
+    {
+     "nome": "Vigília da Natividade do Senhor - Dia de semana",
+     "url": "https://drive.google.com/file/d/1y8xPQn21JgS_2yOUgeqGLmo4qKdyQrJL/view?usp=drivesdk"
+    }
+   ]
   },
   "2027-12-25": {
    "nome": "Natividade de Nosso Senhor Jesus Cristo",
@@ -5701,6 +5727,12 @@
       "➢ Missas permitidas: Nenhuma"
      ]
     }
+   ],
+   "anexos": [
+    {
+     "nome": "Natividade de Nosso Senhor Jesus Cristo - Missa do dia",
+     "url": "https://drive.google.com/file/d/1m7Wh84ZbPlJ20K30cxQSnEkLKATVIApv/view?usp=drivesdk"
+    }
    ]
   },
   "2027-12-26": {
@@ -5720,6 +5752,12 @@
     "Missa In medio; Glória; comemoração da Oitava do Natal do Senhor; Gradual e Aleluia; Credo; Prefácio e Communicantes do Natal (por causa da Oitava); Ite Missa est; Último Evangelho do Prólogo de São João",
     "➢ Hoje, após o Último Evangelho, faz-se a bênção dos vinhos: o Celebrante retira o manípulo e realiza a bênção",
     "➢ Missas permitidas: Exequial e votiva solene"
+   ],
+   "anexos": [
+    {
+     "nome": "\"São João, Apóstolo e Evangelista.pdf\"",
+     "url": "https://drive.google.com/file/d/1DqH02L4o8sJc-Kk931r-ciJb2fvH_NsF/view?usp=drivesdk"
+    }
    ]
   },
   "2027-12-28": {

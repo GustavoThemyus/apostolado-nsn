@@ -88,8 +88,8 @@ def conferir_formato_novo(data, dia, titulo, corpo):
             problemas.append(f"{data}: não está no Ordo: {trecho[:50]!r}")
             continue
         sobra = sobra[:achado.start()] + " " + sobra[achado.end():]
-    sobra = re.sub(r"Dia santo de guarda|Dia de (jejum e )?abstinência|"
-                   r"Hoje é dispensada a Abstinência de carne", "", sobra, flags=re.I)
+    sobra = re.sub(r"[➢❖]?\s*(Dia santo de guarda|Dia de (jejum e )?abstinência|"
+                   r"Hoje é dispensada a Abstinência de carne)", "", sobra, flags=re.I)
     sobra = re.sub(r"(Rito|Grau): não tem\.?", "", sobra, flags=re.I)
     # o que sobra do nome repetido e da pontuação dos cabeçalhos
     sobra = re.sub(re.escape(juntar(dia["nome"])), "", sobra)

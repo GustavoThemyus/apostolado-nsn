@@ -27,7 +27,7 @@ PROPRIOS = [
     dict(
         id="proprio-advento-i",
         pdf="advento-1.pdf",
-        drive="1KfjXhKd9HzUDQpJai-4vj1mMaDwWuRlk",
+        drive="15bfsOOw-sVG0J-JOTe8nEd1FjSCnwd0z",
         no_ordo="106fV_2yxCCsJnGiM7Wz4KdjqOpNsAuAZ",
         titulo="I Domingo do Advento",
         cabecalho=dict(nome="I Domingo do Advento",
@@ -38,7 +38,7 @@ PROPRIOS = [
     dict(
         id="proprio-advento-ii",
         pdf="advento-2.pdf",
-        drive="1eUpQdrnq6v0vYE1NexX-mB4PKRHeWo3S",
+        drive="16C55T9FHC94AgvI-u6TybKIUjnp_icS1",
         no_ordo="1H9wbaf4Q6raUAfxsZkzs3Nx3_6DIXYPy",
         titulo="II Domingo do Advento",
         cabecalho=dict(nome="II Domingo do Advento",
@@ -74,18 +74,18 @@ PROPRIOS = [
     dict(
         id="proprio-advento-iii",
         pdf="advento-3.pdf",
-        drive="1oiuY10xqFt6kW-zcSH37qpXVQskTZYHJ",
+        drive="1IfIRO52nowVNHpn5JHlPIDlb7DUHX3Bt",
         no_ordo="1tFvqt723b1iCpNr-pleQuxNbwWKDSVmG",
         titulo="III Domingo do Advento",
         cabecalho=dict(nome="III Domingo do Advento",
-                       grau="Semiduples de 2ª classe – roxo",
+                       grau="Semiduples de 2ª classe – róseo",
                        estacao="Estação em São Pedro"),
-        resumo="O próprio da Missa, em latim e em português. Semiduples de 2ª classe, roxo.",
+        resumo="O próprio da Missa, em latim e em português. Semiduples de 2ª classe, róseo.",
     ),
     dict(
         id="proprio-advento-iv",
         pdf="advento-4.pdf",
-        drive="18d3yEazODhbeHSCrYj4VWp4YHJY_oKzK",
+        drive="1T1fg4UA3SlRlQshNOFkP9ddpmTJ-OeuT",
         no_ordo="1nsQzcNloI5dieoT1Sm_gDfXg1DOaHGIs",
         titulo="IV Domingo do Advento",
         cabecalho=dict(nome="IV Domingo do Advento",
@@ -96,25 +96,44 @@ PROPRIOS = [
     dict(
         id="proprio-vigilia-do-natal",
         pdf="vigilia-natal.pdf",
-        drive="1erpfMkC2Ev2xra0bceRyzr8r91_hUWPB",
+        drive="1y8xPQn21JgS_2yOUgeqGLmo4qKdyQrJL",
         titulo="Vigília do Natal do Senhor",
-        cabecalho=dict(nome="Vigília do Natal do Senhor",
-                       grau="Privilegiada de 1ª classe – roxo"),
+        cabecalho=dict(data="24 de Dezembro",
+                       nome="Vigília da Natividade do Senhor",
+                       grau="Privilegiada de 1ª classe, duples – roxo",
+                       estacao="Estação em Santa Maria Maior"),
         resumo="O próprio da Missa de 24 de dezembro, em latim e em português. "
-               "Privilegiada de 1ª classe, roxo.",
+               "Privilegiada de 1ª classe, duples, roxo.",
+    ),
+    dict(
+        id="proprio-natal-missa-do-dia",
+        pdf="natal-dia.pdf",
+        drive="1m7Wh84ZbPlJ20K30cxQSnEkLKATVIApv",
+        titulo="Natividade de Nosso Senhor Jesus Cristo (Missa do dia)",
+        cabecalho=dict(data="25 de Dezembro",
+                       nome="Natividade de Nosso Senhor Jesus Cristo",
+                       grau="Duples de 1ª classe com Oitava privilegiada de 3ª ordem – branco",
+                       estacao="Estação em Santa Maria Maior"),
+        resumo="O próprio da Missa do dia de Natal, 25 de dezembro, em latim e em português. "
+               "Duples de 1ª classe com Oitava privilegiada de 3ª ordem, branco.",
+    ),
+    dict(
+        id="proprio-sao-joao-evangelista",
+        pdf="sao-joao.pdf",
+        drive="1DqH02L4o8sJc-Kk931r-ciJb2fvH_NsF",
+        titulo="São João, Apóstolo e Evangelista",
+        cabecalho=dict(data="27 de Dezembro",
+                       nome="São João, Apóstolo e Evangelista",
+                       grau="Duples de 2ª classe com Oitava simples – branco",
+                       estacao="Estação em Santa Maria Maior"),
+        resumo="O próprio da Missa de 27 de dezembro, em latim e em português. "
+               "Duples de 2ª classe com Oitava simples, branco.",
     ),
 ]
 
-ERRATAS = [
-    ("Fílium tumm", "Fílium tuum", 9),
-    ("Fatres:", "Fratres:", 2),
-    ("discípu lis", "discípulis", 1),
-    ("(ls XL,5)", "(Is XL,5)", 1),
-]
+ERRATAS = []
 
-TINTAS = [
-    ("[i]N.[/i]", "[tinta][i]N.[/i][/tinta]", 24),
-]
+TINTAS = []
 
 
 def substituir(blocos, tabela):
@@ -139,7 +158,7 @@ def substituir(blocos, tabela):
 def corrigir(blocos):
     return substituir(blocos, ERRATAS)
 
-ABERTURA = re.compile(r"^((?:Leitura|Lectio|Léctio|Seq[uü]ência|Sequéntia)[^.:]*[.:])\s+(\S.*)$", re.S)
+ABERTURA = re.compile(r"^((?:Leitura|Lectio|Léctio|Seq[uü]ência|Sequéntia|Início|Inítium)[^.:]*[.:])\s+(\S.*)$", re.S)
 
 
 def partirAberturas(blocos):

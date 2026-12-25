@@ -91,7 +91,7 @@ def ler_penitencia(partes):
 
 SEPARADOR = re.compile(r"^[ \t]*(É possível também celebrar|Na Igreja universal):[ \t]*$", re.M)
 CAMPOS = {"Subtítulo": "subtitulo", "Grau": "grau", "Rito": "rito", "Cor": "cor"}
-SO_PENITENCIA = re.compile(r"^(Dia de (jejum e )?abstinência|Hoje é dispensada a Abstinência de carne)$", re.I)
+SO_PENITENCIA = re.compile(r"^(?:[➢❖]\s*)?(Dia de (jejum e )?abstinência|Hoje é dispensada a Abstinência de carne)$", re.I)
 
 
 NAO_TEM = re.compile(r"não tem\.?", re.I)
