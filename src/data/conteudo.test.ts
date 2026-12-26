@@ -21,6 +21,7 @@ import {
   SECOES,
   aberturaDoEvangelho,
   comEvangelhoDoDia,
+  comUltimoEvangelhoDoDia,
   pecasDoProprio,
   semAberturaDoEvangelho,
 } from "./ordinario";
@@ -565,6 +566,18 @@ conferir("enchiridion: as 33 concessões têm âncora",
 
     const outra = comEvangelhoDoDia([{ tipo: "paragrafo", texto: "nada" }], abertura!);
     conferir("sem a linha do Ordinário, nada é trocado", !outra.substituiu);
+
+    const natal = (folhetos as unknown as { folhetos: Folheto[] }).folhetos
+      .find((f) => f.id === "proprio-natal-missa-do-dia")!;
+    const conclusao = secoes.find((s) => s.id === "conclusao")!;
+    const comNatal = comUltimoEvangelhoDoDia(conclusao.blocos, natal);
+    const latimDe = (bs: Bloco[]) => bs.flatMap((b) => (b.tipo === "bilingue" ? b.latim : []))
+      .flatMap((p) => (p.tipo === "paragrafo" ? [p.texto] : [])).join(" ");
+    conferir("o Último Evangelho do próprio entra no lugar do Prólogo",
+      /secúndum Matthǽum/.test(latimDe(comNatal)) && /Cum natus esset Jesus/.test(latimDe(comNatal))
+        && !/In princípio erat Verbum/.test(latimDe(comNatal)) && !/secúndum Ioánnem/.test(latimDe(comNatal)));
+    conferir("sem Último Evangelho no próprio, a conclusão fica como está",
+      comUltimoEvangelhoDoDia(conclusao.blocos, advento) === conclusao.blocos);
   }
 
   const lugares: { nome: string; subtitulos: string[] }[] = [];

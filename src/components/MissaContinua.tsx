@@ -10,6 +10,7 @@ import {
   aberturaDoEvangelho,
   carregarSecoes,
   comEvangelhoDoDia,
+  comUltimoEvangelhoDoDia,
   semLausDoOrdinario,
   type TextoDaSecao,
 } from "../data/ordinario";
@@ -219,6 +220,7 @@ export function MissaContinua({
     if (!carregadas || !abertura) return { secoes: carregadas, mesclado: false };
     let mesclado = false;
     const secoes = carregadas.map((s) => {
+      if (s.id === "conclusao" && folheto) return { ...s, blocos: comUltimoEvangelhoDoDia(s.blocos, folheto) };
       if (s.id !== "catecumenos") return s;
       const r = comEvangelhoDoDia(s.blocos, abertura);
       mesclado = r.substituiu;

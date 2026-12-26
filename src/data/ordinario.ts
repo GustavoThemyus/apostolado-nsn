@@ -141,3 +141,46 @@ export function comEvangelhoDoDia(
   });
   return { blocos: novos, substituiu };
 }
+
+const ABERTURA_DO_PROLOGO_LATIM = /^Inítium sancti Evangélii secúndum Ioánnem\.?$/;
+const ABERTURA_DO_PROLOGO_PT = /^Início do Santo Evangelho segundo João\.?$/;
+const TEXTO_DO_PROLOGO_LATIM = /^In princípio erat Verbum/;
+
+export function comUltimoEvangelhoDoDia(blocos: Bloco[], folheto: Folheto): Bloco[] {
+  const par = primeiroBilingue(pecasDoProprio(folheto, ["Último Evangelho"])[0]?.blocos ?? []);
+  const latim = par?.latim[0]?.tipo === "paragrafo" ? FORMULA.exec(par.latim[0].texto) : null;
+  const pt = par?.portugues[0]?.tipo === "paragrafo" ? FORMULA.exec(par.portugues[0].texto) : null;
+  if (!par || !latim?.[2] || !pt?.[2]) return blocos;
+
+  const texto = (ps: Bloco[]): string => (ps[0]?.tipo === "paragrafo" ? ps[0].texto : "");
+  const aberturaDoPrologo = blocos.findIndex(
+    (b) => b.tipo === "bilingue" && b.latim.some((p) => p.tipo === "paragrafo" && ABERTURA_DO_PROLOGO_LATIM.test(p.texto)),
+  );
+  const prologo = blocos.findIndex(
+    (b, i) => i > aberturaDoPrologo && b.tipo === "bilingue" && TEXTO_DO_PROLOGO_LATIM.test(texto(b.latim)),
+  );
+  if (aberturaDoPrologo < 0 || prologo < 0) return blocos;
+
+  const troca = (ps: Bloco[], achar: RegExp, por: string): Bloco[] =>
+    ps.map((p) => (p.tipo === "paragrafo" && achar.test(p.texto) ? { ...p, texto: por } : p));
+  const doDia: Bloco = {
+    ...par,
+    latim: [{ tipo: "paragrafo", texto: latim[2] }, ...par.latim.slice(1)],
+    portugues: [{ tipo: "paragrafo", texto: pt[2] }, ...par.portugues.slice(1)],
+    voz: "alta",
+  };
+
+  const saida: Bloco[] = [];
+  blocos.forEach((b, i) => {
+    if (i === aberturaDoPrologo && b.tipo === "bilingue") {
+      saida.push({
+        ...b,
+        latim: troca(b.latim, ABERTURA_DO_PROLOGO_LATIM, latim[1]),
+        portugues: troca(b.portugues, ABERTURA_DO_PROLOGO_PT, pt[1].replace(/:$/, ".")),
+      });
+    } else if (i === prologo) saida.push(doDia);
+    else if (i > aberturaDoPrologo && i < prologo) return;
+    else saida.push(b);
+  });
+  return saida;
+}
