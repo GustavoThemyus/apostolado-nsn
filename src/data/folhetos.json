@@ -3942,6 +3942,657 @@
      "id": "proprio-sao-joao-evangelista-28"
     }
    ]
+  },
+  {
+   "id": "proprio-domingo-na-oitava-do-natal",
+   "chapeu": "Próprio da Missa",
+   "titulo": "Domingo dentro da Oitava da Natividade do Senhor",
+   "resumo": "O próprio da Missa, em latim e em português. Semiduples, branco.",
+   "categoria": "proprio",
+   "cabecalho": {
+    "nome": "Domingo dentro da Oitava da Natividade do Senhor",
+    "grau": "Semiduples – branco"
+   },
+   "imagem": "/folhetos/proprio-domingo-na-oitava-do-natal-39f2881e.webp",
+   "largura": 1000,
+   "altura": 600,
+   "arquivo": "https://drive.google.com/file/d/1x0KPylVpbUghGn9rPinm87FSd7RZPtW8/view",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Intróito (Sb 18,14-15)",
+     "id": "proprio-domingo-na-oitava-do-natal-01"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Dum médium siléntium tenérent ómnia, et nox in suo cursu médium iter habéret, omnípotens sermo tuus, Dómine, de cælis a regálibus sédibus venit. [i]Ps. 92,1.[/i] Dóminus regnávit, decórem indútus est: indútus est Dóminus fortitúdinem, et præcínxit se. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Dum médium siléntium.",
+       "id": "proprio-domingo-na-oitava-do-natal-02-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Enquanto um profundo silêncio envolvia todas as coisas, e a noite estava na metade de seu curso, a Vossa Palavra onipotente, Senhor, veio dos céus, do Vosso trono real. [i]Sl. 92,1.[/i] O Senhor reinou, revestiu-Se de esplendor: revestiu-Se o Senhor de fortaleza e cingiu-Se. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Enquanto um profundo silêncio.",
+       "id": "proprio-domingo-na-oitava-do-natal-02-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-02"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "id": "proprio-domingo-na-oitava-do-natal-03"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Omnípotens sempitérne Deus, dírige actus nostros in beneplácito tuo: ut in nómine dilécti Fílii tui mereámur bonis opéribus abundáre: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-domingo-na-oitava-do-natal-04-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Onipotente e sempiterno Deus, dirigi os nossos atos em Vosso beneplácito: para que, em nome do Vosso dileto Filho, mereçamos abundar em boas obras: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-domingo-na-oitava-do-natal-04-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-04"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-domingo-na-oitava-do-natal-05"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-domingo-na-oitava-do-natal-06-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que a nova Natividade do Vosso Unigênito pela carne nos liberte; a nós, que a antiga servidão aprisiona sob o jugo do pecado. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-domingo-na-oitava-do-natal-06-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-06"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Epístola (Gl 4,1-7)",
+     "id": "proprio-domingo-na-oitava-do-natal-07"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Léctio Epístolæ beáti Pauli Apóstoli ad Gálatas.",
+       "id": "proprio-domingo-na-oitava-do-natal-08-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Fratres: Quanto témpore heres párvulus est, nihil differt a servo, cum sit dóminus ómnium: sed sub tutóribus et actóribus est usque ad præfinítum tempus a patre: ita et nos cum essémus párvuli, sub eleméntis mundi erámus serviéntes. At ubi venit plenitúdo témporis, misit Deus Fílium suum, factum ex mulíere, factum sub lege, ut eos, qui sub lege erant, redímeret, ut adoptiónem filiórum reciperémus. Quóniam autem estis fílii, misit Deus Spíritum Fílii sui in corda vestra, clamántem: Abba, Pater. Itaque jam non est servus, sed fílius: quod si fílius, et heres per Deum. ℟.Deo grátias.",
+       "id": "proprio-domingo-na-oitava-do-natal-08-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Leitura da Epístola de São Paulo Apóstolo aos Gálatas.",
+       "id": "proprio-domingo-na-oitava-do-natal-08-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Irmãos: Enquanto o herdeiro é menor [de idade], em nada difere de um servo, ainda que seja senhor de tudo: mas está sujeito a tutores e curadores até o tempo determinado pelo pai: assim também nós, quando éramos menores, estávamos sujeitos aos elementos do mundo. Mas quando veio a plenitude dos tempos, enviou Deus o Seu Filho, nascido de mulher, nascido sob a lei, a fim de remir os que estavam debaixo da lei, para que recebêssemos a adoção de filhos. E, porque sois filhos, enviou Deus aos vossos corações o Espírito de Seu Filho, que clama: «Abba, Pai». Portanto, já [nenhum de vós] é servo, mas filho: e se é filho, é também herdeiro por Deus. ℟.Graças a Deus.",
+       "id": "proprio-domingo-na-oitava-do-natal-08-pt-02"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-08"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Gradual (Sl 44,3 e 2)",
+     "id": "proprio-domingo-na-oitava-do-natal-09"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Speciósus forma præ fíliis hóminum: diffúsa est grátia in lábiis tuis. ℣[i].[/i] Eructávit cor meum verbum bonum, dico ego ópera mea Regi: lingua mea cálamus scribæ, velóciter scribéntis.",
+       "id": "proprio-domingo-na-oitava-do-natal-10-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Esplêndido em formosura sobre os filhos dos homens: derramou-se a graça em Vossos lábios. ℣[i].[/i] Transbordou meu coração em boa palavra, eu dedico minhas obras ao Rei: minha língua é como a pena de um escriba que escreve velozmente.",
+       "id": "proprio-domingo-na-oitava-do-natal-10-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-10"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Aleluia (Sl 92,1)",
+     "id": "proprio-domingo-na-oitava-do-natal-11"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Allelúja, allelúja. ℣[i].[/i] Dóminus regnávit, decórem índuit: índuit Dóminus fortitúdinem, et præcínxit se virtúte. Allelúja.",
+       "id": "proprio-domingo-na-oitava-do-natal-12-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] O Senhor reinou, revestiu-Se de esplendor: revestiu-Se o Senhor de fortaleza e cingiu-Se de poder. Aleluia.",
+       "id": "proprio-domingo-na-oitava-do-natal-12-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-12"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Evangelho (Lc 2,33-40)",
+     "id": "proprio-domingo-na-oitava-do-natal-13"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequéntia sancti Evangélii secúndum Lucam.",
+       "id": "proprio-domingo-na-oitava-do-natal-14-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "In illo témpore: Erat Joseph et María mater Jesu, mirántes super his quæ dicebántur de illo. Et benedíxit illis Símeon, et dixit ad Maríam matrem ejus: Ecce pósitus est hic in ruínam, et in resurrectiónem multórum in Israël: et in signum cui contradicétur: et tuam ipsíus ánimam pertransíbit gládius, ut reveléntur ex multis córdibus cogitatiónes. Et erat Anna prophetíssa, fília Phánuel, de tribu Aser: hæc procésserat in diébus multis, et víxerat cum viro suo annis septem a virginitáte sua. Et hæc vídua usque ad annos octogínta quátuor: quæ non discedébat de templo, jejúniis et obsecratiónibus sérviens nocte ac die. Et hæc, ipsa hora supervéniens, confitebátur Dómino, et loquebátur de illo ómnibus, qui exspectábant redemptiónem Israël. Et ut perfecérunt ómnia secúndum legem Dómini, revérsi sunt in Galilǽam in civitátem suam Názareth. Puer autem crescébat, et confortabátur, plenus sapiéntia: et grátia Dei erat in illo. ℟.Laus tibi, Christe.",
+       "id": "proprio-domingo-na-oitava-do-natal-14-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequência do Santo Evangelho segundo Lucas.",
+       "id": "proprio-domingo-na-oitava-do-natal-14-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Naquele tempo: Estavam José e Maria, mãe de Jesus, maravilhados com as coisas que se diziam dEle. E Simeão os abençoou, e disse a Maria, Sua mãe: «Eis que este [Menino] está destinado para ser ruína e ressurreição de muitos em Israel: e um sinal de contradição: e uma espada traspassará a tua própria alma, a fim de que se revelem os pensamentos de muitos corações». E estava ali Ana, profetisa, filha de Fanuel, da tribo de Aser: a qual já era muito idosa, e tinha vivido com o seu marido sete anos desde a sua virgindade. E, tendo ficado viúva, chegara aos oitenta e quatro anos: e não se afastava do templo, servindo [a Deus] com jejuns e orações noite e dia. E ela, chegando naquela mesma hora, louvava ao Senhor, e falava dEle a todos os que esperavam a redenção de Israel. E, depois que cumpriram todas as coisas segundo a lei do Senhor, voltaram para a Galileia, para a sua cidade de Nazaré. E o Menino crescia e Se fortalecia, cheio de sabedoria: e a graça de Deus estava nEle. ℟.Louvor a Vós, Cristo.",
+       "id": "proprio-domingo-na-oitava-do-natal-14-pt-02"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-14"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Ofertório (Sl 92,1-2)",
+     "id": "proprio-domingo-na-oitava-do-natal-15"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Deus firmávit orbem terræ, qui non commovébitur: paráta sedes tua, Deus, ex tunc, a sǽculo tu es.",
+       "id": "proprio-domingo-na-oitava-do-natal-16-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Deus firmou o orbe da terra, que não será abalado: preparado está o Vosso trono, ó Deus, desde então, desde a eternidade Vós sois.",
+       "id": "proprio-domingo-na-oitava-do-natal-16-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-16"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Secreta",
+     "id": "proprio-domingo-na-oitava-do-natal-17"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concéde, quǽsumus, omnípotens Deus: ut óculis tuæ majestátis munus oblátum, et grátiam nobis piæ devotiónis obtíneat, et efféctum beátæ perennitátis acquírat. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-domingo-na-oitava-do-natal-18-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que a dádiva oferecida aos olhos da Vossa majestade nos obtenha a graça de uma piedosa devoção e nos alcance o efeito da bem-aventurada eternidade. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-domingo-na-oitava-do-natal-18-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-18"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-domingo-na-oitava-do-natal-19"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Obláta, Dómine, múnera, nova Unigéniti tui Nativitáte sanctífica: nosque a peccatórum nostrórum máculis emúnda. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-domingo-na-oitava-do-natal-20-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Santificai, Senhor, pela nova Natividade do Vosso Unigênito, as oferendas apresentadas: e purificai-nos das manchas dos nossos pecados. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-domingo-na-oitava-do-natal-20-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-20"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Prefácio",
+     "id": "proprio-domingo-na-oitava-do-natal-21"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium, nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cæléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+       "id": "proprio-domingo-na-oitava-do-natal-22-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Porque, pelo mistério do Verbo Encarnado, aos olhos da nossa men-te resplandeceu nova luz da Vossa claridade: a fim de que, conhecendo visivelmente a Deus, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações, e com toda a milícia do exército celeste, cantamos o hino da Vossa glória, dizendo sem fim:",
+       "id": "proprio-domingo-na-oitava-do-natal-22-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-22"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Comunhão (Mt 2,20)",
+     "id": "proprio-domingo-na-oitava-do-natal-23"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Tolle púerum, et matrem ejus, et vade in terram Israël: defúncti sunt enim, qui quærébant ánimam púeri.",
+       "id": "proprio-domingo-na-oitava-do-natal-24-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Toma o Menino e Sua mãe e vai para a terra de Israel: pois já morreram os que atentavam contra a vida do Menino.",
+       "id": "proprio-domingo-na-oitava-do-natal-24-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-24"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Pós-Comunhão",
+     "id": "proprio-domingo-na-oitava-do-natal-25"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Per hujus, Dómine, operatiónem mystérii, et vítia nostra purgéntur, et justa desidéria compleántur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-domingo-na-oitava-do-natal-26-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Pela operação, Senhor, deste mistério, nossos vícios sejam extirpados e nossos justos desejos sejam cumpridos. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-domingo-na-oitava-do-natal-26-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-26"
+    },
+    {
+     "tipo": "rubrica",
+     "texto": "Faz-se a Comemoração da Oitava do Natal do Senhor:",
+     "id": "proprio-domingo-na-oitava-do-natal-27"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Præsta, quǽsumus, omnípotens Deus: ut natus hódie Salvátor mundi, sicut divínæ nobis generatiónis est auctor; ita et immortalitátis sit ipse largítor: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-domingo-na-oitava-do-natal-28-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Concedei, Vos pedimos, Deus onipotente: que o Salvador do mundo, nascido hoje, assim como é o autor da nossa geração divina; seja também Ele mesmo o doador da imortalidade: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-domingo-na-oitava-do-natal-28-pt-01"
+      }
+     ],
+     "id": "proprio-domingo-na-oitava-do-natal-28"
+    }
+   ]
+  },
+  {
+   "id": "proprio-circuncisao-do-senhor",
+   "chapeu": "Próprio da Missa",
+   "titulo": "Circuncisão do Senhor e Oitava da Natividade",
+   "resumo": "O próprio da Missa de 1º de janeiro, em latim e em português. Duples de 2ª classe, branco.",
+   "categoria": "proprio",
+   "cabecalho": {
+    "data": "1 de Janeiro",
+    "nome": "Circuncisão do Senhor e Oitava da Natividade",
+    "grau": "Duples de 2ª classe – branco",
+    "estacao": "Estação em Santa Maria além Tibre"
+   },
+   "imagem": "/folhetos/proprio-circuncisao-do-senhor-2ee38eae.webp",
+   "largura": 1000,
+   "altura": 618,
+   "arquivo": "https://drive.google.com/file/d/1YA2pFu40yufOoazeYP27pqx-CmJzCD-8/view",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Intróito (Is 9,6)",
+     "id": "proprio-circuncisao-do-senhor-01"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus, magni consílii Angelus. [i]Ps. 97,1.[/i] Cantáte Dómino cánticum novum, quia mirabília fecit. ℣[i].[/i] Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Puer natus.",
+       "id": "proprio-circuncisao-do-senhor-02-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Um Menino nasceu para nós, e um Filho nos foi dado: cujo império [repousa] sobre Seus ombros: e Seu nome será chamado Anjo do grande conselho. [i]Sl. 97,1.[/i] Cantai ao Senhor um cântico novo, pois Ele fez maravilhas. ℣[i].[/i] Glória ao Pai, e ao Filho, e ao Espírito Santo. Assim como era no princípio, e agora, e sempre, e pelos séculos dos séculos. Amém. Um Menino.",
+       "id": "proprio-circuncisao-do-senhor-02-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-02"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Oração",
+     "id": "proprio-circuncisao-do-senhor-03"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fœcúnda, humáno géneri prǽmia præstitísti: tríbue, quǽsumus; ut ipsam pro nobis intercédere sentiámus, per quam merúimus auctórem vitæ suscípere, Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-circuncisao-do-senhor-04-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Deus, que, pela fecunda virgindade da bemaventurada Maria, destes ao gênero humano os prêmios da salvação eterna: concedei-nos, Vos pedimos; que sintamos interceder por nós aquela mesma por quem merecemos receber o Autor da vida, nosso Senhor Jesus Cristo, Vosso Filho: Que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-circuncisao-do-senhor-04-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-04"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Epístola (Tt 2,11-15)",
+     "id": "proprio-circuncisao-do-senhor-05"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Léctio Epístolæ beáti Pauli Apóstoli ad Titum.",
+       "id": "proprio-circuncisao-do-senhor-06-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Caríssime: Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut abnegántes impietátem, et sæculária desidéria, sóbrie, et juste, et pie vivámus in hoc sǽculo, exspectántes beátam spem, et advéntum glóriæ magni Dei et Salvatóris nostri Jesu Christi: qui dedit semetípsum pro nobis: ut nos redímeret ab omni iniquitáte, et mundáret sibi pópulum acceptábilem, sectatórem bonórum óperum. Hæc lóquere, et exhortáre: in Christo Jesu Dómino nostro. ℟.Deo grátias.",
+       "id": "proprio-circuncisao-do-senhor-06-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Leitura da Epístola de São Paulo Apóstolo a Tito.",
+       "id": "proprio-circuncisao-do-senhor-06-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Caríssimo: Manifestou-se a graça de Deus, nosso Salvador, a todos os homens, ensinando-nos que, renunciando à impiedade e aos desejos mundanos, vivamos sóbria, justa e piedosamente neste século, aguardando a bem-aventurada esperança e a vinda da glória do grande Deus e Salvador nosso, Jesus Cristo: o Qual Se entregou a Si mesmo por nós: para nos remir de toda a iniquidade e purificar para Si um povo escolhido, praticante das boas obras. Dize estas coisas e exorta: em Cristo Jesus, nosso Senhor. ℟.Graças a Deus.",
+       "id": "proprio-circuncisao-do-senhor-06-pt-02"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-06"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Gradual (Sl 97,3 e 2)",
+     "id": "proprio-circuncisao-do-senhor-07"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vidérunt omnes fines terræ salutáre Dei nostri: jubiláte Deo omnis terra. ℣[i].[/i] Notum fecit Dóminus salutáre suum: ante conspéctum géntium revelávit justítiam suam.",
+       "id": "proprio-circuncisao-do-senhor-08-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Viram todos os confins da terra a salvação do nosso Deus: aclamai a Deus, ó terra inteira. ℣[i].[/i] Manifestou o Senhor a Sua salvação: diante dos olhos das nações revelou Sua justiça.",
+       "id": "proprio-circuncisao-do-senhor-08-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-08"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Aleluia (Hb 1,1-2)",
+     "id": "proprio-circuncisao-do-senhor-09"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Allelúja, allelúja. ℣[i].[/i] Multifárie olim Deus loquens pátribus in prophétis, novíssime diébus istis locútus est nobis in Fílio. Allelúja.",
+       "id": "proprio-circuncisao-do-senhor-10-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Aleluia, aleluia. ℣[i].[/i] De diversos modos, outrora Deus falou aos [nossos] pais pelos profetas, e nestes últimos dias falou-nos pelo [Seu] Filho. Aleluia.",
+       "id": "proprio-circuncisao-do-senhor-10-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-10"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Evangelho (Lc 2,21)",
+     "id": "proprio-circuncisao-do-senhor-11"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequéntia sancti Evangélii secúndum Lucam.",
+       "id": "proprio-circuncisao-do-senhor-12-la-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur puer: vocátum est nomen ejus Jesus, quod vocátum est ab Angelo priúsquam in útero conciperétur. ℟.Laus tibi, Christe.",
+       "id": "proprio-circuncisao-do-senhor-12-la-02"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Sequência do Santo Evangelho segundo Lucas.",
+       "id": "proprio-circuncisao-do-senhor-12-pt-01"
+      },
+      {
+       "tipo": "paragrafo",
+       "texto": "Naquele tempo: Depois que se completaram os oito dias para que o Menino fosse circuncidado: foi-Lhe dado o nome de Jesus, como fora chamado pelo Anjo antes que fosse concebido no seio [materno]. ℟.Louvor a Vós, Cristo.",
+       "id": "proprio-circuncisao-do-senhor-12-pt-02"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-12"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Ofertório (Sl 88,12 e 15)",
+     "id": "proprio-circuncisao-do-senhor-13"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Tui sunt cæli, et tua est terra: orbem terrárum, et plenitúdinem ejus tu fundásti: justítia et judícium præparátio sedis tuæ.",
+       "id": "proprio-circuncisao-do-senhor-14-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vossos são os céus e Vossa é a terra: Vós fundastes o orbe terrestre e sua plenitude: a justiça e o juízo são o fundamento do Vosso tro-no.",
+       "id": "proprio-circuncisao-do-senhor-14-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-14"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Secreta",
+     "id": "proprio-circuncisao-do-senhor-15"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Munéribus nostris, quǽsumus, Dómine, precibúsque suscéptis: et cæléstibus nos munda mystériis, et cleménter exáudi. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+       "id": "proprio-circuncisao-do-senhor-16-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Recebidas as nossas ofertas e preces, pedimos-Vos, Senhor: purificai-nos pelos celestes mistérios e clementemente nos atendei. Por nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus.",
+       "id": "proprio-circuncisao-do-senhor-16-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-16"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Prefácio",
+     "id": "proprio-circuncisao-do-senhor-17"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vere dignum et justum est, æquum et salutáre, nos tibi semper, et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium, nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cæléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+       "id": "proprio-circuncisao-do-senhor-18-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "É verdadeiramente digno e justo, racional e salutar, que nós, sempre e em toda a parte, Vos rendamos graças: Senhor santo, Pai onipotente, eterno Deus: Porque, pelo mistério do Verbo Encarnado, aos olhos da nossa men-te resplandeceu nova luz da Vossa claridade: a fim de que, conhecendo visivelmente a Deus, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações, e com toda a milícia do exército celeste, cantamos o hino da Vossa glória, dizendo sem fim:",
+       "id": "proprio-circuncisao-do-senhor-18-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-18"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Comunhão (Sl 97,3)",
+     "id": "proprio-circuncisao-do-senhor-19"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Vidérunt omnes fines terræ salutáre Dei nostri.",
+       "id": "proprio-circuncisao-do-senhor-20-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Viram todos os confins da terra a salvação do nosso Deus.",
+       "id": "proprio-circuncisao-do-senhor-20-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-20"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Pós-Comunhão",
+     "id": "proprio-circuncisao-do-senhor-21"
+    },
+    {
+     "tipo": "bilingue",
+     "latim": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Hæc nos commúnio, Dómine, purget a crímine: et, intercedénte beáta Vírgine Dei Genitríce María, cæléstis remédii fáciat esse consórtes. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟.Amen.",
+       "id": "proprio-circuncisao-do-senhor-22-la-01"
+      }
+     ],
+     "portugues": [
+      {
+       "tipo": "paragrafo",
+       "texto": "Esta comunhão, Senhor, purifique-nos do cri-me: e, pela intercessão da bem-aventurada Virgem Maria, Mãe de Deus, faça-nos participantes do celeste remédio. Pelo mesmo nosso Senhor Jesus Cristo, Vosso Filho, que conVosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. ℟.Amém.",
+       "id": "proprio-circuncisao-do-senhor-22-pt-01"
+      }
+     ],
+     "id": "proprio-circuncisao-do-senhor-22"
+    }
+   ]
   }
  ]
 }

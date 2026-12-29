@@ -128,6 +128,26 @@ PROPRIOS = [
                        estacao="Estação em Santa Maria Maior"),
         resumo="O próprio da Missa de 27 de dezembro, em latim e em português. "
                "Duples de 2ª classe com Oitava simples, branco.",
+    ),    dict(
+        id="proprio-domingo-na-oitava-do-natal",
+        pdf="domingo-oitava.pdf",
+        drive="1x0KPylVpbUghGn9rPinm87FSd7RZPtW8",
+        titulo="Domingo dentro da Oitava da Natividade do Senhor",
+        cabecalho=dict(nome="Domingo dentro da Oitava da Natividade do Senhor",
+                       grau="Semiduples – branco"),
+        resumo="O próprio da Missa, em latim e em português. Semiduples, branco.",
+    ),
+    dict(
+        id="proprio-circuncisao-do-senhor",
+        pdf="circuncisao.pdf",
+        drive="1YA2pFu40yufOoazeYP27pqx-CmJzCD-8",
+        titulo="Circuncisão do Senhor e Oitava da Natividade",
+        cabecalho=dict(data="1 de Janeiro",
+                       nome="Circuncisão do Senhor e Oitava da Natividade",
+                       grau="Duples de 2ª classe – branco",
+                       estacao="Estação em Santa Maria além Tibre"),
+        resumo="O próprio da Missa de 1º de janeiro, em latim e em português. "
+               "Duples de 2ª classe, branco.",
     ),
 ]
 

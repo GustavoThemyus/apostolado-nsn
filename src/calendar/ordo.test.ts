@@ -272,6 +272,8 @@ async function rodar() {
       comAnexo.flatMap((d) => d.anexos!).filter((a) => !a.url.startsWith("https://drive.google.com/")).length, 0);
     conferir("o Natal traz o próprio da Missa do dia",
       folhetoDoDia(de2026.dias["2026-12-25"]?.anexos), "proprio-natal-missa-do-dia");
+    conferir("o Domingo na Oitava do Natal traz o próprio da Missa",
+      folhetoDoDia(de2026.dias["2026-12-30"]?.anexos), "proprio-domingo-na-oitava-do-natal");
     conferir("São João traz o próprio da Missa",
       folhetoDoDia(de2026.dias["2026-12-27"]?.anexos), "proprio-sao-joao-evangelista");
   }
